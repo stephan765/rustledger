@@ -1,0 +1,4 @@
+# Regression inputs, kept in tree
+
+Each file here once broke an assertion of `fuzz_green_eq_red` (the parser's lossless0 `#` comment on a CRLF line ran to the `\n`, so it also claim
+arts at. The two tokens overlapped by a byte and the directive after the comment failed with P0U012

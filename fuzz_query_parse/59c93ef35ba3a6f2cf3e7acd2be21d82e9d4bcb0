@@ -1,0 +1,2 @@
+SELECT date, payee, MIN(payee) OVER (ORDER BY date), A(MpXayee) OVER (ORDER BY date), MIN(pgyee) OVER
+() WHERE accMIN(payee) OVER (ORDER BY date), MAX(payeee, number

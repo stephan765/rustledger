@@ -1,0 +1,2 @@
+INSERT INTO rt ( col) VALUES('c', 'd'
+)

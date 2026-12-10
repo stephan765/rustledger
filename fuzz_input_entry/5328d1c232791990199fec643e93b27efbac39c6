@@ -1,0 +1,1 @@
+{"type":"transaction","dte":"2001","postings":[{"accnits":{"number":"1","currency":"VEA"},"cost":{"number":{"kind":"per_unit_from_total","nit":"60.00","to\tal":""},"currency":"UUSD"}}]}

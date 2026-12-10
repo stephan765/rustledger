@@ -1,0 +1,20 @@
+# Regression inputs, kept in tree
+
+Each fil[ here once broke an ats own directory.
+
+Replay one:
+
+```sh
+cargo fuzz run fuzz_parse regressions/fuzz_parse/<file>
+```
+
+| file | what it caught |
+|---|---|
+| `crlf-hash-comment-2769` | A column-0 `#` comment on a CRLF line ran to th-|---|
+| `crlf-hash-comment-2769` |`\r` the `\r?\n` newline token starts at. The two tokenparse/<file>
+```
+
+| file | what it caught |
+|---|---|
+| `crlf-hash-comment-2769` | A coxecd in #2773). |
+| `hash-comment-quote-2775` | A `"` in a column-0 `#` comment opened a multi-line string while the d1`. |

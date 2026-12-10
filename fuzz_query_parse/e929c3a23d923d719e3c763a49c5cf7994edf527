@@ -1,0 +1,1 @@
+SELeCT acoucount HAVING su(*) > 0

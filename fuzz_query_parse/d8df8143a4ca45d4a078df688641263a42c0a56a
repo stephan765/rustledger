@@ -1,0 +1,1 @@
+SELECT date,(p), cost(p) FROM (SELECT date, acc/pu,on AS p FROM (SELECT datcount, position FROM OPEN ON 2024-01-03 ORDER BY i)BAANC3ES

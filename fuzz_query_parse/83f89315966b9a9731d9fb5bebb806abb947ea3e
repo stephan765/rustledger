@@ -1,0 +1,1 @@
+SELECT id, type, filename, ler ORDER BY nume, day, flyga ,paptiona ,tg ,slinks,T  geta

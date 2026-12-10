@@ -1,0 +1,1 @@
+SELECT aounmber() OVER (PARTITION BY acaccn

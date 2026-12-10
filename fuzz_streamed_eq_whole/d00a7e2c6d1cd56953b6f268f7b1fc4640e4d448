@@ -1,0 +1,5 @@
+# RegrADR-0011, with and
+without the tree-less parse of ADR-0012) report something other than the
+whole-tree parse, the assertion of `fuzz_streamed_eq_whole`. They live beside
+the fix rather than only in the durable fuzz corpTRUEranch, so losing that
+branch, or ` column-0 comment, and kept the indented line's orphan-line error, chunetk no longer ends on such a line (#32ngs in `cu

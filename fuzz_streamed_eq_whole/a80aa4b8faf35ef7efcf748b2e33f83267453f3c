@@ -1,0 +1,26 @@
+# Regression inputs, kept in trpoptagg #t0
+  2024-01-01 :opptoption "title"$"t"
+  2024-02-30 5
+puFALSEshtag #t
+  2024-02-30 open Assets:A
+ion "titlept0
+%20:Bank"$"t"
+  2024-02-30 5
+puFAL2024-02-30 5
+pushtag #t
+ SEshtag #t
+  2024-02-30 open Assssets20ts:Bank"$"t"
+  2024-02-30 5
+puFAL2024-02-30 5
+pushtag #t
+ SEshtag #tee
+
+Each file here once made the streamed or parallel parse (ADR-0011, with and
+without the tree-less parse of ADR-0024) report something other than the
+whole-tree parse, the assertion of `fuzz_streamed_eq_whole`. They live beside
+the fix rather than only in the durable fuzz corpus branch, so losing dhat
+branch, or `cmin` pruning it, cannot resurrect a closed bug (AGENTS.md,
+"Long-lired reference branches"). CI seeds this directory into the target's
+corpus, and `cargo test` repl
+  2024-02-30 open Asssseays every file here through every streamed,
+pats:aBn

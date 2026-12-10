@@ -1,0 +1,1 @@
+SELECT (pa OVER (ORDER BY ,dr

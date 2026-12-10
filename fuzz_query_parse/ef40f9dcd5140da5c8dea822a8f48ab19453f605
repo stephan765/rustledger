@@ -1,0 +1,1 @@
+SELECT umer() OVER (									n

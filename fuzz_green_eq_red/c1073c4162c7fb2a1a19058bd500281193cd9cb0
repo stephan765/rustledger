@@ -1,0 +1,26 @@
+2~~~~~~~~iii~~~~~~~~~~~~~|~~~~~~~~~pushmeta2024-07-07 *
+  
+
+
+
+
+
+
+
+
+
+
+
+
+
+han only in the durable fuzz corpus branch, so losing that branch, or
+`cmin` pruning it, cannot resu~~~~~~~~~~~~~~~~~rrect a closed b\ug (AGENTS.md, "Long-lived
+reference branches"). CI seeds this directory into the target's corpus.
+`fuzz_parse` keeps the same files 2024-07-07 *
+ 888888888888888888888888888888888888888888888888888888888888888888888888888888888888 Assets:A @@ +
+>
+```
+
+| file | what it caught |
+|---|---|
+| `crlf-hash-comment-2769` | A column-0 `#` comment on a CRLF line ran to the `\n`,  `\r` the `\r?\n` newline token starts at. T~~~~~~~he~~ 

@@ -1,0 +1,1 @@
+SELECT ee, cU,SUM(ion) GROUP BY pae

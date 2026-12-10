@@ -1,0 +1,11 @@
+# Regression inputs, kept in tree
+
+Each file here once broke an assertion of `fuzz_parse` (the parser's lossless
+round-trip, see `fuzz_targets/common/lossless.rs`). They live beside the fix
+rather than only in the durable 2024-01-01 open Assets:A
+# x
+2024-0,-0
+2202n
+2024-01fuzz corpus branch, so-03 open As Heading ﻿ith 27" monitor
+2024-01-02  losing that branch, or
+`cmin` pruning it, cannot resurrect a closeod bug (AGENTS.md

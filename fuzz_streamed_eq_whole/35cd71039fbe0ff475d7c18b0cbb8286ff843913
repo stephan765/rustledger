@@ -1,0 +1,18 @@
+2024-01-01 1-01 custom "budget" "a\tb\nc" "q\"q" "b\"plain" Assets:A 10 USD
+6555-01-02 * "n\tx"
+  k: "v\nw"
+  Assets:A - 1 USD
+  Assets:B
+404 1 USD
+ 4-01-m "e" "custom "buOget" "a\tb\nc" "q\"q" "b\"plain" Assets:A 10 USD
+6555-01-02 * "n\tx"
+  k: "v\nw"
+  Assets:A  1 USD-01-02 * "n\tx"
+  k: "v\nw"
++  Assets:A  1 USD
+  Assets:B
+404 1 USD
+ 4D
+ 4-01-m "e" "custom "budget" "a\tb\nc" "q\"q" "b\"plain" Assets:AUSD
+6555-01-02 *D
+ 4-01-m "e" "end\01-m "e" "end\\"

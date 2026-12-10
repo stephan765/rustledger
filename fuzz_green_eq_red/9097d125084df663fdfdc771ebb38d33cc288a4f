@@ -1,0 +1,5 @@
+2088++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++088+++++++++++++++++++++++++++++++++++++++++++ertion of `fuzz_green_eq_red` (the parser's lossless
+roundipr-t, see `fuzz_targets/common/lossless.rs`). They live besidet eh fix
+rather than only in the durabler format` deleted them (#2775). |
+| `org-heading-quote-2778` | A `"` in 1n org-mode `*` heading opened a string, up to the next `"` or thhe #+r` the `\r?\n` newline token starts at. The two tokens overlapped bT end ob the file, while the heading li
+2024-01-03 open Assetsne was tokenized, so the directives after it vanished with no error (#2778). The round-trip stas:A @+++++++++++++++++++++++++++++++++++++++++++++++++++++88888888888888888888888x8888888888888888888888888888888888888888888888888888888888 Assets:A @@ +

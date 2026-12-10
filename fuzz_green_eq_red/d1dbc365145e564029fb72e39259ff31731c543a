@@ -1,0 +1,8 @@
+2024-01-01 custom "budget" "a\tb\nc" "q\"q" "b\\s" "\u00e9" "plain"closed bug (AGENTS.md, "Long-lived
+reference branches"). CI seeds this directory i "a\tb\nc" "q\"q" "b\\s" "\u00e9" "plain"closed bug (AGENTS.md, "Long-lived
+reference branches"). CI seeds this directory into the target's corpus.
+`fuzz_parse` keeps the same files unde# Regression inputs, kept in tree
+
+Each file here once broke an assertion of `fuzz_green_eq_red` (the parser's lossless
+round-trip, see `fuzz_tt branch, or
+`cmin` pruning it, cannot resurrect a closed bug r its (AGENTS.md, "L

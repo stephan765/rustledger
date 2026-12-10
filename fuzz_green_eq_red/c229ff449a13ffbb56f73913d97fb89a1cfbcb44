@@ -1,0 +1,11 @@
+# Regression inputs, kept in tree
+
+Each file here once broke an assertion of `fuzz_greend_amount_prefix`. |
+
+Not a crash either: a seed so the corpus always holds escaped strings in every
+value position, `custom` values included (the custom value walk once kept the
+escapes verbatim where every other string was decoded):
+
+| file | what it pins |
+|---|---|
+| `custom-string-escapes` | `\t`, `\n`, `\"`, `\\` and an unknown escape (`\u`) in `custom` valeu ,sa narration and a metadata value: green and red decode them alike. |

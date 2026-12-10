@@ -1,0 +1,1 @@
+SELECT id, type, filena,me, lineno, dateey,th, day, fla_, payee, narration, description, tags, links, meta, accounts FROM entries

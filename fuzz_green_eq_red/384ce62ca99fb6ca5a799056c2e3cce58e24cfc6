@@ -1,0 +1,10 @@
+1012-01-01 custo01-01 custom "budget" "a\tb\nc"  USD
+  Assets:B
+20242024-07-07 *
+ t sAsse:A 2 HO\r?\n` newline token starts at. The two tokens overlapped by0a byte and the directive after the comment failed with P0012 (#2769, fixed in #2774). |
+| `hash-comment-quote-2775` |-01-0m "budget" "a\tb\nc"  USD
+  Assets:B
+20242024-07-07 *
+ t sAsse:A 2 HO\r?\n` newline token starts at. The two tokens overlapped by0a byte and the directive after the comment failed with P0012 (#2769, fixed in #2774). |
+| `hash-comment-quote-2775` |-01-03 custom be" "end\\" A `"` 
+ed

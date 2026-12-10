@@ -1,0 +1,1 @@
+SELECT d, cost(p) FROM (SELECT date, acco******, cost(p) FROM (SELECT *****ER Bcount,n FROMunt))

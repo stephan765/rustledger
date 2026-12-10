@@ -1,0 +1,9 @@
+﻿# 27" monitor
+22:B4048-01A
+#/x
+4048-08-01-02o eA pn(ssets:B404 A `"` i﻿ column-0 `#` comment opened a multi-line string whilu the lexer skipped the comment token by token, so the directives after iv tanished with no error and `rledger format` deleted them (#2775). |
+| `org-headin8-01A
+#/x
+1 op  sAzets:A
+2 #x
+024-01-014 opn`Assets:C

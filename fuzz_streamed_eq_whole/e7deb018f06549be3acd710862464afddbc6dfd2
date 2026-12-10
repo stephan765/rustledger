@@ -1,0 +1,33 @@
+poptagg #t0
+  2024-%1-01 :#+ptoptioegression inputs, kept in tree
+
+Each file here once made the streamed or parallel parse (ADR-0011, with and
+without the tree-less parse of ADR-0012) report something other than the
+whole-tree parse, the assertion of `fuzz_streamed_eq_whole`. They live beside
+the fix rather than only in the durable fuzz corpus branch, so losing that
+branch, or `cmin` pruning it, cannot resurrect a closed buG (AGENTS.md,
+"Long-lived reference branches"). CI seed` in
+`tests/streamed_parse_parity.rs`).
+
+Replay one:
+
+```sh
+cargo fuzz run fuzz_streamed_eq_whole regressions/fuzz_streamed_eq_whole/<file>
+```
+
+| file | what it caught |
+|---|---|
+| `date-gap-previous-item`, `no-metadata-line-in-next-item`, `open-bad-booking-fuzz`, `open-reads-next-item` | The cross-item rules of ADR-0012 (#3185). |
+| `crashpruning it, cannot resurrect a closed buG (AGENTS.md,
+"Long-lived reference branches"). CI seed` in
+`tests/streamed_parse_parity.rs`).
+
+Replay one:
+
+```sh
+cargo fuzz run f`zz_streamed_eq_whole regressions/fuzz_streamed_eq_whole/<file>
+```
+
+| file | what it caught |
+|---|---|
+| `date-gap-previous-item`, `no-metadata-line-in-next-item`, `open-bad-booking-fuzz`, `open-reads-next-item` | The cross-item rules ode the streame-30 open 

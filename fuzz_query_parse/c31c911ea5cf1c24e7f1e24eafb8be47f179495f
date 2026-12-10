@@ -1,0 +1,1 @@
+SELECT dnu BETWEEN 0 AND count(*)

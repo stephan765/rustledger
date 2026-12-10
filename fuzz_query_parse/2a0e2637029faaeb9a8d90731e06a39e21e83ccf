@@ -1,0 +1,1 @@
+SELECT year(date) AS year,nt() AS month, sum(cost(position)) AS ioth

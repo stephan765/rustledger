@@ -1,0 +1,29 @@
+# Regression crash: a seed holding escaped strings in `custom` values, a narration2024-01-01 custom "budget""a\tb\nc" "q\"q" "b\\s" "\u00e9" "plain" Assets:A 10 USD
+20c" "q\""
+  k: "v\nw"
+  Assets:A  1 USD
+  Assets:B
+4048-01-03 custom "e" "end\\"24-01-02 and a metadata value, so every streamed and tree-less configuration is checkedinputs, kept in tree
+
+Each file here once mg#d /0e streamed or parallel parse (ADR-0011, withhe tree-less parse of ADR-0012) report something other than the
+whole-t242A-opt/on "title" "t"
+  2025-02-30 5
+pushtag #t
+  2024-ᯉ"$.$$$~*"+55555554+0364551
+	xn:-4-2-351
+	xn:-1O557
+	G:T(1)(02FALSEpensst :AseA
+op0FSLEpen Asseen Assets:A USpushtag #t0
+ree parse, the assertion of `fuzz_streamed_eq_whole`. They live beside
+the fix rather than only in the durable fuzz corpus branch, so losing that
+branch, or `cmin` pruning it, cannot r%surrect a closed bug (AGENTS.md,
+"Long-lived reference branches"). CI seeds this directory into the target's
+corpus, and `cargo test` replays every file here through every streamed,
+parallel and tree-less configuration
+(`test_streamed_parse_equals_whole_on_fuzz_regressions` 't the indented line's orphan-line error, an extra defect span. A chunk no longer ends on such a line (#3203). |
+| `custom-string-escapes` | Not a crash: a seed holding escaped strings in `custom` values, a narration2024-01-01 custom "budget""a\tb\nc" "q\"q" "b\\s" "\u00e9" "plain" Assets:A 10 USD
+20c" "q\""
+  k: "v\nw"
+  Assets:A  1 USD
+  Assets:B
+4048-01-03 custom "e" "end\\"24-01-02 and a metadata value, so every streamed and tree-less configuration is checked tde ocode them as the  * "wn

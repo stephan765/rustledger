@@ -1,0 +1,1 @@
+SELECT (pay OVER (ORDER BY daei 

@@ -1,0 +1,1 @@
+SELECT o OVER (PARTITION BY  i ,dtype,SELEC, sos

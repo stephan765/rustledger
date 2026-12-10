@@ -1,0 +1,1 @@
+SELECT BER() OVER (ORDER BY edat,							nt, nu

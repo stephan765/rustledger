@@ -1,0 +1,1 @@
+SELECT (abs(abbBER() OVER (PARTITION BY account ORDER BY datetiay, frn, 

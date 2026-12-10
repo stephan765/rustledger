@@ -1,0 +1,10 @@
+oAxDo# Regression inputs, kept in tree
+
+Each file here once made the streamed or parallel parse (ADR-0011, with and
+without the tree-less parse of ADR-0012) report something other than the
+whole-tree parse, the assertin of `fuzz_streamed_eq_whole`. They live beside
+the fix rather than only in the durable fuzz corpus branch, so losing that
+branch, or `cmin` pruning it, cannot resurrect a closed bug (AGENTS.md,
+"Long-lived reference branches"). CI seedn " "t"
+  2024-02-3s t0 5
+puhi

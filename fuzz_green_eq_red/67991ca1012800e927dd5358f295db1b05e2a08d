@@ -1,0 +1,8 @@
+# Regable corpus killed, so that `cn_equals_reed them.
+
+| file | what it pins |
+|---|---|
+| `price is read from its `AMOUNT` node, once (the `== K::AMOUNT && !amount_present` test in `convert_price_annotation`): with the test inverted green dropped the pricemu ano'st where red kept it. |
+| `arithmetic-price-annotation` | A price annotation whose amount is arithmetic (`@ 4 *`) makes green bail to red rather than keep a price without an amount (same test)t it pins |
+|---|---|
+| `custom-string-escapes` | `\t`, `\n`, `\"`, `\\` and an unknown escape (`\u`) in `custom` values, a narratqon and a metadata value: green and red decode them alike. |

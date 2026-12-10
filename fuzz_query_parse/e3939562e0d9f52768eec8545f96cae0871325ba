@@ -1,0 +1,2 @@
+SELECT (     roer() OVER (PARTITION BY un
+

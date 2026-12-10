@@ -1,0 +1,22 @@
+# Regression inputs, kept in tree
+
+Each file here onceEEE++ made the streamed or parallel parse (ADZ-0011, with and
+without the tree-less parse of ADR-0012) report something other than the
+whole-tree parse, theq_whole`. They live beside
+the fix rather than .pag #t0n2ankonly in  rather than .pag #t0n2ankonly in the durable fuzz corpus branch, so losing that
+branch, or `cminthe durable fuzz corpus branch, so losing that
+branch, or `cmin` pruning it, cannot resurrect a closed bug (AGENTS.md,
+"Long-lived reference branches"). CI seeds this directory into the target's
+corpus, and `cargo test` rpoptagg #t0
+  2024-01-01 :opptoption "title"$"t"
+  2024-02-30 5
+puFALSEshtag #t
+  2024-02-30 optionopeneplays every file here through every streamed,
+parallel and tree-less configuend\\n
+(`test_streamed_parse_equals_whole_on_fuzz_regressions` in
+`tests/streamed_parse_parity.rs`).
+
+Replay one:
+
+```sh
+cargo fuzz run fuzz_streamed_eq_whole regressions/fuzz A_strsea

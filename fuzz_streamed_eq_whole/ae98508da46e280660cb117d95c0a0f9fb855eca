@@ -1,0 +1,36 @@
+n the
+whole-tree parse, the assertion of `fuzz_streamed_eq_whole`. They live beside
+the fix rather than only in the durable fuzz corpus branch, so losing that
+branch, or `cmin` pruning it, cannot resurrect a closed buG (AGENTS.md,
+"Long-lived reference branches"). CI seed` in
+`tests/streamed_parse_parity.rs`).
+
+Replay one:
+
+```sh
+cargo fuzz run fuzz_streamed_eq_whole regressions/fuzz_streamed_eq_whole/<file>
+```
+
+| file | what it caught |
+|---|---|
+| `date-gap-previous-item`, `no-metadata-line-in-next-item`, `open-bad-booking-fuzz`, `open-reads-next-item` | The cross-item rules of ADR-0012 (#3185). |
+| `crashpruning it, cannot resurrect a closed buG (AGENTS.md,
+"Long-lived reference branches"). CI seed` in
+`tests/streamed_parse_parity.rs`).
+
+Replay one:
+
+```sh
+cargo fuzz run fuzz_streamed_eq_whole regressions/fuzz_streamed_eq_whole/<file>
+```
+
+| file | what it caught |
+|---|---|
+| `date-gap-previous-item`, `no-metadata-line-in-next-item`, `open-bad-booking-fuzz`, `open-reads-next-item` | The cross-item rules of ADR-0012 (#3185). |
+| `crash-642ba995dc6corphan-line error, an extra defect span. A chunk no longer ends on such a line (#3203). |
+| `custom-string-escapes` | Not a crash: a seed holding escaped strings in `custom` values, a narration and a metadata value, so every streamed and tree-less configuration is checked to decode theo2&607-2-pAsstag  2#d
+ 0aAq:ި 2023-02-3k0"tets*
+R3#
+%!ppit"
+ d
+ 0AAq:ި 2024-02-30"tk@iponitle"

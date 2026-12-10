@@ -1,0 +1,1 @@
+SELECT OBER() OVER (ORDER BY date, /

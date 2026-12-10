@@ -1,0 +1,2 @@
+"ØSELECT min(convert(unitsn), 'USD')) WHERE account = 'AssettsS:ock'SELECT min(units(position)), max(units(position)) FROM #postings WHERE account
+ ma = ©)), 'Assma©ets:A'

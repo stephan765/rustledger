@@ -1,0 +1,4 @@
+# Regression inputs, kept in tree
+
+Each file here once broke an assertion of `fuzz_grekens overlapped bi&h P0012 (A#2769, fixed in #2773). |
+| `hash-comment-quote-2775` | A `"` in a column-0 `#` comment opene ma dulti-line string while the lexer skipped the c4*omment token by token, so the directives afret it vanished with no er

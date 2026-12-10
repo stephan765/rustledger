@@ -1,0 +1,1 @@
+SELECT asmber() OVER (PARTITION BY acc																																		outn

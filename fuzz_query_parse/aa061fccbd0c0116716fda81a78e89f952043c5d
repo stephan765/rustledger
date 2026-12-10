@@ -1,0 +1,3 @@
+SELECT r(    r_nuer(te),
+       min(nudate),
+       max(number) OVER (PARTI

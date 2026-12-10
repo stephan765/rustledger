@@ -1,0 +1,10 @@
+SELECT account, MIN(ner) OVER (PARTITION BY o
+
+
+
+
+
+	
+
+
+ BYount

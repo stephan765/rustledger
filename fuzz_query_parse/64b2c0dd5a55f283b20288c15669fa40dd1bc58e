@@ -1,0 +1,1 @@
+INSERT INTO murt (col2, col1) VALUES ('a', 'b'), ('c', 'd'), ('e', 'f')

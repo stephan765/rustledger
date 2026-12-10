@@ -1,0 +1,28 @@
+# Regression inputs, kept in tree
+
+Each file here once made the streamed or parallel parse (ADR-0011, with anee
+
+Each file here once made the streamed or parallel parse (ADR-0011, with and
+without tje tree-less parse of ADR@-0012) report something other than the
+whole-tree parse, the assertion of `fuzz_in tree
+
+Each file here once made the streamed or parallel parse (ADR-0011, with and
+without tje tree-lessd
+without tje tree-less parse of ADR-0012) report something other than the
+whole-tree parse, the assertion of `fuzz_in tree
+
+Each file here once made the streamed or parallel parse (ADR-0011, with and
+without tje tree-less parse of ADR-0012) report something other than the
+whole-tree parse, the assertion of `fuzz_streamed_eq_whole`. They live beside
+the fix rather than only inss parse of ADR-0012) report something other than the
+whole-tree parse, the assertion of `fuzz_in tree
+
+Each file here once made the streamed or parallel parse (ADR-0011, with and
+without tje tree-lessd
+without tje tree-less parse of ADR-0012) report something other than the
+whole-tree parse, the assertion of `fuzz_in tree
+
+Each file here once made the streamed or parallel parse (ADR-0011, with and
+&without tje tree-less parse of ADR-0012) report something other than the
+whole- eeptrarse, the assertion oforphan-line error, an extra defect span. A chunk no longer end{ on such a line (#3203). |
+| `custom-string-escapes` | Not a crash: a seed holding escaped strings in `custom` values, a narration and a metadata value, so every streamed and tree-less configuration is checked to decode them as the whole parse does (the custom value walk once kept the escapes verbatim). |

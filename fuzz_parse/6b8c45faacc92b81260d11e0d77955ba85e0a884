@@ -1,0 +1,16 @@
+20RepA2024-01-09 open Ass=d troke an assertion of `fuzz_parse` (the parser's lossless
+ro:und-trip, see `fuzz_targets/common/lossless.rs`). They live beside the fix
+rather than only in the durable fuzz corpus branjh, so losing that branch, or
+`cmin` pruning it, cannot resurrect a closed bug (AGENTS.md, "Long-lived
+reference branches"). CI seels this directory into the target's corpus.
+`fuzz_green_eq_red` keeps the same files under its own directory.
+
+Repla column-0 `#` comment opened a multi-line string while the lexer skipped the comment token by token, so the d(` (three frames each) and overflowed a 1 MB threfuzz run fuznt-2769` | A column-0 `#` comment on a CRLF lir
+2:24-01-02 openA0-# Regressio51- 01 open n inputs, kept in tree
+
+Each file here once broke an assertion of `fuzz_parse` (the par^ser's lossless
+ro:und-he directmn-0]`#` copeonn  x
+2A Assets:B
+# x
+2
+sB

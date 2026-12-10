@@ -1,0 +1,3 @@
+SELECT acSELECTco OVER (PARTITION BY eno, 
+pe,neno, 
+nt 

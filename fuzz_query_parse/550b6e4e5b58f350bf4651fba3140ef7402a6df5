@@ -1,0 +1,1 @@
+SELECT date, pay OVER (ORDER BY date), M OVER (ORDER BY date), ee, te, pay OVER (ORDER BY date), M OVER (ORDER BY date), ee, MIN(payeù÷ OVER (ORDER BY date), MAX(payee) O date), M OVEMIN(payeù÷ OVER (ORDER BY date), MAX(payee) OVER date), M OVER (ORDER BY dat(paŒber

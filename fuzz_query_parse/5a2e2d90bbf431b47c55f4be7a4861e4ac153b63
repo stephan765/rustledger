@@ -1,0 +1,1 @@
+SELECT 1 IN (1 IN (1 IN (1 IN (N (1 IN (1 IN (1 IN (1 IN (1 IN (1 IN (1 IN (1 IN (1 IN (1 IN (1 IN (1 IN (1 IN (2 IN (1 IN (1 IN (1 IN (1 IN (1 IN (1 IN (1 IN (1 IN (1 IN (1 IN (1 IN (1 IN (1 IN (1 IN (1 IN (1)))))))))))))))))))))))))))))))))))S))))ELECTaccou)nt, abs(abs()

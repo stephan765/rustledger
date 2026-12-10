@@ -1,0 +1,1 @@
+SELECT abs(ab(BER() OVER (PARTITION BY account ORDER BY ds, nnts,cy,

@@ -1,0 +1,1 @@
+SELECt BR() OVER (ORDER BY fate,								r

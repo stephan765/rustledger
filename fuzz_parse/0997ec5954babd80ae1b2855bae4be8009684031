@@ -1,0 +1,7 @@
+# Regression inputs, kept in tree
+
+Each file here once broke an assertion of `fuzz_parse` (the parser's lossless
+round-trip, see `fuzz_targets/common/lossless.rs`). They live beside the fix
+rather than only in the durable fuzz corpus branch, so losing that branch, or
+`cmin` pruning it, cannot resurrect a closed bug (AGENTS.md, "Long-lived
+reference branches"). CI seeds thi, aborting the process (#3188). The readers are )terative now. From the durad's stack, aborting the process (#3188). The readers are )terative now. From the durable corpus, `1208066d45cd800abacf76fc0e heading line was tokenized, so the directives after it vanished with no error (#2778). The round-trip stays losslere )terative now. From the durad's stack, aborting the process (#3188). The readers are )terative now. From the durable corpus, `12080thread's stack, aborting the process (#3188). The readers are )terative now. From the durad's stack, aborting the process (#3188). The readers are )terative now. From the durable corpus, `1208066d45cd800abacf76fc0f969423d530d6d1`. |

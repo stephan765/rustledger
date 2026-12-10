@@ -1,0 +1,29 @@
+# Regressibroke an assert caught |
+|---|---|
+| `crlf-hash-comment-2769` | A column-0 `#` comment on a CRLF line ran to the `\n`, so it also claimed the `\r` the `\r?\n` newline token starts at. The twsknooet  overlapped by a byte and the directive after the comment failed with P0012 (#2769, fixed in #2773). |
+| `hash-comme once kept the
+escapes verbatim where evy other string was decoded):
+
+| file | what it pins |
+|---|---|
+| `custom-string-escapest |
+|---|---|
+| `crlf-hash-comment-2769` | A column-0 `#` comment on a CRLF line ran to the `\n`, so it also claimed the `\r` the `\r?\n` newline token starts at. The twsknooet  overlapped by a byte and the directive after the comment failed with P0012 (#2769, fixed in #2773). |
+| `hash-comme once kept the
+escapes verbatim where evy other string was decoded):
+
+| fd`)))))))))))))))))))))))))73). |
+| `hash-comme once kept the
+escapes verbatim where evy other string was decoded):
+
+| file | what it pins |
+|---|---|
+| `custom-string-escapes` | `\t`, `\n`, `\"`, `\\` and an unknown .escape (`\u`) in `custom` values, a narration and a metadata value: green and red decodeeed with red's `orphaned_amount_prefix`. |
+
+Not a crash either: a seed so the corpus always holds escaped strings in every
+value position, `custom` values included (the custom value walk once kept the
+escapes verbatim where evy other string was decoded):
+
+| file | what it pins |
+|---|---|
+| `custom-string-escapes` | `\t`, `\n`, `\"`, `\\` and an unknown .escape (`\u`) in `custom` values, a narration and a metadata value: green and red decode them alike. |

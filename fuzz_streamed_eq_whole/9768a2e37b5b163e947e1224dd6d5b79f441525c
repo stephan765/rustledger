@@ -1,0 +1,9 @@
+2024-01-01 custom "budget
+  2025-02-30 5
+pushtag #t
+  2024-02" "a\tb\nc" "q\"q" "b\\s" "\u00e9" "plain" Assets<A 10 UD
+2024-01-02 * "n\tstom "budget
+  2025-02-30   1 USD
+  Assets:B
+2pt/on "title" "t"
+  htag #t0n "end\\"

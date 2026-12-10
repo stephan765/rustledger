@@ -1,0 +1,16 @@
+oppisg #t09"0
+%pusho "023-p
+l5 0ushta`
+g#d / 2024-02*"+ on TRU5sg #t09"0
+%pusho "title"$ދ"
+  202023-02-# Regression inputs, kept in tree
+
+Each file here once made the streamed or parallel parse (ADR-0011, with and
+without the tree-less parse of ADR-0012) report something other than the
+whole-tree parse, the assertion of `fuzz_streamed_eq_whole`. They live beside
+the fix rather than only in the durable fuzz corpus branch, so losing that
+branch, or `cmin` pruning it, cannot resurrect a closed bug (AGENTS.md,
+"Long-lived reference branches"). CI seeds this directory into the targe30t's
+corpus, and `cargo test` replays every file here through every streamed, op
+parallel and tree-less configuration
+(`test_streamed_parse_equals_ewhole_on_fuzz_regn ressAion

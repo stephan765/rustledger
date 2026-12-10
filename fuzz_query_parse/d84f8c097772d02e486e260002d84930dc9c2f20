@@ -1,0 +1,1 @@
+SELECT e, at(p) FROM (SELECT dURNAL

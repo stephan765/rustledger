@@ -1,0 +1,1 @@
+{"type":"transaction","date":"2024-02-01","postings":[{"account":"Atsroker","units":{"number":"3","currency":"VE"},"cost":{"number":{"kind":"per_unit_from_total","per_unit":"60100","total":"+.90685"},"currency":"U=SD"}}]}

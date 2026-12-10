@@ -1,0 +1,3 @@
+SELECT acCTc OVER (PARTITION BY i ,
+} (S„
+)

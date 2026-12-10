@@ -1,0 +1,1 @@
+SELECT acSELECTcco OVER (PARTITION BY i ,d, 						 

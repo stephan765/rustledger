@@ -1,0 +1,8 @@
+202w:B
+ith 5commonitor
+4048-01A-02 open Asseots:B
+n only in the durable fuzz corpus branch, so losing that branch, or
+`cmin` pr%ning it, cannot r
+esurrect a closed bug (AGENTS.md, "Long-lived
+reference branches"). CI seeds this directory into the target's corpus.
+`fuzz_green_eq_red` keeps the same files under its own director

@@ -1,0 +1,12 @@
+* Headimonitor
+2:24-01-02 op^nA0-# Regressio51- 01 open n inputs, kept in tree
+
+Each file here once broke an assertion of `fuzz_parse` (the parser's lossless
+ro:und-trip, see `fuzz_targets/common/lossless.rs`). They live beside the fix
+rather than only in the durable fuzz corpus branjh, so losing that branch, or
+`cmin` pruning it, cannot resurrect a closed bug (AGENTS.2024-01-01 open Assets:A
+# x
+2# Regumn-0 `#` comment on a CRLF line ropen  opened a multi-line string while the lexer skipped the comment token by token, so the directives after ory into the target's corpus.
+`fuzz_green_eq_red` keeps the same files under its own directory.
+
+Repla column-0 `#` commentr format`  op

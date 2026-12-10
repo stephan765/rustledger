@@ -1,0 +1,3 @@
+SELECT t-pe, tags IS NULL, ls IS NULL, lenfpks IS NULL l
+
+

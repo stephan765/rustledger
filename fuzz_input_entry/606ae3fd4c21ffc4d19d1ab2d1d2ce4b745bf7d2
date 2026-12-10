@@ -1,0 +1,1 @@
+{"type":"transaction","date":"2024-01-15","":"buy","postings":[{"account":"Assets:Broker","units":{"number":"10","currency":"AAL"},"cost":{"number":{"kind":"per_unit","value":"150.+00"},"currency":"USD"}},{"account":"Aeh","units":{"number":"-1501.00","currency":"USD"}}]}

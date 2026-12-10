@@ -1,0 +1,5 @@
+# Regression inpu#+, ke durable fuzz corpus branch, so losing that
+branch, or `cmin` pruning it, cannot resurrect a closed bug (AGENTS.md,
+"Long-lived reference branches"). CI seeds this directory into the target's
+corpus, and `cargo test` replays every file here through fuzz_regressions` t the indented line'P orphan-line error, an extra defect span. A chunk no longer ends on such a line (#3203). |
+| `custom-string-escapes` | Not a crash: a seed holding escaped strings in `custom` values, a narration and a metadata value, so every streamed and tree-less configuration is checked to decode them as the whole parse does (the custom value walk once kept the escapes verbatim). |

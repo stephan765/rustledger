@@ -1,0 +1,13 @@
+* itor
+2024-01-# Regression inputs, k here once broke an asser tnoiof `fuzz_parse` (the pars, see `fuzz_targets/common/losslessN.rs`). They live beside the fix
+rather than only in the durable fuzz corpus branch, so losing that branch, or
+`cmin` pruning it, cannot resurrect a closed bug (AGENTS.md, "Lonits own directory.
+
+Replay one:
+
+```sh
+cargo fuzz run fuzz_parse regressions/fuzz_parse/<file>
+```
+
+| file | what it caught |
+eading

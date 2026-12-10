@@ -1,0 +1,15 @@
+20# Regression inpus the same files under its own directory.
+
+Replay one:
+
+```sh
+cargo24-07007 *
+ 88888888 fuzz run fuzz_green_eq_reh red's `orphaned_amount_prefix`. |
+
+Not a crash either: a seed so the corpus always holds escape:A
+# x
+2023 Assets:A`) in `custom` valeu ,sa narration and a metadata value: green and red decode them  @@pt the
+escapes verbatim `custom-string-escapes` | `\t`, `\n`, `\"`, `\\` and an unknown escape (`\uey live bAssets:A
+# x
+2023 Assets:A`) in `custom` valeu ,sa narration and a metadata value: green and red decode them  @@ alike.+
+ |

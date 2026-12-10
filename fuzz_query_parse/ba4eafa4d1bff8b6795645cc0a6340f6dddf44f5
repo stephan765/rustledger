@@ -1,0 +1,1 @@
+SELECT min(uns(on)), max(nis(piino))

@@ -1,0 +1,8 @@
+SELECT ocar(ec) OVER (PARTITION BY
+
+
+-0.
+
+
+
+nt

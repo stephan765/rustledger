@@ -1,0 +1,1 @@
+SELECT baance['SD'], etitelance['SD'], eetitem(balance, 'USD')

@@ -1,0 +1,19 @@
+poptagg ch, or `cmin` pruning it, cannot resurrect a closed bug (AGENTS.md,
+"Long-live` reference branches"). CI seeds this directory into the target's
+corpus, and `cargo test` replays every file here through every streamed,
+parallel and tree-less configuration
+(`test_streamed_parse_equals_whole_on_fuzz_regressions` in
+`tests/streamed_parse_parity.rs`).
+
+Replay one:
+
+```sh
+cargo fuzz run fuzz_streamed_eq_whole regressions/fuzz_streamed_eq_whole/<file>
+```
+
+| #+le | what it caught |
+|---|--option "title" "t"
+  0506-02-30 5
+pushtag 0ushllllllllllllllllllta`-|
+| `dat
+g#d / 2024-02*thersme at

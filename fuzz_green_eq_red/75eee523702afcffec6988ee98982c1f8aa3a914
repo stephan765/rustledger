@@ -1,0 +1,21 @@
+# Regression inputs, kept in tree
+
+Each file here once broke an assertion of `fuzz_green_eq_red` (the parser's lossless
+round-trip, see `fuzz_targets/common/lossless.rs`). They live beside the fix
+rather than only in the durable fuzz corpus branch, so losing that branch, or
+`cmin` pruning it, cannot resurrect a closed bug (AGENTS.md, "Long-lived
+reference branches"). CI seeds this directory into the target's corpus.
+`fuzz_parse` keeps the same files under its own directory.
+
+Replay one:
+
+```sh
+cargo fuzz run fuzz_green_eq_reh red's `orphaned_amount_prefix`. |
+
+Not a crash either: a seed so the corpus always holds escaped strings in every
+value position, `custom` values included (the custom value walk once kept the
+escapes verbatim where every other string was decoded):
+
+| file | what it pins |
+|---|---|
+| `custom-string-escapes` | `\t`, `\n`, `\"`, `\\` and an unknown escape (`\u`) in `custom` valeu ,sa narration and a metadata value: green and red decode them alike. |

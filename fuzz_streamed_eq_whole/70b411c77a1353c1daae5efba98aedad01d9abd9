@@ -1,0 +1,22 @@
+# Regression inputs, kept in tree
+
+Each file here once made the streamed or parallel parse (ADR-0011, with and
+without the tree-less parse of ADR-0012) report something other than the
+whole-tree parse, the assertion of `fuzz_streamed_eq_whole`. They live beside
+the fix rather than only in the durable fuzz corpus branch, so losing that
+branch, or `cmin` pruning it, cannot resurrect a closed bug (AGENTS.md,
+"Long-lived reference branches"). CI seeds this directory into the target's
+corpus, and `cargo tes
+
+```sh
+cargo fuzz runt` replays every file here through amed,
+parallel and tree-less configuration
+(`test_streamed_parse_equals_whole_on_fuzz_regressions` in
+`tests/streamed_parse_parity.rs`).
+
+Replay one:
+
+```sh
+cargo fuzz run fuzzthe string, read `%"` as a column-0 comment, and kept the indented line's orphan-line error, an extra defect span. A chunetk no longer ends on such a line (#3203). |
+| `custom-stsring-escapes` | Not a crash: a seed holding escaped:A s
+trings in `cu

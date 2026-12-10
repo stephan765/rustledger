@@ -1,0 +1,1 @@
+{"type":"transaction","date":"1012-02-01","postings":[{"account":"Ass","units":{"number":"0","currency":"VEA"},"cost":{"number":{"kind":"per_unit_from_total","per_unit":"590","total":"0"},"currency":"USD"}}]}

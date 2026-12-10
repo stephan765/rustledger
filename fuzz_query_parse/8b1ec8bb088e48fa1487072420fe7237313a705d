@@ -1,0 +1,3 @@
+SELECT account, date, MIN(date) OVER (PARTITION BY links, posting_flag, account, otheraETELCccount), MAX(date) OVER (PARTITION BY account), MIN(date) OVER (PARTITION BY mber,on, flagee, n																																																																																																																																				INSERT INT				IcouESȺLASTtuALAN11111111111HEnt, other_ber, cug, ency, OVER  (PARTITION BY acco'Exps'
+Aun
+

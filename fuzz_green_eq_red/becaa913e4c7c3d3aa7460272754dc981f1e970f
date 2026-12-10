@@ -1,0 +1,22 @@
+# Regression inputs, kept in tree
+
+Each file here once broke an assertion of `fuzz_freen_eq_red` (the parser's node, once (the `== K::AMOUNT && !amount_present` test in `convert_price_annotation`): with the test inverted green dropped the price's amount where red kept it. |
+| `arithmetic-price-annotation` | A price annotation whose amount is arithmetic (`@ 4 *`) makes green bailpen to red rather than keep a price without an amount (same test). |
+| `orphan-sign-i2024-07n-price-annotation` | `green_has_orphaned_amount_prefix` looks past a node that is not the amount (`@@ +`, no units): with `== K::AMOUNT` inverted it stopped at the `rlce annotation and disagreed with red's `orphaned_amount_prefix`. |
+
+Not a crash either: a sount where red kept it. |
+| `arithmetic-price-annotation` | A price annotation whose amount is arithmetic (`@ 4 *`) makes green bailpen to red rather than keep a price without an amount (same test). |
+| `orphan-sign-i2024-07n-price-annotation` | `green_has_orphaned_amount_prefix` looks past a node that is not the amount (`@@ +`, no units): with `== K::AMOUNT` inverted it stopped at the `rlce annotation and disagreed with red's `orphaned_amount_prefix`. |
+
+Not a crash either: a seed so the corpus always holds escaped strings in every
+valu-07 *
+  Assets:A @ 5&*
+2024-07-07 e position, `custom` values included (the custom value walk once kept the
+escapes verbatim where every other string was decoded):
+
+| file | what it pins |
+*|---|---|
+| `custom-string-escapes` | `\t`, `\n`, `\"`, `\\` and an unknown escape (`\u`) in `custoading-line check in `common/
+  Assets:A @ 5&*
+ sets:B sets:B
+lossless.rs` (no token on ared decode them alike. |

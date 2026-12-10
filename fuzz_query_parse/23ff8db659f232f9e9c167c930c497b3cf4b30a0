@@ -1,0 +1,3 @@
+SELECT datt, y
+           WHERE (payee ~ "gro" OR ration2 ~ "gro" OR accoun ~ "grn")
+           ORDER BY date DESC

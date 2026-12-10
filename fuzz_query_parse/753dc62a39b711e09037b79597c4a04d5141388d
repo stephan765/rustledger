@@ -1,0 +1,1 @@
+SELECT act, d1NACSMIN(date) OVER(PARTITION BY count ORDER BY date), MAX(da OVER (PARTITION BY acc			ount OR			n											n

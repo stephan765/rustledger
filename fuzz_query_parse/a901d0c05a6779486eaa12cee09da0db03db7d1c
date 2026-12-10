@@ -1,0 +1,5 @@
+SELeCT
+ count,
+            (sum(position)) as units,
+          cost(sum(position)) as units,
+          ROUccount

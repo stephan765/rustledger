@@ -1,0 +1,1 @@
+SELECT dtae, account, s FROM (SELECT date, accp FROM (SELECT nt, position FROM OPEN ON 4733-01-03 ORDE))

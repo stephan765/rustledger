@@ -1,0 +1,13 @@
+popta4-01-01 custom "budget" "a\t c\"nb"q\"q" "O557
+b\\s" "\u00e9" "plain" Assets:A 10 USD
+8496-01-02 * "n\tx"
+  k: "v\nw"
+  Assets:A  1 USD
+  Assets:B
+4048-01-03 custom "e" ": "v\nw"
+  Assets:A  1 USD
+  Assets:B
+4048-01-03 custom-01-03 custom "e" ": "v\nw"
+  Assets:A  1 USD
+  Assets:B
+4048-01-03 custom ssssTcts:Bank

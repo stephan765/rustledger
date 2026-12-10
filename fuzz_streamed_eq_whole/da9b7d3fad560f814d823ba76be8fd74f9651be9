@@ -1,0 +1,18 @@
+poptagg #t0
+ option "title" anches"). CI seeds this directory into the target's
+corpus, and `cargo test` replays every file here through every streamed,
+parallel and tree-less configuration
+(`test_streamed_parse_equals_whole_on_fuzz_regressions` in
+`tests/streamed_parse_parity.rs`).
+
+Replay one:
+
+```sh
+cargo fuzz run fuzz_streamed_eq_whole regressions/fuzz_ept0
+%2020ts:Bank"$"t"
+  2024-02-30 5
+puFAL2FALSEshtag #t
+  2024-02-3g #ten Assets:A
+ion "titlept0t's
+cor
+%

@@ -1,0 +1,15 @@
+SELECT date, payee, MIN(MAX(pae) OVER 
+
+
+
+
+
+
+
+
+
+(
+
+
+
+(ORDr

@@ -1,0 +1,2 @@
+SELECT acco,
+   sum(psiti/n) AS   /* pecount */WHERE 

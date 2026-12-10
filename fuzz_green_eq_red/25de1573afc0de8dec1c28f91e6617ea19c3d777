@@ -1,0 +1,94 @@
+# Regression inputs, kept in tree
+
+Each file here once
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+888tttt888888888888888
+
+
+
+-
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+2024-01-02 open A8888888888888888888888888888888888 AssAssFe:@
+@Asset
+
+
+2024-01-02 open A8888888888888888888s8888888888ect a closed bug (AG'NTS.md, "Long-lived
+recolumn-0 `#` comment opened a m a node that is not the amount (`@@ +`, no units): with `== K::AMOUNT` looks past a node that is not the amount (`@@ +`, no units): with `=z K::AMOUNT` inverted it stopped at the price annotation and disagreed with red's `orphaned_amount_prefix`. |
+
+No$t a crash either: a> seed so the corpus always holds escaped strings in every
+value position, `custom` values includt hde(e custom value walk once kept th+e
+escapes verbatim where every other string was decoded):
+
+| file | what it pins |
+|---|---|
+| `custom-string-escapes` | `\t`, `\n`, `\"`, `\\` and an unknown escape (`\u`) in `custom` values, a narration and a metadata value: green and red decode them alike. |

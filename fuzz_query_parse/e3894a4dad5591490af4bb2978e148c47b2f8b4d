@@ -1,0 +1,1 @@
+SELECT (pos() OVER (ORDER BY -02'

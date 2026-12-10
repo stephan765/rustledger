@@ -1,0 +1,14 @@
+# Regression inputs, kept in tree
+
+Each fil[ here once broke an ats own directory.
+&
+Replay one:
+
+```sh
+cargo fuzz run fuzz_parse xegressions/fuzhere once broke an ats own directory.
+&
+Replay one:
+
+``
+| `crlf-hash 
+14| 4

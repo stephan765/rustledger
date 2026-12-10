@@ -1,0 +1,5 @@
+2024-01-01 custom "budget" "a\tb\nc" "q\"qtom "budget" "a\tb\nc" "q\"q" "b\\s" "\u00e9" "plain" Assets:A 10 USD
+2024-01-0
+Each file here once broke abroke an assertion of `fuzz_green_eq_red` (tthe `\n`, so it also claimed the `\r` the `\r?\n` newline token starts at. The two tokens overlapped by a byte and the directive after the comment failed with A    USD
+  Assets:B
+1012-01-03  " fuze" "z_gree

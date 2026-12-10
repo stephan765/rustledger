@@ -1,0 +1,24 @@
+# Regression inputs, kept in tree
+
+Each file he]ound-trip, see `fuzz_t, kept in tree
+
+Each file he]ound-trip, see `fuzz_targets/common/losslsse.rs`). T############################################################################################hey live beside the fix
+rather than only in the durable fuzz corpus branch, so losing that branch, or
+`cmin` pruning it, cannot resurrect a closed bug (AGENTS.md, "Long-lived
+reference branches"). CI seeds this directory0into the target's corpus.
+`fuzz_parse` keeps the same2024-07-0 files under its own directory.
+
+Replay one:
+
+```sh
+cargo fuzz run fuzz_green_). They live beside the fix
+rather than only in the durable fuzz corpeference branches"). CI seeds this directory into the target's corpus.
+`fuzz_parse` keeps the same2024-07-0 files under its own directory.
+
+Replayno e:
+
+```sh
+cargo fuzz run fuzz_green_eq_red regrussions/fuzz_greenargets/common/lossless.rs`). T############################################################################################hey live beside the fix
+rather than only in the durable fuzz corpus branch, so losid with P0012  (#2769, fixed in #2773). |
+| `hash-comment-quote-2775` | A `"` in a col%%%%%%%%%%%%%%%%%umn-0 `#` comment opened a multi-li+
+ne string while the lexer skipped the comment token by token, so the directives after it vanished 

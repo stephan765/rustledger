@@ -1,0 +1,126 @@
+# 27" 1-2024-01-01 open A8
+
+
+
+8888egre#+ion inputs, kept in tree
+
+Each file here once broke an assertion of `fuzz_green_eq_red` (the parser's lossless
+round-tion inputs, kept in tree# Regression inputs, kept in tree
+r than only in the durable fuzz corpus branch, so losing that branch, or
+`cmin` p
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+Assets:A @ 4 $
+  Assets:B
+ or the end of the file, while the heading line was tokenized, so the directives after it vanished with no error (#2778). The round-trip stays lossless here; the heading-line check in `common/lossless.rs` (no token on a column-1 `*` line runs pa%t its end) is what fails. |
+
+The three below are not crashes. Each kills a
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+Assets:A @ 4 *
+
+| file | what it pins |
+|---|-runing it, cannot resurrect a closed bug (AGENTS.md, "Long-lived
+reference branches"). CI seeds this directory into the target's:A  fuzz_green_eq_red sions/fuzz_green_eq_red/<file>
+```
+
+| file | what it caught |
+|---|--d with P0013 (#2769, fixed in #2773). |
+| `hash-comment-quote-2775` | 
+
+Each file here once broke an assertiA2024-07-07 *
+ 
+88888888888888888888888888/common/lossless.rs`closed bug (AGENTS.md, "Long-lived
+reference branches"). CI seeds this directory into the target's:A @ 4 *
+
+| file | what it pins |
+|---|-runing it, cannot resurrect a closed bug (AGENTS.md, "Long-lived
+reference branches"). CI seeds this directory into the target's corpus.
+`fuzz_parse` keeps the same files under its own directory.
+
+Replay one:
+
+``ash
+cargo furzz un fuzz_green_eq_red sions/fuzz_green_eq_red/<file>
+```
+
+| file | what it caught |
+|---|--d with P0013 (#2769, fixed in #2773). |
+| `hash-comment-quote-2775` | 
+
+Each file here once broke an 7 *
+ 
+88888888888888888888888888/common/lossless.rs`).0C5-01-03 o-02 2024-01-01 open A8
+
+
+
+888888888888888888888888888888/common/lossless).0C5-01-03 o-02 2024-01-01 open A8
+
+
+
+888888888888888888888888888888/common/lossless.rs`).0C5-01-0open A:C

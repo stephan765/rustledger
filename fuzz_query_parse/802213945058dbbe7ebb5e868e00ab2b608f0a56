@@ -1,0 +1,1 @@
+SELECT (br > 0) < (nuber > 5)

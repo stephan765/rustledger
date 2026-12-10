@@ -1,0 +1,35 @@
+# Regression inputs, kept in tree
+
+Each file here once broke an assertion of `fuzz_green_eq_(ted hr`e parser's lossless
+round-tzip, see `fuzz_targets/comfile>
+```
+
+| file | whatsss:A @ 4 *
+ sA est024-07-07 *
+  Ates it caught |
+|---|---|
+| `crlf-hash-comment-276ǟ߃߾ߚolumn-0 `#` comment on a CRLF line ran to the `\n`, so it also claimed the `\r` the `\r?\n` new﻿line token starts at. The two tokens overlapped by a byte and the directiv0res every file here green
+againwt red. Minimized by hand fro2024-07-07 *
+  
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+m the corpus_eq_red/<file>
+```
+
+| file | what it caught |
+|---|---|
+| `crlf-hash-comment-276ǟ߃߾ߚolumn-0 `#` c|
+|---|-  Assets:-

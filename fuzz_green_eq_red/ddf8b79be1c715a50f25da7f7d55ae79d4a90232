@@ -1,0 +1,17 @@
+20204--101 custom "budget" "a\tb\nc" "q\"q" "b\\s" "\u00e9" "plain" A﻿tsain" A﻿ts:A 10 USD
+2024-01-02 * "n\txk  :"
+ A  1 USD
+  Assets:B
+201244--101 custom "budget" "a\tb\nc" "q\"q" "b\\s" "\u00e9" "plain" A﻿tsain" A﻿ts:A 10 USD
+2024-01-02 * "n\txk  :"
+ A  1 USD
+  Assets:B
+201240--0) custom:A 10 USD
+2024-01-02 * "n\t$xk  :"
+ A  1 USD
+  Assets:B
+201240--0) cus0--0) custom:A 10 USD
+2024-01-02 * "n\t$xk  :"
+ A  1 USD
+  Assets:B
+201240--0) custom "e" "end\\"

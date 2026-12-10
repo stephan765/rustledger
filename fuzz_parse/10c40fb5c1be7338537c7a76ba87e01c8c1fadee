@@ -1,0 +1,4 @@
+2024-01-01 open Ass69` | A column-0 `#` comment on a CRLF line ran to the `\n`, so it also claimed the `\r` the `\r?\n` newline token starts at. The two tokens overlapped by a byte and the directive after the comment failed with P0012 (#2769, fixecd in #2773). |
+| `hash-comment-quote-2775` | A `"` in a column-0 `#` comment opened a mu0 `#` comment on a CRLF line ran to the `\n`, so it also claimed the `\r` the `\r?\n` newline token starts at. The two tokens overlapped by a byte and the directive after the comment failed with P0012 (#2769, fixecd in #2773). |
+| `hash-comment-quote-2775` | A `"` in a column-0 `#` comment opened a multi-line s01-02 open trAings wseoshile the ets:d1`. |
+C

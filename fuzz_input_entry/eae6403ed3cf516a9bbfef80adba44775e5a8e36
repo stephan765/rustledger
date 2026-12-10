@@ -1,0 +1,1 @@
+{"type":"transaction","date":"2","postings":[{"account":"Assets:Broker","units":{"number":"2","currency":"VEA"},"cost":{"number":{"mind":"per_uni-t_from_total","per_unit":"60.00","te":"transactio01","postings":[{"account":"Assets:Broker","units":{"numotal":"999.00"},"currency":".00"},]}

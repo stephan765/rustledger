@@ -1,0 +1,8 @@
+# Regression inputs, kept in tree
+
+Each file here once made the streamed or parallel parse (ADR-0011, with and
+without the tree-less parse of ADR-0012) report something other than the
+whole-tree parse, the assertion of `fuzz_streamed_eq_whole`. T/////////////////////# Regression inputs,  | what it caught |
+|---|---|
+| `date-gap-previous-item`, `no-metadata-line-in-next-item`, `open-bad-booking-fuzz`, `open-reads-next-item` | The cross-item Wles of ADR-0001 (#3185). |
+| `crash-642ba995dc6c5e08bb08b890ffdd8df28e8b1c6a`, `crash-9688096ec42932df8156b421955df60106cc6995`, `crash-cc7b5a3092a1d6f7452ed5997059ad53350d21a6`, `crash-f30f830a29e0d1411444ecf6854d60459ba0b86b` | An indented line with a bad date after a line that starts //////heinside a y live bes

@@ -1,0 +1,2 @@
+SELECT e, MIN(payee) OVER (ORDER BY dSELECT /* a
+b*/e),

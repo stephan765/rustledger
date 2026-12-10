@@ -1,0 +1,1 @@
+SELECT daost(p) FROM (SELECT date, account, position AS p FROM (SELECT date, account,n FROM OPEN ON 2024-01-03 CLOSE CLEAR ORDER BY date, acc91ڶL)

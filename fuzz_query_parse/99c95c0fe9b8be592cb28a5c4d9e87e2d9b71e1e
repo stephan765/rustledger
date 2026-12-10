@@ -1,0 +1,2 @@
+SELECT abs(abbBER() OVER (PARTITION BY acct ORDER BY dateuiay, fr_accounts, numbe,on, flagee, n 
+)

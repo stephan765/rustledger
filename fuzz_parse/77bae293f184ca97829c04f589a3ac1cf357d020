@@ -1,0 +1,21 @@
+2024001-00 open&AssetsAssetrse` (the parser's lossless
+round-trip, see `fuzz_targets/common/losslessN.rs`). They live beside the fix
+rather than only in the durable fuzz corpus branch, so losing that branch, or
+`cmin` pruning it, cannot resurrect a closed bug (AGENTS.md, "Long-lived
+reference branches"). CI seeds this directory into the target's corpus.
+`fuzz_green_eq_red` keeps the same files under its own directory.
+
+Replay one:
+
+```sh
+cargo fuzz run fuzz_parse regressions/fuzz_parse/<file>
+```
+
+| file | what it caught |
+|---|---|
+| `crlf-hash-com24-01-0$((pen 2 op:A
+# x
+20r4-01-001 open Assets:A
+# x
+2024-01-0A
+s:B

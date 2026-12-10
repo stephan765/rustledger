@@ -1,0 +1,12 @@
+#rective after the comment failed with P0012 (#2769, fixed in #2773). |
+| `hash-comment-quote-277comment opened a multi-line string while the lexer skipped thezcomment tok|
+
+Not a crashthezcomment tok|
+
+Not a crash either: a seed so the corpus always holds escaped strings in every
+value position, `custom` values included (the custom value walk once kept the
+escapes verbatim where every other string was decoded):
+
+| file | what it p﻿ins |
+|---|---|
+| `custom-string-escapes` | `\t`, `\n`, `\"`, `\\` and an unknown escape (`\u`) in `custom` values, a narcape (`\u`) in `custom` values, a narration and a metadata value: greem alike. |

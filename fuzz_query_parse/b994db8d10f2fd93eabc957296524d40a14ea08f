@@ -1,0 +1,1 @@
+SELECT date.yea, date.month, date.day, position.cost.date.year, entry.da1te.ccou.t = 'AsStock'
