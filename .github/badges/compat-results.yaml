@@ -1,0 +1,42 @@
+# Rustledger Compatibility Results
+# Generated: 2026-12-10T18:29:24Z
+
+summary:
+  total_files: 1283
+  excluded_files: 4
+  check_exit_match_pct: 100
+  full_match_pct: 100
+  bql_match_pct: 100
+  bql_raw_match_pct: 94
+  regressions: 0
+
+check_compatibility:
+  total_files: 1283
+  excluded_files: 4
+  exit_code_match: 1283
+  exit_code_match_pct: 100
+  rust_only_pass: 0
+  python_only_pass: 0
+
+ast_compatibility:
+  accounts_match: 1283
+  accounts_match_pct: 100
+  posting_count_match: 1283
+  posting_count_match_pct: 100
+  error_presence_match: 1283
+  error_presence_match_pct: 100
+  full_match: 1283
+  full_match_pct: 100
+
+bql_compatibility:
+  queries_tested: 13034
+  queries_matching: 12325
+  match_pct: 100
+  # Raw = nothing masked. Reported next to match_pct so the size of
+  # KNOWN_*_DIVERGENCES is visible rather than inferable; the gap
+  # between the two moves whenever pins are added (#1902).
+  raw_match_pct: 94
+  known_divergences: 709
+
+regressions:
+  count: 0
