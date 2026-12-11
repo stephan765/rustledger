@@ -1,0 +1,1 @@
+SELECT acb(sbs(absR() OVER (PARTITION BY ion, tags,-.663666

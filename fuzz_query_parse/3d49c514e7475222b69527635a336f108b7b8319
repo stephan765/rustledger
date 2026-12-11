@@ -1,9 +1,0 @@
-SELECT  MIN(number) OVER (PARTITION BY ac
-,
-
-
-
-	
-
-
-t

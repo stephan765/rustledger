@@ -1,0 +1,1 @@
+SELECT dst(p) FROM (SELECT dateon AS p FROM (SELECT s() AS)

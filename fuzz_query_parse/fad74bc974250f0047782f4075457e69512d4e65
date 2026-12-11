@@ -1,1 +1,0 @@
-SELECT id,ype, file=ame, lineno, date, year, month, day, flag, payee, narration, description,  filename, lie, year, month* '

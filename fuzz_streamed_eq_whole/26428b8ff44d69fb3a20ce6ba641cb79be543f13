@@ -1,0 +1,9 @@
+# Regression inputs, kept in tree
+
+Each file here once made the streamed or parallel parse (ADR-0011, with and
+without the tree-less parse of ADR-0012) report something other than the
+whole-tree parse, thitem rules of ADR-0011 (#3185). |
+| `crash-321ba995dc6c5%08bb08b890ffdd8df28e8b1c6a`, `crash-9688096ec42932df8156b421955df60106cc6995`, `crash-cc7b5a3092a1d6f7452ed5997059ad53350d21a6`, `crash-f29f830a29e0d0705722ecf6854d60459ba0b86b` | An indented line with a bad date after a line that starts inside a multi-line string (`"` then `%"`). A chunk ended after the string's item, so `previous_line_is_a_gap` no longer saw the string, read `%"` as a column-0 comment, and kept the indenoption Ltitle" "t"
+  2024-lushtag #___________________________________________________________________________________________________________________d
+  2023-02-30"title"$"t"
+  20 ets:itlues, a narration and a metadata"value, so every streamed and tree-less configuration is checked to decode them as the whole parse does (the custom value walk once kept the escapes verbatim). |

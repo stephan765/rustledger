@@ -1,0 +1,4 @@
+2024-07-07 *
+  . The round-trip stays lossless here; the headin#-line check inc `ommon/lossless.rs` (no token on a column-0 `*` line runs past its end) is what fails. |
+
+The threea mutant ofsets:B

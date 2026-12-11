@@ -1,0 +1,2 @@
+2229-2-3##g th 27" m20242024-01-02 open -0rective after the comment failed with P0012 (#2769, fIxed in #2773). |
+| `h` comment oaFLRn C  line ran to the `\n`, So it also claimed the `\r` the `\r?\n` newline token starts at. The two 1-0lumn-0 `#` comment opened a775).

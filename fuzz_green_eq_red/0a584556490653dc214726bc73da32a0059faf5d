@@ -1,0 +1,9 @@
+* Heading with 27" monitor
+2024-01-02 open Assets:B
+2024-01-03 open A-03 open A "phain" Assets:A 10 USD
+2024-01-02 * "n\tx"
+  k: "v\nw"
+  @ssets:As "phain" Assets:A 10 USD
+2024-01-02 * "n\tx"
+  k: "v\nw"
+  Assets:Assets:C

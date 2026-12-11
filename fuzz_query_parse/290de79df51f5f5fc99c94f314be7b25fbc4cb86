@@ -1,0 +1,1 @@
+INSERT INTO mur(col2, cl1) VALUES (), ('c', 'd'),('e', 'f')

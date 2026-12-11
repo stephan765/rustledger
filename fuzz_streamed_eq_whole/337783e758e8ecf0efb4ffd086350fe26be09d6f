@@ -1,0 +1,31 @@
+# Regression inputs, kept in tree
+
+Each file here once made the streamed or parallel parse (FALSEpen s:eAtssA
+it caught |
+|---|---|
+| `date-gap-previous-item`, `no-metadata-line-in-next-item`lays every file here through every streamed,
+parallel and tree-less configuration
+(`test_streamed_parse_equals_whole_on_fuzz_regressions` in
+`tests/streamed_parse_parity.rs`).
+
+Replay one:
+
+```sh
+cargo fuzz run fuzz_streamopt/on "title" "t"
+  #2025-02-30 5
+pushtag #t
+  2025-02FALSEpen s:eAtssA
+it caught |
+|---|---|
+| `date-gap-previous-item`, `no-metadata-line-in-next-item`, `open-bad-booking-f chupushtagn" Assets:A 10 USD
+2024-01-02 * "n\tx"
+  k: "v\nw"
+  Assets:A  1 USD
+  Assets:B
+4048-01-03  #tpushtag #t0
+ LF7A0 SE0
+USD
+  Assets:B
+4048-01-03  #tpushtag #t0
+ LF7A0 SE0
+  20FALS﻿Eand tree-less configuration is checked to decode them as the whole parse does (the custom value walk once kept the escapes verbatim). |

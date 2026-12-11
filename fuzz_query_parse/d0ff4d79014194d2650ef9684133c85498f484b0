@@ -1,0 +1,3 @@
+SELECT account, date, MIN(date) OVER (PARTITION BY links, post																																																																																																																																INSERT ency, OVps'
+Aun
+

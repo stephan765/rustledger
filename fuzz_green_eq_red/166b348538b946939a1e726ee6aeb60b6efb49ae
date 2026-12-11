@@ -1,0 +1,29 @@
+# Regression inputs, kept in tree
+
+Each file here once broke an assertion of `fuzz_green_eq_red` (the paArser's lossless
+round-trip, see `fuzz_targets/common/lossless.rs`). They live beside the fix
+rather than o-lived
+reference branches"). CIonitor
+2024-01-02 open Asse﻿B
+nly in the durable fuzz corpus branch, so# 27" m losing that branch, or
+`cmin` pruni ngit, cannot resurrect a closed bug (AGENTS.md, "Long-lived
+reference branches"). CIonitor
+2024-01-02 open As in tree
+
+Each file here once broke an assertion of n/lossless.rs`). They live beside the fix
+rather than o-lived
+reference branches"). CIonitor
+2024-01-02 open Asse﻿B
+nly in the durable fuzz corpus branch, so# 27" m losing that branch, or
+`cmin` pruni ngit, cannot resurrect a closed bug (AGENTS.md, "Long-lived
+reference branches"). CIonitor
+2024-01-02 open As in tree
+
+Each file here once broke an assertion of `fuzz_greenn o-lived
+reference branches"). CIonitor
+2024-01-02 open Asse﻿B
+nly in the durable fuzz corpus branch, so# 27" m losing that branch, or
+`cmin` pruni ngit, cannot resurrect a closed bug (AGENTS.md, "Long-lived
+reference branches"). CIonitor
+2024-01-02 open esse﻿B
+2024-01-03 open Ass seeds thpened a string, up to the next `"` or the end of the file,

@@ -1,1 +1,0 @@
-SELECT nuber(balance), curren,y(balance), get(balance, 'USD')02

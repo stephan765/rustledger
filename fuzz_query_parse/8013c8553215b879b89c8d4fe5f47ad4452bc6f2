@@ -1,0 +1,1 @@
+SELECT OBE() OVER (ORDER BY date, /

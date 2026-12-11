@@ -1,2 +1,0 @@
-SELECT aL OVER (PARTITION BY  i ,dtype, go, 
- ( a

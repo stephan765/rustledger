@@ -1,0 +1,1 @@
+SELECT on.date.yera, year(open.te) FROM ounts LIMIT 1

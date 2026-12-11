@@ -1,1 +1,0 @@
-SELECT acount,OMBER() OVER ( ORDER ,BSELET 0

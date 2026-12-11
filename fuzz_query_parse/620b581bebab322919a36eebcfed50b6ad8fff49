@@ -1,0 +1,2 @@
+SELECT acco,
+  m(ps) AS   /* pecount */WHERE 

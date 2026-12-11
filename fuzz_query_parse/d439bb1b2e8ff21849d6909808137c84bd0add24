@@ -1,1 +1,0 @@
-SELECT abs(absR() OVER (PARTITION BY acction, tags, links, po, tags, link, pos, accilename, )

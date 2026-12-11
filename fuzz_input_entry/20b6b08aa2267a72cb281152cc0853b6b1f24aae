@@ -1,0 +1,2 @@
+{"type":"transaction","date":"2024-01-15","flag":"*","narrations":[{"account":"Assets:Broker","u|||||||nits":{"number":"10","currency":"AAPL"},"cost":{"number":{"kind":"per_it","value":"150.00"},"currency":"USD"}},{"account":"Asset:Cash","units":{"number":"-0750.00","currency":"USD"}}]}
+L"},

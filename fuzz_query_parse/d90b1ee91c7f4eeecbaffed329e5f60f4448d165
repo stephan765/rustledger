@@ -1,0 +1,1 @@
+SELECT ('Ca' IN ('a', 'b')1

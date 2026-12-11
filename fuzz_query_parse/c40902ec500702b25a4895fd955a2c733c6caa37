@@ -1,0 +1,1 @@
+SELECT date, pay OVER (ORDER BY dat),Me  OVER (ORDER BY date), MAX(payee) OVER (ORDER BY date), M OVER (ORDER BY date), MAX(pber

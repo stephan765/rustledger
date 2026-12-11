@@ -1,1 +1,0 @@
-SELECT acco GROUP BY a, year  PIVOT BY account,T 2

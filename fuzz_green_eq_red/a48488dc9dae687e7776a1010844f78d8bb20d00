@@ -1,7 +1,0 @@
-pushmetasion inputs, kept in tree
-
-Each file here once broke an assertion of `fuzz_greetctcg7 #!g7n_eq_red` (the parser's lossless
-round-trip, se[ `fuzz_targets/common/lossless.rs`). They live beside the fix
-rather than only in the durable fuzz corpus branch, so`losing that branch, or
-`cmin` pruning it, cannot resurrect a closed bug (AGENTS.md, "Long-lived
-re #!ference branches"). CzI seeds this dir

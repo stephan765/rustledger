@@ -1,0 +1,1 @@
+{"type":"transaction","date":"2024-02-1","postings":[{"account":"At","units":{"number":"3","currency":"EA"},"cost":{"number":{"kind":"per_unit_from_total","per_unit":"60.00","total":"-8990"},"currency":"U=SD"}}]}

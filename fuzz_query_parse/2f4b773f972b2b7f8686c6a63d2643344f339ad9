@@ -1,0 +1,3 @@
+SELECT acSELECTco OVER (PARTITION BY  i ,dtype, 
+b,ac(  coa
+)

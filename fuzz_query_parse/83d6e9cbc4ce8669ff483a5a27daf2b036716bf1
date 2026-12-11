@@ -1,0 +1,3 @@
+SELECT dAX(p) OVER
+
+

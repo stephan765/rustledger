@@ -1,0 +1,1 @@
+{"type":"transaction","date":"2024-21","postings":[{"account":"A)r","units":{"number":"4","currency":"VEA"},"cost":{"number":{"kind":"per_unit_from_total","per_unit":"30.00","total":"20.00"},"currency":"USD","merge":"1=1888"}}]}

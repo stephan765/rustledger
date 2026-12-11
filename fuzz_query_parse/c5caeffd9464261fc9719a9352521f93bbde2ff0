@@ -1,0 +1,2 @@
+SELECT aSELc OVER (PARTITION BY  i , n  
+eunt

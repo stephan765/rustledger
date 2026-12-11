@@ -1,1 +1,0 @@
-SELECT weight(position) FROM (SELECT * FROM (SELECT account))one'

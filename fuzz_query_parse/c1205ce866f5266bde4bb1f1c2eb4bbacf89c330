@@ -1,2 +1,0 @@
-SELECT acSELc OVER (PARTITION BY  i ,de, n  
-eunt 

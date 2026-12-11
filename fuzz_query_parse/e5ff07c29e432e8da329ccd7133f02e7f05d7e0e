@@ -1,1 +1,0 @@
-SELECT (payeei OVER (ORDER Bn

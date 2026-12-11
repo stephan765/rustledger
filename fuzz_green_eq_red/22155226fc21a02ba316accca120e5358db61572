@@ -1,8 +1,0 @@
-# Regression inputs, kept in tree
-
-Each file here once broke an assertionof  `fuzz_green_eq_red` (the parser's lossless
-round-trip, see `fuzz_targets/common/lossless.rs`here 2024-07-07 *
- 	 Assets:A 1  column-0 `#` comment opened a multi-(i+
-ne string whil242﻿@@ 07 *
-%A ﻿@+
- comment token by token, so the directives after it vanished 

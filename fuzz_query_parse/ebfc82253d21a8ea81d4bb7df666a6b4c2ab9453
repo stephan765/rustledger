@@ -1,0 +1,17 @@
+SELECT ( mb() OVER (PARTITION BY er,N   
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+0'

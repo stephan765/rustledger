@@ -1,0 +1,2 @@
+SELECT acSELECTo OVER (PARTITION BY  i ,
+Sÿ

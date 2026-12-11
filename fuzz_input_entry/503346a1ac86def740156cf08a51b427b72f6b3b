@@ -1,0 +1,1 @@
+{"type":"transaction","date":"2024-02-01","postings":[{"account":"s:Broker","cost":{"number":{"kind":"per_unit_from_total","per_unit":"","total":"1200"},"currency":"USD","dAtb":"USD"}}]}

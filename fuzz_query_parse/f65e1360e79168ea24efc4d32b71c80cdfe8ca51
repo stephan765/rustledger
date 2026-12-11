@@ -1,1 +1,0 @@
-SELECT coun OVER (PARTITION BY aount, *)

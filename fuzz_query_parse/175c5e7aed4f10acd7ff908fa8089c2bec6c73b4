@@ -1,1 +1,0 @@
-SELECT account(date) OVER (PARTITION BY listing_flag, 																																			Ie)

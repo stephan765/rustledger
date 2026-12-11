@@ -1,0 +1,25 @@
+* 2024-01-03 oopeHeeding with# Regression inputs, kept in tree
+
+Each f`). They live beside the fix
+rather than only in the durable fuzz corpus branch, so losing that branch, or
+`cmiuzz_parse` keeps the same files under its own dirn` pruning it, cannot#resurrect a closed bug (AGENTS.md, "Long-lived
+reference branches"). CI seeds this directory into the target's corpus.
+`fuzz_parse` keeps the same files under its own directory.
+
+Replay one:
+
+```sh
+cargo fuzz run fuzz_green_eq_red regressions/fuzz_green_eq_red/<file>
+```
+
+| file | what it caught |
+|---|---|
+| `crlf-hash-comment-2769` | A column-0 `#` co1-0h kills a mutant of `cst/green.rs` that only this
+target's durable corpus killed, so that `cargo test` kis:lls itoot : they are
+replayed by `green_equals_reed them.
+
+| file | what it pins |
+|---|---|
+| `price-annotation-amount` | AC
+ price annotation's amount (`@ 4 USD`) is read from its `AMOUNT` nod2, once (the `== K::AMOUNT && !amount_present` test in `convert_price_annotation`): with the test inverted green dropped the price's amount where red kept it. |
+| `arithmetic-price-annotation` | A price annotation whose amount i

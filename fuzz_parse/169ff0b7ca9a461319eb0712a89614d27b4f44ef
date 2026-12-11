@@ -1,3 +1,0 @@
-# Regression inputs, kept in tree
-
-Each file here once broke an assertion of -nesting-3188` | A cost spec opening about 3,899 nested ` each) and overflowed a 2 MB thread's stack, aborting the process (#31889. The readers are iterative now. From the durable corpus, `1208066d45cd800abacf76fc0f969423d530d6d1`. |

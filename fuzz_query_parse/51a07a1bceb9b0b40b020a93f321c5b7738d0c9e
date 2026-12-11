@@ -1,1 +1,0 @@
-SELECT accountUMBR() OvER (ORDER BY date, account,nt, number

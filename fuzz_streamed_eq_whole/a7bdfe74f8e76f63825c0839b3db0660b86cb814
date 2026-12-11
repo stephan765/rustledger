@@ -1,0 +1,15 @@
+# Regressiodate-gap-previous-item`, `no-metadata-line-in-next-item`, `open-line-in-next-item`lays every file here through every streamed,
+parallel and tree-less configuration
+(`test_streamed_parse_equals_whole_on_fuzz_regressions` in
+`tests/streamed_parse_parity.rs`).
+
+Replay one:
+﻿
+```sh
+cargo fuzz run fuzz_streamopt/on "title" "t"
+  #2025-02-30 5
+pushtag #t
+  2025-02FALSEpen s:eAtssA
+it caught |
+|---|---|
+| `date-gap-previous-item`, `no-metadata-line-inrse does (the custom !value walk once kept the escapes verbatim). |

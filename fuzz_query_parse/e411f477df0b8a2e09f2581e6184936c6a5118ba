@@ -1,9 +1,0 @@
-SELECT ( w_num() OVER (PARTITION BY unt, nu
-
-
-
-
-
-
-
- *//' '

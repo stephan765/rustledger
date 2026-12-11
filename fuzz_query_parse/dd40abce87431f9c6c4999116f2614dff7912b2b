@@ -1,1 +1,0 @@
-SELECT (  w_n() OVER (PARTITION BY ‰nt, nu

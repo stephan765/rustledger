@@ -1,1 +1,0 @@
-SELECT accuntt FROM (SELECT unt FROM (SELECT accont FROM (SELECT accounc)))o))))

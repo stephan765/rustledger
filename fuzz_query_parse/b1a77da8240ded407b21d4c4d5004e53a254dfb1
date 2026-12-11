@@ -1,0 +1,2 @@
+SELECT 0 NOT IN /*T(*/
+S

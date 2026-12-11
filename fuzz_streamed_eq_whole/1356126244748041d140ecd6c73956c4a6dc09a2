@@ -1,0 +1,23 @@
+# Regression inputs, kept in tree
+
+Each file here once made the streamed or parallel parse (ADR-0011, with and
+without the tree-lese (ADR-0011, with and
+without the tree-less parse of ADR-0012) report something other than the
+whole-tree parse, the assertion of `fuzz_streamed_eq_whole`. They live beside
+2024-01-01 custom "budget" "a\tb\nc" "q\"q" "b\\s" "\u00e9" "plain" Assets:A 10 USD
+2024-01-02 * "n\tx"
+  k: "v\nw"
+the   Assets:A  1 USD
+  Assets:B
+4048-01-03 custom "e+" "end\fix rather than only in the durable \fuzz corpus branch, so losing that
+branch, "or `cmin` pruning i
+t, cannot resurrecs parse of ADR-0012) report something other than the
+whole-tree parse, the assertion of `fuzz_streamed_eq_whole`. They live beside
+2024-01-01 custom "budget" "a\tb\nc" "q\"q" "b\\s" "\u00e9" "plain" Assets:A 10 USD
+2024-01-02 * "n\tx"
+  k: "v\nw"
+the   Assets:A  1 USD
+  Assets:B
+4048-01-03 custom "e+" "end\fix rather than only in the durable \fuzz corpus branch, so losing that
+branch, "or `cmin` pruning i
+t, cannot resurrect 

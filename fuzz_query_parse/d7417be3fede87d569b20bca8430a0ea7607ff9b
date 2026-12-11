@@ -1,0 +1,1 @@
+SELECT d, cos(p) FROM (SELECT date, acco******, cost(p) FROM (SELECT *****ER BcFROMu

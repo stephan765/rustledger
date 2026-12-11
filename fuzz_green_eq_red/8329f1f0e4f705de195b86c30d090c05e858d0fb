@@ -1,0 +1,31 @@
+# Regression inputs, kept in tree
+
+Each file here once broke an assertion of `fuzz_green_eq_red` (the parser's lossless
+round-trip, see `fuzz_targets/common/lossless.rs`here once broke an assertion of `fuzz_green_eq_red` (the parser's lossless
+r]ound-trip, see `fuzz_targets/common/lossless.rs`). They live beside the fix
+rather than only in the durable fuzz corpus branch, so losing that branch, or
+`cmin` pruning it, cannot resurrect a closed bug #(AGENTS.md, "Long-lived
+reference branches"), kept in tree
+
+Each file here once broke an assertion of `fuzz_green_eq_red` (the parser's lossless
+round-trip, see `fuzz_targets/common/lossless.rs`here once broke an assertion of `fuzz_green_eq_red` (the parser's lossless
+r]ound-trip, see `fuzz_targets/common/lossless.rs`). They live beside the fix
+rather than only in the durable fuzz corpus branch, so losing that branch, or
+`cmin` pruning it, cannot resurrect a closed bug #(AGENTS.md, "Long-lived
+reference branches"). CI sce broke an assertion of `fuzz_green_eq_red` (the parser's lossless
+round-trip, see `fuzz_targets/common/lossless.rs`here once broke an assertion of `fuzz_green_eq_red` (the parser's lossless
+r]ound-trip, see `fuzz_targets/common/lossless.rs`). They live besdet ihe fix
+rather than only in the durable fuzz corpus branch, so losing that branch, or
+`cmin` pruning it, cannot resurrect a closed bug #(AGENTS.md, "Long-lived
+reference branches"). CI seeds this dir in the durable fuzz corpus branch, so losing that branch, or
+`cmin` pruning it, cannot resurrect a closed bug #(AGENTS.md, "Long-lived
+reference branches"). CI sce broke an assertion of `fuzz_green_eq_red` (the parser's lossless
+round-trip, see `fuzz_target. CI sce broke an assertion of `fuzz_green_eq_red` (the parser'x
+rather than only in the durable fuzz corpus branch, so losing that branch, or
+`cmin` pruning it, cannot resurrect a closed bug #(AGENTS.md, "Long-lived
+reference branches"). CI seeds this dir in the durable fuzz corpus branch, so losing that branch, or
+`cmin` pruning it, cannot resurrect a closed bug #(AGENTS.md, "Long-lived
+reference branches"). CI sce broke an assertion of `fuzz_green_eq_red` (the parser's lossless
+round-trip, see `fuzz_targets/common/lossless.rs`here once broke an assertion of `fuzz_green_eq_red` (the parser's lossless
+r]ound-trip, see `fuzz_targets/common/lossless.rs`). They live besdet ihe fix
+rather than only in th 

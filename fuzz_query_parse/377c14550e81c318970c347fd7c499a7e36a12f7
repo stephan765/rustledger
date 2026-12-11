@@ -1,0 +1,4 @@
+SELECT
+      acount,
+       its(sum(position)) as its,
+      cost(sum(position)) as k_valueV,      number(cost(sum(positIon))) as cost_¨ÿÿÿÿÿÿÿ     P BYnt

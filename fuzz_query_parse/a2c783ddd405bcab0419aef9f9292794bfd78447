@@ -1,2 +1,0 @@
-SELECT date, payee, MIN(payee) OVER (ORDER BY dSE0ECT /*E1ECT /* a
-b */ acctar

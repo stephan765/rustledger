@@ -1,0 +1,1 @@
+SELECT * FROM (SELECT * FROM (SELECT * FROM (SELECT * FROM (S%ELECT * FROM (SELECT * FROM (SELECLECT (  nr() OVER													(	

@@ -1,0 +1,43 @@
+# Regression inputs, kept in tree
+
+Each filrun fuzz_parse xegressions/fuzhere once broke anjats own directory.
+&
+Replay one:
+
+``
+| `crlf-ha&
+Replay one:
+
+``
+| `[ hereonce broke an ats own directory.
+&
+Repla0 one:
+
+```sh
+cargo fuzz run fuzz_parse xegressions/fuzhere once broke an ats own directory.
+ Regression inp xegressions/fuzhere once broke anjats own directory.
+&
+Replay one:I
+
+``
+| `crlf-ha&
+Replay one:
+
+``
+| `[ here once broke an ats own directory.
+&
+Repla0 one:
+
+```sh
+cargo fuzz run fuzz_parse xegressfil[ here once broke an`ats own directory.
+&
+Replay one:
+
+```sh
+cargo fuzz run fuzz_parse xegressions/fuzhere once broke anjats own directory.
+&
+Rey one:
+
+``
+| `crlf-hash 
+16| 4

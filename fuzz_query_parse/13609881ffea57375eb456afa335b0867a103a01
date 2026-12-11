@@ -1,1 +1,0 @@
-SELECT yearad(te) AS y, mnth(d																																		RO

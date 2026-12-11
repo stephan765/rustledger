@@ -1,0 +1,1 @@
+SELECT abs(absR() OVER (PARTITION BY acc, s, links, po, tags, link, pos, accilename, )

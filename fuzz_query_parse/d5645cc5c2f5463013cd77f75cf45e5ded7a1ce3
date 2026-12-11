@@ -1,6 +1,0 @@
-SELECT
-        acount,
-       its(sum(position)) as units,
-           cost(sum(position)) as k_valueV,
-             number(cost(sum(positIon))) as cost_num
-         P BYnt

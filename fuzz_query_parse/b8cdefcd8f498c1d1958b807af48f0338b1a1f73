@@ -1,1 +1,0 @@
-SELECT account, year, sum(number) FROM #postings GROUP BY account, year PIVOT BY account, yearSELECT account, year,UP BY account, year PIBY account, year

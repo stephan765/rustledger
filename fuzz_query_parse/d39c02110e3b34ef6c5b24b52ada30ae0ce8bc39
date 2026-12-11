@@ -1,0 +1,1 @@
+SELECT ae, MIN(date) OVER (PARTITION BY accont), MAX(date) OVER (PARTITION BY at), mIN(date) OVER (PARTITION BY accate), )

@@ -1,0 +1,1 @@
+{"type":"transaction","date":"4311-02-01","postings":[{"account":"roker","units":{"number":"1","currency":"VEA"},"cost":{"number":{"kind":"per_unit_from_total","per_unit":"2","total":"-0000555555555.55519261365"},"currency":"USD"}}]}

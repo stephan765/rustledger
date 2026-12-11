@@ -1,1 +1,0 @@
-SELECT  t, UMBE%R() OVER(JOURNAL

@@ -1,0 +1,1 @@
+SELECT ROW_XU1MBER() OVER (PARTITION BY accouL(bJ/

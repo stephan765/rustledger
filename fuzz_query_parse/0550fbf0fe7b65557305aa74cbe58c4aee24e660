@@ -1,0 +1,2 @@
+SELECT t(psi)
+GROUP BY (E

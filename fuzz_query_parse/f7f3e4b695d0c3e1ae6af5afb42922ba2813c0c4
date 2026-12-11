@@ -1,1 +1,0 @@
-SELECT acSo OVER (PARTITION BY  i,S)

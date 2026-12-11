@@ -1,0 +1,1 @@
+SELECT date, pay OVER (ORDER BY date), M OVER (ORDER BY date), ee, te, pay OVER (ORDER BY date), M OVER (ORDER BY d1te), ee, Mer

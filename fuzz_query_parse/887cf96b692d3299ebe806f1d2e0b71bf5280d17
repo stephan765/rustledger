@@ -1,1 +1,0 @@
-SELECT type, id, date, year, month, day, flag, payee, narration, tescription, tags, links, ng_flag, account, other_accounts, number, currency, cost_number, cost_currency, cost_date, cost_label, position, price, weight, balance, account_balance

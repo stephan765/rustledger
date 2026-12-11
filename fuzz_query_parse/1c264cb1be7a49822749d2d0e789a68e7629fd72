@@ -1,2 +1,0 @@
-SELECT 	(   ow_number() OVER (PARTITION BY account ORDER BY date0,
-       I

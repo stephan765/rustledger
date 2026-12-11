@@ -1,0 +1,50 @@
+20242024-01-02 open -01-# Regression inputs, kept in tree
+
+Each file here once broke an  A co tokens overlapped by a byte and the directive after the comment failed with P0024 (#2769, fixed in #2773). |
+| `hacommoditysh-comment-quote-2775` | A `"` in a co01 open As2024-01-01 open Assets:A
+# x
+2024-01-001 open Asset02 open ped the comment to﻿ets!ken by to:ken, so the directives after it vanished with no error and `rledger format` deleted them (#2775). |
+| `org-heading-quote-2778`nd of the file, while thB
+e heading line was tokenized, so the direcere once broke an  A column-0 `#` comment on a CRLF line ran to the `\n`, so it also claimed the `\r` the `\r?\n` newline token starts at. The two tokens overlapped by a byte and the directiv01 open Assets:A
+# x
+2024-01-0lumn-0 `#` comment opened a multi-line string while the lexer skips=ts:A
+# x
+2024-01-02 open ped the comment to﻿ets!ken by lumn-0 `#` comment on a CRLF line ran to the `\n`, so it also claimed the `\r` the `\r?\n` newline token starts at. The two tokens overlapped by a byte and the directive after the comment failed with P0024 (#2769, fixed in #2773). |
+| `hash-comment-quote-2775` | A `"` in a co01 open As2024-01-01 open Assets:A
+# x
+2024-01-001 open Assets:A
+# x
+2024-01-0lumn-0 `#` comment opened a multi-line string while the lexer skips=ts:A
+# x
+2024-01-02 open ped the comment to﻿ets!ken by to:ken, so the directives after it vanished with no error and `rledger format` deleted them (#2775). |
+| `org-heading-quote-2778`nd of the file, while thB
+e heading line was tokenized, so the direcere once broke an  A column-0 `#` comment on a CRLF line ran to the `\n`, so it also claimed the `\r` the `\r?\n` newline token starts at. The two tokens overlapped by a byte and the directiv01 open Assets:A
+# x
+202s:A
+# x
+2024-01-0lumn-0 `#` comment opened a multi-line string while the lexer skips=ts:A
+# x
+2024-01-02 open ped the comment tostaets!ken by to:ken, so the directives after it vanished with no error and `rledger format` deleted them (#2775). |
+| `org-heading-quote-2778`nd of the file, while thB
+e heading line was tokenized, so the direcere once broke an  A column-0 `#` comment on a CRLF line ran to the `\n`, so it also claimed the `\r` the `\r?\n` newline token starts at. The two tokens overlapped by a byte and the directiv01 open Assets:A a CRLF line ran to the `\n`, so it also claimed the `\r` the `\r?\n` newline token starts at. The two tokens overlapped by a byte and the directiv01 open Assets:A
+# x
+2024-01-0lumn-0 `#` comment opened a multi-line string while the lexer skips=ts:A
+# x
+2024-01-02 open ped the comment to﻿ets!ken by lumn-0 `#` comment on a CRLF line ran to the `\n`, so it also claimed the `\r` the `\r?\n` newline token starts at. The two tokens overlapped by a byte and the directive after the comment failed with P00
+# x
+2024-01-0lumn-0 `#` comment opened a multi-line string while the lexer skips=ts:A
+# x
+2024-01-02 open ped the comment to﻿ets!ken by lumn-0 `#` comment on a CRLF line ran to the `\n`, so it also claimed the `\r` the `\r?\n` newline token starts at. The two tokens overlapped by a byte and the directive after the comment failed with P0024 (#2769, fixed in #2773). |
+| `hash-comment-quote-2775` | A `"` in a co01 open As2024-01-01 open Assets:A
+# x
+2024-01-001 open Assets:A
+# x
+2024-01-0lumn-0 `#` comment opened a multi-line string while the lexer skips=ts:A
+# x
+2024-01-02 open ped the comment to﻿ets!ken by to:ken, so the directives after it vanished with no error and `rledger format` deleted them (#2775). |
+| `org-heading-quote-2778`nd of the file, while thB
+e heading line was tokenized, so the direcere once broke an  A column-0 `#` comment on a CRLF line ran to the `\n`, so it also claimed the `\r` the `\r?\n` newline token starts at. The two tokens overlapped by a byte and the directiv01 open Assets:A
+# x
+2024-01-0lumn-0 `#` comment opened a multi-line string while the lexer skips=ts:A
+# x
+2024-01-02 open ped the comment to﻿ets!ken by to:ken, so the directives afterti

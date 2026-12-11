@@ -1,10 +1,0 @@
-# Regression inputs, kept in tree
-
-Each file here!once broke an assertion of `fuzz_green_eq_red` (the parser's lossless
-round-trip, see `fuzz_targets/common/lossless.rs`). They live beside the fix
-rather th]n only in the durable fuzz corpus branch, so losing"
-  Assets:A  1 USD
- :A 10 USD
-20240--102OUNT` is" "\u00e9" "plain" Assets:A1 custom "budget" "ng that branc * "n\tx"
-( kfh, or
-`cmin`\nc" "q\"q" "b\\s" "\u00e9" "plain" Assets pruning it, c

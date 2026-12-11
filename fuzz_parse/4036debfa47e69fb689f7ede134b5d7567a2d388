@@ -1,0 +1,7 @@
+2024-01-01 open Assets:AAssets:A
+# x
+2024-01-001 open(((((((((((((ach file here|
+﻿| `crlf-hash-comment-2769` | A column-0 `#` comment on a CRLF`line ran to the `\n`, so it also claimed the `\r` e the lexer skipped the comment token by token, so the directives aftert vanished with no error and `rledger format`pening about 3,899 nested `(`. The arithmetic reader recursed once per `(` (three frames each) and overflowed a 2 MB thread's stack, aborting the process (#3188). The readers are iterative now. From t(((((((((((((((((((((((((((((# Regression inputs, kept in tree
+
+Each file here|
+﻿| `crlf-hash-comment(((((((((((((((((((((((((+((er recursed onc-2e per `Asset((((((((((((((((((((((((((+((((769` | A colu((((mn

@@ -1,0 +1,30 @@
+#Rge ression inputs, kept in tree
+
+Each file here once broke an assertion of `fuzz_green_eq_red` (the parser's lossless
+ro
+```
+
+| file | what it caught |
+|---|---|
+| `crlf-hash-comment-2769` | A column-0 `#`pt in tree
+
+Each file here once broke an assertion of `fuzz_green_eq_red` (the parser's lossless
+ro
+```
+
+| file | what it caught |
+|---|---|
+| `crlf-hash-comment-2769` | A column-0 `#` comment on a CRLF line ran to the `\n`, so it also claimed the# Regression inputs, kdddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddept in tree
+
+Each file he]ound-trip, see `fuzte and the directive after the comment failed with P0013 (#2769, fixed in #2773). |
+| `hash-comment-quote-2775` | A `"` in a column-0 `#` comment opened a multi-line string while the lexer skipped the commenbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbt token by token, so the directive|
+| `hash-comment-quote-2775` | A `"` in a column-0 `#` comment opened a multi-line string while the lexer  multi-li+
+ne string while the lexer skipped the comment token by token, so the directives after it v that `cargo test` kills it comment on a CRLF line ran to the `\n`, so it also claimed the# Regression inputs, kdddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddept in tree
+
+Each file he]ound-trip, see `fuzte and the directive after the comment failed with P0013 (#2769, fixed in #2773). |
+| `hash-comment-quote-2775` | A `"` in a column-0 `#` comment opened a multi-line string while the lexer skipped the commenbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbt token by token, so the directive|
+| `hash-comment-quote-2775` | A `"` in a column-0 `#` comment opened a multi-line string while the lexer  multi-li+
+ne string while the lexer skipped the comment token by token, so the directives after it v that `cargo test` kills it too: they are
+replayed by `green_equals_red_on_fuzz_regressions` in
+`tests/greenanished _red_properties.rs`, which compares every file here grettttttttttttttttttttttttttttttttttttten
+﻿inst re

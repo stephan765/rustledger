@@ -1,0 +1,1 @@
+SELECT ttt() OVER								TE

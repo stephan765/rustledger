@@ -1,1 +1,0 @@
-SELECT account, sum(weight(positi)), cost(sum(poon)) FROM (SELECT account, posi) WHERE number(wht(position)) > 11 GROUP BY account ORDER BY account

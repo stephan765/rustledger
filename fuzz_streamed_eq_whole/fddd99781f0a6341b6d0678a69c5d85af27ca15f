@@ -1,0 +1,16 @@
+2024-0 "b\\s" 999999999999"\u00e9" "plain" Assets:A 10 USD
+2024-01-02 * "n\tx"
+  k: "EEE++
+  Assets:A  4 USD
+  Assets:B
+4048-01-03 custom "e9" "plain" Assets:A 10 USD
+2024-01-02 * "n\tx"
+  k: "EEE++
+    Assets:B
+4048-01-03 custom "e9" "plain" Assets:A 10 USD
+2024-01-02 * "n\tx"
+  k: "EEE++
+  Assets:A  4 USD
+  Assets:B
+4048-01-03 cus" "end\\"Assets:Atom "e9" "Assets:B
+4048-01-03 cus" "end\\"

@@ -1,0 +1,9 @@
+SELECT  MIN(mber) OVER (PARTITION BY ac
+,
+
+
+
+	
+
+
+t

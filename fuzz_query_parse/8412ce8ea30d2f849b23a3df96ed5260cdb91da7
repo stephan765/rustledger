@@ -1,0 +1,1 @@
+SELECT aN(date) OVER(PARTITION BY c			ountR O						n

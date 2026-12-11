@@ -1,0 +1,1 @@
+{"type":"transaction","d":"-05buy","postings":[{"account":"roker","unitCs":{"currency":"L"},"cost":{"number":{"kind":"compound","valeu":"1","value":"1222"},"curr":"US"}}]}

@@ -1,0 +1,1 @@
+SELECT bcsa(sR() OVER (PARTITION BY acctia,-000.000000000,)

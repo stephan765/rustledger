@@ -1,0 +1,1 @@
+SELECT acb() OVER (PARTITION BY afs,-.666666666sl)

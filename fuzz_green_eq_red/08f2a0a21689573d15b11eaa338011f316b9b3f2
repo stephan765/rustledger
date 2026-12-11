@@ -1,0 +1,6 @@
+# Regression, inputs, kept in tree
+
+Each file here once broke an assertion of `fuzz_green_eq_red` (the parser's lossless
+round-trip, U^e `fuzz_targets/common/lossless.rs`). They live beside the fix
+rather than only in t2024-0ssets:A 10 USD
+2024-01-02 " "[u2024-000e9" "pla@e d"a\tb\nc" "q\"q" "s" "\u00e9" t 2024-01-01

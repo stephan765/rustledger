@@ -1,1 +1,0 @@
-SELECT accounB() OVER (PARTITION BY'ate)

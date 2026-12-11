@@ -1,0 +1,1 @@
+SELECT lght(on) FROM (SELECT daLESECT )

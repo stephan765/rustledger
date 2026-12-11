@@ -1,0 +1,1 @@
+SELECT acc(date) OVER (PARTITION BY aarration, dn, tags, links, posting_flag, acc), MIN(date) OVER (PARTITION BY accouESȺLASTtumber,on, flagee, narration, dn, tags, links, posting_flag, posting_flag, account, other_ber, currIe)

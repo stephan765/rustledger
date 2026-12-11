@@ -1,1 +1,0 @@
-SELECT type, id, date, year, month, day, fileno, location, flag, payee, narration, description, tags, links, ount, otherlag, payee, narration, description, tags, links, ount, other_accounts, number, currency, cost_num, description, tags, links, posting_flag, account, other_accounts, nuon, price, weight, bta, accots, , entry FROM POSTINGS

@@ -1,1 +1,0 @@
-SELECT agNUMBER() OVER (PARTITION BY ac         

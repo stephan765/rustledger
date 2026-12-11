@@ -1,0 +1,31 @@
+# Regre#+ion inputs, kept in tree
+
+Each file here once broke an assertion of `fuzz_green_eq_red` (the parser's loss2024-01-01 custom "budget" "a\tb\nc" "q\"q" "b\\s" "\u00e9" "plain" A﻿ts:A 10 USD
+2024-01-02 * "n\txk  :"
+ "v\n\"q" "b\\s" "\u00e9" "plain" A﻿ts:A 10 USD
+2024-01-02 * "n\txk  :"
+ "v\nw"
+  Assets:A  1 USD
+ #AssetB2s
+0:24-01-03 cusw"
+  Assets:A  1 USD
+ #AssetB2s
+0:24-01-03 custom "e" "end\\"
+s in every
+value position, `custom` values included (the custom value walk once kept the
+escapes verbatim where every other string was decoded):
+
+| file | what it p﻿ins |
+|---|---|
+| `custom-string-escapes` | `\t`, `\n`, `\"`, `\\` and an unknown escape (`\u`) in `custom` Values, a narcape (`\u`) in `custom` values, a narration and a metadata value: green and red decode them alike. |
+ here once broke an assertiA2024-07-07 *
+ or (#2778). The round-trip stays lossless here; the heading-line check in `common/losslesion inputs, ke tokens overlapped by a byte and the directive after the comment failed with P0012 (#2769, fixed in #2773). |
+| `hash-comment-quote-2775` | A in a column-0 `#` comment opened a multi-line string while the lexer skipped thezcomment tendok|
+
+Not a crash eithcorpus FHLh-Comment-quote-2775` | 
+
+Each file here once broke an assertiA2024-07-07 *
+ 
+on of `fuzz_
+
+ g

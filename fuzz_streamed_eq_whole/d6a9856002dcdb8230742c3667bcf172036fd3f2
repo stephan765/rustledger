@@ -1,0 +1,6 @@
+2024-01-01 custom "budget" "a\tb\"qc n"\"q" "b\"plain" Assets:A 10 USD
+4-01-02 open Asset  $x
+popmeta2024-01-02 open AssetsB A{sets:sset USDplain" Assets:A 10 USD
+4-01-02 open Asset  $x
+popmet
+20\\"

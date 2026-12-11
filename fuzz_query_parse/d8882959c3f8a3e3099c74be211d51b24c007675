@@ -1,0 +1,8 @@
+SELECT account, MIN(nmber) OVER(PARTITION BY ac
+
+,
+
+
+ÿÿ
+
+

@@ -1,1 +1,0 @@
-{"type":"transaction","ion":"buy","postings":[{"ts":{"number":"10","currency":"AAPL"},"cost":{"number":{"kind":"per_unit","valu@e":"150.00"},"":"USD"}}]}

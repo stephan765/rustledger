@@ -1,0 +1,8 @@
+SELECT (  r() OVER (PARTITION BY mber,
+   
+
+
+
+
+
+

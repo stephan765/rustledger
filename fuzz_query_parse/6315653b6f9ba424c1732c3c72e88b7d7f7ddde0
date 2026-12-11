@@ -1,0 +1,1 @@
+SELECT date, accost(p) FROM (SELECT da********a

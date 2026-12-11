@@ -1,1 +1,0 @@
-SELECT BER() OVER (ORDER BY edat,			-			,r
