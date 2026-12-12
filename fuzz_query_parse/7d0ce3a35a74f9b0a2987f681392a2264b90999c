@@ -1,1 +1,0 @@
-SELECT DISTINCT IN(units(position)) OVER (), MAXnits(posiOVER (), MIN(position) OVER (), i) OVER (), MAX(units(posN(position) OVER ()'

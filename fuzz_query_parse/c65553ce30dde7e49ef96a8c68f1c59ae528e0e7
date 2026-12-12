@@ -1,0 +1,1 @@
+SELECT ab(R OVER (PARTITION BY өa,

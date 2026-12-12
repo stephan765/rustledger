@@ -1,0 +1,1 @@
+SELECT abER() OVER (PARTITION BY account ORDER BY ds,y,

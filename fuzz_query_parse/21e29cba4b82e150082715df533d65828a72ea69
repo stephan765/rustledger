@@ -1,0 +1,4 @@
+SELECT narrtion ORDER BY oherate, account, nmber,
+  ber() OVER (),
+       min,
+     hn

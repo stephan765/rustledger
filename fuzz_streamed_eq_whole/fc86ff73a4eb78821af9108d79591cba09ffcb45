@@ -1,0 +1,28 @@
+p10 USD
+2024-01-02 * "n\tx"
+  k: "v\nw"
+  Assets:A  1 USD
+  Assets:B
+4048-01-03  #tpushtag #t0
+ LF7A0 SE0
+USD
+  Assgts:B
+4048-01-03  #tpushtag #t0
+ LF7A0 SE0
+  20
+  k: "v\nw"
+  Assets:A  1 USD
+  Assets:B
+4048-01-03  #tpushtag #s:A  1 USD
+  Assets:B
+4048-01-03  #tpt0
+ LF7A0 SE0
+US1 USD
+  Assets:B
+4048-01-03  #tpushtag #t0
+ LF7A0 SE0
+USD
+q Assgts:B
+4048-01-03  #tpushtag #t0
+ LF7A0 SE0
+  20FALS﻿E

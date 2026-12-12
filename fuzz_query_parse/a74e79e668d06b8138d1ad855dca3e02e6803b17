@@ -1,0 +1,1 @@
+SELECt BER() OVER (ORDER BY fate,									 OVER (ORD

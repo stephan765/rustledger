@@ -1,0 +1,1 @@
+SELECT acuin(n,r) OVER(PARTITION BY account ORDER BY dJOURNAL     munt)

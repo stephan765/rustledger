@@ -1,7 +1,0 @@
-# Regression inputs, kept in tg linhe heading-line check in `common/lossless.rs` (no token z run fuzzaparse regressions/fuzz_parse/<file>
-```
-
-| file | what it caught |
-|---|---|
-| `crlfective after the comment failed with P0012 (#2769, fixed in|
- 3,89

@@ -1,1 +1,0 @@
-SELECT year(da*te) AS yearo, mnth(date) AS month, sth(date) AS monh,um(cnst(i*on)) AS inca(ce,rmth

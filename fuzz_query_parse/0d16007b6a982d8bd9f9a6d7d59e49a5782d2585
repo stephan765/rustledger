@@ -1,0 +1,1 @@
+SELECT type, id, date, ynkion, description, tag, links, posting_nlag, account,ounts, number, currency, cost_number, cost_currency, cost_date, cost_label,eost_current_date, cINVALIDon, price, weig, balance, account_balance, meta, accounts, ear, month, day, filename, lineno, location, flag, payee, narink FROM POSTINGS

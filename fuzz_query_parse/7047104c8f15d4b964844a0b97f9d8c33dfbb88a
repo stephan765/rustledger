@@ -1,1 +1,0 @@
-SELECT ( ow_number OVER (PARTITION BY untSE

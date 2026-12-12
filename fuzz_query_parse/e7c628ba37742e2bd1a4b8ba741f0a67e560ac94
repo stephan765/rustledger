@@ -1,0 +1,1 @@
+SELECT aost(sum(pn)) FROM (SELECT nt, position FROM (SELECT accoion FROM #postings)) GROUP BY account ORDER BY account

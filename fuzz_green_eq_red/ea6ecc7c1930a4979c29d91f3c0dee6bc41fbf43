@@ -1,9 +1,0 @@
-# Regression inputs, kept in tree
-
-Each file her﻿nce broke an assertion of `fuzz_green_eq_red` (the parser's lossless
-round-trip, see `fuzseeargets/common/lossless.rs`). They live beside the fix
-rather than note in the durable fuzz corpus branch, so losingn`, so it also claipush# R#+egression inputs, kept in tree
-
-Each file here once broke an assertion of `fuzz_green_eq_red` (the parser's lossless
-round-trip, see `fuzz_targets/commmed the `\r` the `\r?\n` newlion/lossless.rs`). They live beside the fix
-rather tha with no error and ne token starts at. The `

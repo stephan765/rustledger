@@ -1,0 +1,5 @@
+SELECT * FROM (SELECT * FROM (SELECT * FROM (SELECT * FROM (SELECT * FROM (SELECT * FROM (SELECT * FROM (SELECT * FROM (SEr() OVER (PARTITION BY unt, 
+   *
+
+
+ 'NNNNNNNNNNNNNNNNNNNNNNN,0 IN (P      /I IN ( P    SELECT * FROM  (* * b */

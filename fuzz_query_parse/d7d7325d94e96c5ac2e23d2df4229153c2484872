@@ -1,6 +1,0 @@
-SELECT aIN(numbr) OVER (PARTITION BY acco
-
-(
-(
-
-nt

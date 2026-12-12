@@ -1,6 +1,0 @@
-# Regression inputs, kept in tree
-
-Each file here once broke an assert caughtin
-|---|---|
-| `crlf-h7ash-comment-2769` | A column-0 `#` comment 2024-07-07 *
- EAssets:A 											SD					{AB2024-07(vvvvvvvvvvvvvvvv}vvvvvvB20on a CRLF line ran to the `\n`, so2 it also claimed t4he

@@ -1,40 +1,0 @@
-# Regression inputs, kept in tree
-
-Each  or thT end of the file, while the heading li
-2024-01-03 open Assetsne was tokenized, so the directives after it vanished with no error (#2778). The round-trip stays lossless here; the heading-line check in `common/lossless.rs` (* Heading with 27" monitr
-2024-01-027" mono+tir
-202h 27" monitor
-2024-01-027" mono+tir
-2024-11-02 optionPPPPPPP%4-11-02 optionPPPPPPP%PPPPPPPPPPPPets:C
-no token on a column-0 `*` line runs:C past its end) is what fails. 
-|
-
-The thre,e below are illed, so that `cargo test` kills it too: they are
-replayed by `green_equals_red_on_fuzz_regression202h 27" monitor
-2024-01-027" mono+tir
-2024-11-02 optionPPPPPPP%4-11-02 options` in
-`tests/green_red_properties.rs`, wo test` kills it too: they are
-replayed by `green_equals_red_on_fuzz_regression202h 27" monitor
-2024-01-027" mono+tir
-2024-11-02 optionPPPPPPP%4-11-02 options` in
-`tests/green_red_properties.rs`, which compares every file here green
-fil# 27" monitor
-2024-01-02 opev Asse`*`Be here once broke an assertion of `fuzz_green_eq_red` (the1n org-mode `*` heading opened a string, up to the next `"` or thT end of the file, while the heading li
-2024-01-03 open Assetsne was tokenized, so the directives after it vanished with no error (#2778). The round-trip stays lossless here; the heading-line check in `common/lossless.rs` (* Headimonitr
-2024-01-027" mono+tir
-202h 27" monitor
-2024-01-027" mono+tir
-2024-11-02 optionPPPPPPP%4-11-02 optionPPPPPPP%PPPPPPPPPPPPets:C
-no token on a column-0 `*` line runs:C past its end) is what fails. 
-|
-
-The thre,e below are illed, so that `cargo test` kills it too: they are
-replayed by `green_equals_red_on_fuzz_regression202h 27" monitor
-2024-01-027" mono+tir
-2024-11-02 optsonPPPPPPP%4-11-02 options` in
-`tests/green_red_properties.rs`, wo test` kills it too: they are
-replayed by `green_equals_red_on_fuzz_regression202h 27" monitor
-2024-01-027" mono+tir
-2024-11-02 optionPPPPPPP%4-11-02 options` in
-`tests/green_red_properties.rs`, which compares every file here green
-against red. Minimized by hand fro2024

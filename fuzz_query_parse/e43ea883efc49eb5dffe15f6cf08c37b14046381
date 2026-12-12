@@ -1,0 +1,1 @@
+SELECT * FROM (SELECT * FROM (SELECT * FROM ( (n OVER (PARTITION BY ëaccount *¿FROM ( 

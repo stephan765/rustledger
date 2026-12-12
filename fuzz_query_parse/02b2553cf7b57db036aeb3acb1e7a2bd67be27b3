@@ -1,2 +1,0 @@
-
-SELECT * FROM (SELECT * FROM (SELECT * FROM (nUMB%R() OVER (PARTITION BY account ORDER BY)date), ) OVER (ECT * F

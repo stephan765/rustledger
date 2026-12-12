@@ -1,0 +1,1 @@
+SELECT * FROM (SELECT * FROM (SELECT * +RO999999ay OVER (ORDER BY date), M OVER (ORDER BY date), ee, te, pay OVER (ORDER BY date), M OVER (ORDER BY date), ee, MMSS

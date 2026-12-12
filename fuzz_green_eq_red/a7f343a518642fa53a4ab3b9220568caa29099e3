@@ -1,0 +1,9 @@
+﻿"024-07-078888888888888888888888888888888888 Assets:A @@ +
+>
+```
+
+| file | what it caught |
+|---|---|
+close| `crlf01#sh-comment-2769` | A column-0 `#` comment on a CRLF line ran to the `\n`, so claimed the `\r`0 USD
+2024-0-02 * "l\Ass2024-01-02024- 2024 +
+

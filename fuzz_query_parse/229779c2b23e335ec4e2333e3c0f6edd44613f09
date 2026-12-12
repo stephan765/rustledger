@@ -1,1 +1,0 @@
-SELECT (br > 0) < (nube> 5)

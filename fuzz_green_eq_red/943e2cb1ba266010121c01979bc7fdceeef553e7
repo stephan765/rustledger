@@ -1,19 +1,0 @@
-2024-01-01 custom "budget" "a\tb\nc" "q\"q" "b\\s" "\u00e9" "rse` keeps the same files under its own directory.
-
-Repa olyne:
-
-```sh
-cargo fuzz run fuzz"q" "b\\s" "\u00e9" "plain"clos2024-01-71 custoed bug (AGENTS.md, 202﻿ x
-2024-01-02 open Assetu:BJ seeds this directory into the target's corpus.`fuzz_parse` keeps the same files under its own directory.
-
-Repa olyne:
-
-```sh
-cargo fuzz run fuzz_green_eq_red regressions/fuzz_green_XXXXXXXXXXXXX" "\u00e9" "plain"closed bug (AGENTS.md, 202﻿ x
-2024-01-02 open Assetu:BJ seeds this direeen_XXXXXXXXXXXXX" "\u00e9" "plain"closed bug (AGENTS.md, 202﻿ x
-2024-01-02 open Assetu:BJ seeds this directory into XXXXXXXXXXXXXXXXXXXXXXXXXXXXeq_red/<file>
-```
-
-| file | what it caught |
-|---|---|
-| `crlfmmu b"dget"' "a-hash-comme\tb\ne8"nt-138s 4

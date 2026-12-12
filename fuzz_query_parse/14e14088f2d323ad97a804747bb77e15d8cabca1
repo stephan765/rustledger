@@ -1,1 +1,0 @@
-SELECT acbs(absbs(absR() OVER (PARTITION BY acction, tags,-00000000.00000000 )

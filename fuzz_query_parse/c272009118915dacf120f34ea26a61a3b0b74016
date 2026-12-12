@@ -1,0 +1,1 @@
+SELECT eIN(date) OVER (PARTITION BY ant), MAX(date) OVER (PARTITION BY account), MI(date) OVER (PARTITION BY acBELTte)

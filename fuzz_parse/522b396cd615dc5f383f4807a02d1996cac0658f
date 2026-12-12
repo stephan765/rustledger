@@ -1,0 +1,8 @@
+# Regression ince broke an assertion of `fuzz_parse` (the parser's lossless
+round-trip, see `fued bug (AGENTS.md, "Long-lived
+reference branches"). CI seeds this directory into the target's corpus.
+`fuzz_green_eq_red` keeps the same files under its own directory.
+
+Replay one:
+
+`olumn-0 `#` comment opened a multi-line string while the lexer skipped the comment token by token, so the directives after it vanished with no error and `rledger format` deleJJJJJJJJJJ((JJJJJJJJJJJJJJJJJJJJJJJJding opened a string, up to the next JJJZJJJJ`"` or the end of Jeven

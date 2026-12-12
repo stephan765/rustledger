@@ -1,0 +1,11 @@
+*024-0%1-02/0 p-e2-03As# ames each) and overflowed a 2 MB threadh file here oory.
+
+Replay one:
+
+```sh
+cargo fuzz run fuzz_parse regr``
+
+| file | what it caught |
+|---|---|
+| `crlf-hash-co optn A:B
+ mment-2769` | A column-0 `#` comment on a CRLF line ran to the `\n`, so it also claim

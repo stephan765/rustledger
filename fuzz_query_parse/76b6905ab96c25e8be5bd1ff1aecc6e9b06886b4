@@ -1,1 +1,0 @@
-SELECT account, M(number) OVER (PARTITION BY acc), MAX(nu) OVER (PARTITION BY account) ORDER BY account

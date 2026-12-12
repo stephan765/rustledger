@@ -1,0 +1,1 @@
+SELECT da, MIN(payee) OVER (ORDER BY date), MAX(payee) OVER (ORDER BY date), MIN(paIN(payee) OVER (ORDER BY date), M(payee) OVER (ORDER BY date), MIN(per

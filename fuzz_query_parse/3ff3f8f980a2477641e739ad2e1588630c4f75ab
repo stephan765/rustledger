@@ -1,0 +1,1 @@
+SELECT ( er OVER (PARTITION BY untSE

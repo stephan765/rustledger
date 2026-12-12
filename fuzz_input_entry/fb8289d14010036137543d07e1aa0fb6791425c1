@@ -1,0 +1,1 @@
+{"type":"transaction","date":"2524-03-01","postings":[{"account":"ABroker","cost":{"number":{"kind":"compound","per_unit":"5","total":"10.5555555545555555555555555550"},"currency":"USD"}}]}

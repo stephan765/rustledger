@@ -1,0 +1,1 @@
+SELECT acSELECTco OVER (PARTITION BY  i ,                                 ( M(SE

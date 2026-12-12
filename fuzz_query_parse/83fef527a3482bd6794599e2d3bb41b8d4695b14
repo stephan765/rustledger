@@ -1,1 +1,0 @@
-SELECT * FROM (SELECT * FROM (SELECT * FROM (ECTOM (SELECT * ECT (absR() OVER

@@ -1,1 +1,0 @@
-{"type":"transaction","date":"4311-02-01","postings":[{"account":":Broker","units":{"number":"2","currency":"VEA"},"cost":{"number":{"kind":"per_unit_from_total","per_unit":"6","total":".00000032726"},"currency":"USD"}}]}

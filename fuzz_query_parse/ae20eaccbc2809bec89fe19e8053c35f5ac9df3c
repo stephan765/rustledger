@@ -1,0 +1,1 @@
+SELECT datRANK() OVER (ORDER BY position), MAX(date) OVER (ORDER BY position) WHate

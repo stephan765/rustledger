@@ -1,1 +1,0 @@
-SELECT e, ERE ~ "gro" OR narrat ~ "gro" OR acJion ~ "gro" OR acJL~ "gzo" DEY date DESC

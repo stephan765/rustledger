@@ -1,0 +1,1 @@
+SELECT er(date) AS year,nt() AS month, (cost(p)) AS ioth

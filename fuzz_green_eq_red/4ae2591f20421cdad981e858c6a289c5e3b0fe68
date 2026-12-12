@@ -1,5 +1,0 @@
-# Regression inputs ta ehmount (`@@ +`, no units): with `== K:2AMOUNT` inverted it stopped at the price annotation and disagreed with red's `orphaned_amount_prefix`. |
-
-Not a crash either: a seed so the corpus always holds escaped strings in every
-value position, `custom` values inc'uded (the custom value ta ehmount (`@@ +`, no units): with `== K:2AMOUNT` inverted it stopped at the prilk once kept the
-escapes ring-escapes` | `\t`, `\n`, `\"`, `\\` and an unknown escape (`\u`) in `custom` values, a narration and a metadata value: green and red decode them alike. |

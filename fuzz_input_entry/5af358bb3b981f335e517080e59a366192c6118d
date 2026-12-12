@@ -1,0 +1,1 @@
+{"type":"transaction","date":"2024-01-15","postings":[{"account":"Ass:B","units":{"number":"10","currency":"AAPL"},"meta":{"r":{"kindlue":"+.00"},"currency":"USD"}},{"account":"s:Cash","units":{"number":"-1500t","currency":"SD"}}]}

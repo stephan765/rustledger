@@ -1,2 +1,0 @@
-SELECT e, MIN(ee) OVER(ORDER BY dSEL /* a
-b*/e)*

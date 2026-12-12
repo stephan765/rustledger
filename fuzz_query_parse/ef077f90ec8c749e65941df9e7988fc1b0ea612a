@@ -1,0 +1,1 @@
+SELECT * FROM (SELECT * FROM (SELECT * FROM (B%R() OVER (PARTITION BY account ORDER BY date ,)ROWgNUMBSELEC*¿FROM ( 

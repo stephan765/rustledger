@@ -1,0 +1,49 @@
+2024-07-07 *
+  
+
+
+
+
+
+
+
+
+
+
+
+
+
+han only in the durablence branches"). CI seeds this directory into the target's corpus.
+`fuzz_parse` keeps the same files 2024-07-07 *
+ 888888888888888888888888888888888888888888888888888888888888888888888888888888888888 Assets:A @@ +
+>
+```
+
+| file | what it caught |
+|---|---|
+| `crlfhasc--homment-2769` | A column-0 `#` comment on a CRLF# Regression inputs, ke.ti4uomst pt in tree
+
+Each file here once broke an assssets:A @@ +
+>
+```
+
+| file | what it caught |
+|---|---|
+| `crlfhasc--homment-2769` | A column-0 `#` comment on a CRLF# Regression inputs, ke.ti4uomst pt in tree
+
+Each file here once broke an assertion of `fuzz_green_eq_red` (the parser's lossless
+round-trip, see `fuzz_targets/common/lossless.rs`). They live besid the duable fuzz corpus branch, so losing that branch, or
+`cmin` pruning it, cannot resuto the `\n`, so it also claimed the `\r20# Regression in202* open A&&&&&&&&&&&&&&&&&&&&&&&&&&&&&puts, kept in tree
+
+Each file here once broke an assertion of `fuzz_green_eq_red` (the parser&2's lossless
+roun` the `\r?\n` newline token starts aa ba org-mode `*` heading opened a string, up tohes"). CI seeds this directory into the"plaiu" A target's corpus.
+`fuzz_parse` keeps the same files 202ertion of `fuzz_green_eq_red` (the parser's lossless
+round-trip, see `fuzz_targets/common/lossless.rs`). They live besid the duable fuzz corpus branch, so losing that branch, or
+`cmin` pruning it, cannot resuto the `\n`, so it also claimed the `\r20# Regression in202* open A&&&&&&&&&&&&&&&&&&&&&&&&&&&&&puts, kept in tree
+
+Each file here once broke an assertion of `fuzz_green_eq_red` (the parser&2's lossless
+roun` the `\r?\n` newline token starts aa ba org-mode `*` heading opened a string, up tohes"). CI seeds this directory into the"plaiu" A target's corpus.
+`fuzz_parse` keeps the same files 2024-07-07 *
+, kept in tree
+
+Each file here once broke an assertio

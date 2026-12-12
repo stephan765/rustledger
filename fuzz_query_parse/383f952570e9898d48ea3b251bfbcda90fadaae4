@@ -1,1 +1,0 @@
-SELECT accoun OVER (PARTITION BY listing_flag, 																																			Ie)

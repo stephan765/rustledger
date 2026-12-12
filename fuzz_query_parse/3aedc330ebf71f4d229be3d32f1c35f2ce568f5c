@@ -1,0 +1,1 @@
+SELECT (r > 0) < (nube> 5)

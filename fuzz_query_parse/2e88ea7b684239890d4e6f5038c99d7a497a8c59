@@ -1,1 +1,0 @@
-SELECT accou OVER (ORDER BY date, a,	 nr), MINEr

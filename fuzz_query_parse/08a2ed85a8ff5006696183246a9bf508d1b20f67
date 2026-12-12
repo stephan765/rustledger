@@ -1,0 +1,1 @@
+SELECT acTTTht(p), cost(p) FROM (SELECT * FROM (SELECT * FROM (SELECT * NOT IN (1,)R.9SEL

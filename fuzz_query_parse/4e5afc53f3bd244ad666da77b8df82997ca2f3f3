@@ -1,0 +1,10 @@
+SELECT account, ne OVER (PARTITION BY o
+
+
+
+
+
+	
+
+
+ B:Yount

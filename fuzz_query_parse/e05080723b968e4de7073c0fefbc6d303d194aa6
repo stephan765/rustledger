@@ -1,0 +1,3 @@
+SELECT (owber() OVER (PARTITION BY
+
+-111111111' 

@@ -1,0 +1,1 @@
+SELECT * FROM (SELECT * FROM (SELECT * FROM (SELECT * FROM (SELECT * FROM (SELECT * FROM (SELECT * FROM (SELECT * FROM (bs() OVER (PARTITION BY acction, tagag,-.00000000000007025959531984444477€€ã€ FROMSELESM

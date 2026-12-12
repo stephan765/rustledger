@@ -1,0 +1,1 @@
+SELECT * FROM (SELECT * FROM (SE(absR() OVER (PARTITION BY acctiggs,-00000910402288.00000000000000000070mtFV 

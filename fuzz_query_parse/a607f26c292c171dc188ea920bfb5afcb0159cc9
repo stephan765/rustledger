@@ -1,0 +1,1 @@
+SELECT _NUER() OVER (PARTITION BY ESTLÿÿÿu

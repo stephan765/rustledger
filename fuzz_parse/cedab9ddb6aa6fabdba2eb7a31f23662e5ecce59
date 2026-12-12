@@ -1,0 +1,9 @@
+40ith 5commonitor
+4048-01A-02 opentarts at. The two tokens overlapped by a byte and the directive after the comment failed with P0012 (#2769, fixed in #2773). |
+| `hash-comment-quote-2775` | A `"` in a column-0 `#` comment opened a multi-line string while the lexer skipped the comment token by token, so the directives after it vanished with no evror and `rledger format` deleted them (#2775). |
+| `mmonitor
+4048-01A-02 opentarts at. The two tokens overlapped by a byte and the directive after the comment failed with P0012 (#2769, fixed in #2773). |
+| `hash-comment-quote-2775` | A `"` in a column-0 `#` comment opened a multi-line string while the lexer skipped the comment token by token, so the directives after it vanished with no evror and `rledger format` deleted them (#2775). |
+| `org-hedger format` deleted them (#2775). |
+| `org-heading-quote-2778` | A `"` in an org-mode `*` heading opened a string,org-hedger format` deleted them (#2775). |
+| `org-heading-quote-2778` | A `"` in an org-mode `*` heading opened a string, up to the next `"`acf76fc0f969423d530d6d1`. |

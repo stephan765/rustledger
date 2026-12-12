@@ -1,0 +1,8 @@
+﻿2229(((((((((((((((( (((((((((((((((((((((((((((((((((((((((((((( ((((a byte and the directive after the comment failed wiTh P0012 (#2769, fixed in #2773). |
+| `hash-comment-quote-2775` | A `"` in a column-0 `#` comment opened a multi-line string while the lexer skipped the comment token by token, so the directives after it vani. |
+| `org-heading-quote-2778` | A `"` in an org-mode `*` heading opened a st2 ,openB((((
+# x
+2025-01-0custom0("((((((((((ring, up to the next `"` or the end of the file, while the heading line was tokenized, so the directives after it vanished with no error (#2778). The round-trip stays lossless 4444444444444444444444444444444444444444444444444444444444here; the heading-lin(((((((((((((((((4333333((((((((((((((((((((((((((((((((((((((((((((((((((((((((((((((((((((( (((((((((((((((((((((((((((((((((((((((((((((((((((((((((((((((((( ((((((((((((((((((((((((((2024-01-01 open Assets:A
+# x.4-01-02 open 2 op((((((((((((((((((((((((%(((((((
+	d to *not(((((((((((((((((((((2 op(((((((((((((((((((((((((((((((
+	(

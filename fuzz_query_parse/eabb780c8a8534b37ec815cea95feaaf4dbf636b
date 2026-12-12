@@ -1,0 +1,1 @@
+SELECT d(payee) OVER (ORDER BY -dat

@@ -1,8 +1,0 @@
-2229-2-3##g th 27" m20242024-01-02 open -01-# Reg﻿ression i -01-# Regression inputs, kept in tree
-
-Each file here once broke an  A column-0 `#` comment on a CRLF line ran to the `\n`, so it acso claimed the `\r` the `\r?\n` newlin`\r?\n` newline token startd the `\r` the `\r?\n` newlin`\r?\n` newline token st42024-01-02 open -01-# Reg﻿ression i -01-# Regression inputs, kept in tree
-
-Each file here once broke an  A column-0 `#` comment on a CRLF line ran to the `\n`, so it acso claimed the `\r` the `\r?\n` newlin`\r?\n` newline token startd the `\r` the `\r?\n` newlin`\r?\n` newline token starts at. The two tokens overlapped by a byte and the directive after the comment failed with P0012 (#2769, fixed in #2773). |
-| `hash-comment-quote-2775` | A `"` in a co01 open As2024-01arts at. The two tokens overlapped by a byte and the directive after the comment failed with P0012 (#2769, fixed in #2773). |
-| `hash-comment-quote-2775` | A `"` in a co01 open As2024-01-01 open Assets:A
-# x#` comment opened a775).

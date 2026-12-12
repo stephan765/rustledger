@@ -1,0 +1,2 @@
+SELECT * FROM (SELECT * FROM (SELECT * FROM (PYPPPPPP (owber() OVER (PARTITION BY ber,
+   

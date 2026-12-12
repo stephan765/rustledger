@@ -1,0 +1,33 @@
+2024-01-01 custom "budget" "a\tb\nc" "?q\"q",,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,, "b\\s" "\u00e9" "plai1-01 custom "budget" "a\tb\nc" "q\"q" "b\\s" "\u00e9" "plain" Assets:A 10 USD
+2024-01-02 * "n\tx"
+  k: "v\nw"
+  Assets:A  1 USD
+  Assets:B
+2024-01-03 custom "n" -----------------------------------------------------------:A  1 USD
+  Assets:B
+2024-01-03 custom "e"custom "budget" "a\tb\nc" "q\"q" "b\\s" "\u00e9" "plai1-0lai1-01 custom "budget" "a\tb\nc" "q\"q" "b\\s" "\u00e9" "plain" Assets:A 10 USD
+2024-01-02 *" \tnx"
+  k: "v\nw"
+  Asset "a\tb\nc" "?q\"q",,,,,,,,,,,,,,,,,,,,,,,,,,,,"
+  Assets:A  1 USD
+  Assets:B
+2024-01-03 custom "n" Assets:A 10 USD
+2024-01-02 * "n\tx"
+  k: "v\nw"
+  Assets:A  1 USD
+  Assets:B
+2024-01-03 custom "e"custom "budget" "a\tb\nc" "q\"q" "b\\s" "\u00e9" "p-02 * "n\tx"
+  k: "v\nw"
+  Assets:A  1 USD
+  Assets:B
+2024-01-03 custom "e"custom*"budget" "a\tb\nc" "q\"q" "b\\s" "\u00e9" "plai1-0lai1-01 custom "Budget" "a\tb\nc" "q\"q" "b\\s" "\u00e9" "plain" Assets:A 10 USD
+2024-01-02 * "n\tx"
+  k: "v\nw"
+  Assets:A  1 USD
+  Assets:B
+2024-01-03 cus:A  1 USD
+  Assets:B
+2024-01-03 custom "n" Assets:A 10 USD
+2024-01-02 * "n\tx"
+  k: "v\nw"
+  Assets:A  1 U "end\\"

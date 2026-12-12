@@ -1,0 +1,22 @@
+20﻿24-nto the target's corpus.
+`fuzz_green_eq_red` keeps the same files under its own directory.
+
+Replay one:
+
+```sh
+cargo fuzz run fuzz_parse regressions/fuzz_parse/<file>
+```
+
+| file | what it caught |
+|---|---|
+| `crlf-hash-comment-2769` | A column-0 `#` comment on a CRLF line ran to the `\n`, so it also claimed the `\r` the `\r?\n` newline token starts at. The two tokens overlapped by a byte and the directive after the comment failed with P0012 (#2769, fixed in #2773). |
+| `hash-comment-quote-2775` | A `"` in a co01 open As2024-01-01 open Assets:A
+# x
+2024-01-001 open Assets:A
+# x
+2024-01-0lumn-0 `#` comment o02
+203n A# xpened a multi-line string while the lexer skips=ts:A
+# x
+2024-01-02 open ped the comment to﻿ets!ken by to:ken, so the directives after it vanished whe file, while thB
+e heading line was tokenized, so tT20he direc2t
+i

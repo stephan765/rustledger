@@ -1,0 +1,1 @@
+SELECT a OVER (PARTITION BY ion, tags,-.663666

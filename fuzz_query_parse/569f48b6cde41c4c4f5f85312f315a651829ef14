@@ -1,0 +1,2 @@
+SELECT t
+GROUP BY (E

@@ -1,0 +1,2 @@
+SELECT * FROM CLOSr() OVER (PARTITION BY ber,
+ -15.00T¡¡¡¡¡¡¡¡¡

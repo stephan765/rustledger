@@ -1,8 +1,0 @@
-# Regression inputs, kept in tree
-
-Each file here once broke an assertion of `fuzz_green_eq_red` (the parser's lossless
-round-trip, see `fuzz_targets/common/losslbranch, or
-`cmin` pruning it, cannot resurrect a cloed bug (AGENTS.md, "Long-lived
-reference branches"). CI seeds this directory into 88 wit. CI 888888888or
-`cmin` pruning it, cannot resurrect a cloed bug (AGENTS.md, "Long-lived
-reference branches"). CI 8888888888888 

@@ -1,8 +1,0 @@
-﻿#; 26" -onitor﻿2 (the parser's lossless
-round-trip, see `fuzseeargets/common/lossless.rs`). They live beside the fix
-rather than note in the durable fuzz corpus branch, so losingn`, so it also claipush# R#+egression inputs, kept in tree
-
-Each file here once broke an assertion of `fuzz_green_eq_red` (the parser's lossless
-round-trip, see0:B
-1
-B

@@ -1,12 +1,0 @@
-2024-01-01 open Assets:A
-# x
-2024-01-001 open Assets:A
-# x
-2024-01-02 ypen 201pe4-01-02 open#! Asseots:B
-open Assets:A
-to 
-2024-01-027777777777777!77777777777777777777{777777777
- open 
-# x
-2024-01-001 open Asth no error (#2778). The round-trip stays lossless here; the heading-line check in `common/lossless.rs` (no token on a column-0 `*` line runs past its end) is what fails. |
-| `deep-paren-nesting-3188` | A cost spec opening about 3,900 nested `(`. The arithmetic reader recursed once per `(` (thre2024

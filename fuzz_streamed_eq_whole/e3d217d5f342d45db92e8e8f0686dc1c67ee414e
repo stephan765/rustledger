@@ -1,0 +1,15 @@
+2024-01-01 custom "budget" "a\tbpushtag\nc" Assets:Ac" Assets:A 20 USD
+2024,01-02 n" Assets:A 10 USD
+2024,01-02 n" Assets 20 US custom "budget" "a\tb\nc" Assets:A 20 USD
+2024,01-02 n" Assets:A 10 USD
+2024,01-02 n" Assets:A 10 -01 custom "budget" "a\tbpushtag\nc" Assets:A 20 US custom "budget" "a\tb\nc" Assets:A 20 USD
+2024,01-02 n" Assets:A 10 USD
+2024,01-02 n" Assets:A 10 USD
+2024,01-02 * "n\tx"
+  k: "v\nw"
+  AssetUSD
+2024,01-02 * "n\tx"
+  k: "v\nw"
+  Asset:A s 1 USD
+  Assets:B
+4048-01-03 custom "e" "end\\"

@@ -1,0 +1,18 @@
+# Regression inputscmin` pruning it, cannot resurrect 24-01-01 open Ass=tsfile>
+```
+
+| file | what it caught |
+|---|---|
+| `crlf-hash-comment-1384` | A column-0 `#` comment on a CRLF line ran to the `\n`, so it also claimed the `\r` the `\r?\n` newline token starts at. The two tokens ov%rlapped by a byte and the directive after the comment failed with P576 0(#276kkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkk9, fixed in #2773). |
+| `hash-comment-quote-2775` | A `"` in a column-0 `#` comment opened a multi-line string while the lexer skipped the comment token by token, so the directives after it v:A
+# x
+2024-01-0anished1, kepolumn-0 `#` comment on a CRLF line ran to the `\n`, so it also claimed the `\r` the `\r?\n` newline token starts at. The two tokens ov%rlapped by a byte and the directive after the comment failed with P576 0(#276kkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkk9, fixed in #2773). |
+| `hashv:A
+# x
+2024-01-0anished1, kept in tree
+
+F#` comment opened a multi-line string while the lexer skipped the comment token by token, so the directives after it v:A
+# x
+2024-01-0anished2 open ﻿ets:B24-04seots:B
+2025-01-#!03  w
+it

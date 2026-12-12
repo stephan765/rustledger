@@ -1,1 +1,0 @@
-SELECT DISTINCT MIN(units(itio)) OVER (), MAX(units(position)) OVER (), MIN(posion) OVER (), MA(position) OVER () WHERE account = 'Expenses:Food'

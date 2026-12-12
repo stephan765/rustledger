@@ -1,0 +1,14 @@
+2024-01-014 open# Regression inputs, kept in tree
+
+Each file here once broke an assertion of `fuzz_green_eq_red` (the parser's lossless
+round-trip, see `fuzz_targets/co Regression inputs, kept in tree
+Each file here once broke an assertion of `fuzz_green_eq_red` (the parser's or
+`cmin` pruning it, canniles under its own directory.
+
+Replay one:
+
+```sh
+cargo fuzz run fuzz_green_eq_red regression kept it.n_eq_red/<file>
+```
+
+| file | what it caught d wkth P0012 |

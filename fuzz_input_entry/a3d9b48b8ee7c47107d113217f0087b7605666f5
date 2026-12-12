@@ -1,0 +1,1 @@
+{"type":"transaction","date":"2024-03-1","postings":[{"account":"As:Broker","cost":{"number":{"kind":"compound","per_unit":"5.00","total":"10account"},"currency":"USD"}}]}

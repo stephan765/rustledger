@@ -1,1 +1,0 @@
-SELECT gcE() OVER (PARTITION )

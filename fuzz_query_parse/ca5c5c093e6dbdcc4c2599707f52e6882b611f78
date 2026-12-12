@@ -1,1 +1,0 @@
-SELECT typ, id,h,e, yr, mo,flag, lag,, ace

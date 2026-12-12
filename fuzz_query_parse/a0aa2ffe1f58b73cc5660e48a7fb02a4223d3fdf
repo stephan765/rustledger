@@ -1,0 +1,2 @@
+SELECT te, MIN(date) OVER (PARTITION BY links, post																																																																																																																																INSEn
+

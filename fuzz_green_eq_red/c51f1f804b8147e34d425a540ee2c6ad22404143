@@ -1,0 +1,15 @@
+2024-01-01 custom "budget" "a\tb\nc" "q\"q" "b\\s" "\u00e9" "plain" A﻿ts:A 10 USD2024-01-02 * "n\txk  :"
+ "v\n\"q" "b\\s" "\u00e9" "plain" A﻿1-02 * "n\txk A  1 USD
+ #AssetB2s
+0:24ustom "2024-01-01 custom "budget" "a\tb\nc" "q\"q" "b\\s" "\u00e9" "plain" A﻿ts:A 10 USD2+24-01-02 * "n\txk  :"
+ "v\n\"q" "b\ :"
+ "v\n\"q" "b\\s" "\+u00e9" "plain" A﻿ts:A 10 USD
+2024-01-02 * "n\txk  :"
+ "v\nw"
+  Assets:AD
+ #AssetB2s
+0:24ustom "2024-01-01 custom "budget" "a\tb\nc" "q\"q" "b\\s" "\u00e9" "plain" A﻿ts:A 10 USD2+24-01-02 * "n\txk  :"
+ "v\n\"q" "b\\s" "\u00e9" "plain" A﻿1-02 * "n\txk  :"
+ "v\n\"q" "b\\s" "\u00e9" "plain" A﻿ts:A 10 USD
+2024-01-02 * "n\txk  :"
+ "e" "end\\"

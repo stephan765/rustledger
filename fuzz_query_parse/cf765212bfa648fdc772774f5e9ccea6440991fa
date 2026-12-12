@@ -1,1 +1,0 @@
-SELECT absab(BER() OVER (PARTITION BY account ORDER BY ds,y,

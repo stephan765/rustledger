@@ -1,0 +1,1 @@
+{"type":"transaction","date":"4311-02-01","postings":[{"account":"Brer","units":{"number":"1","currency":"VEA"},"cost":{"number":{"kind":"per_unit_from_total","per_unit":"1","total":"000.00"},"currency":"USD"}}]}

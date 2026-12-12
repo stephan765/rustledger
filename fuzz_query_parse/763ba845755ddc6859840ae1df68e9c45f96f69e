@@ -1,1 +1,0 @@
-SELECT da, MIN(payee) OVER (ORDER BY date), MAX(payee) OVER (ORDER BY date), MIN(payeeayee, UPPERNyee) OVER (ORDER BY date), MAX(payee) OVER (ORDER BY date), MIN(payee) OVER () WHERE acnumber

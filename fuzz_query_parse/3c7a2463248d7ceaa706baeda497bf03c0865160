@@ -1,0 +1,1 @@
+SELECT * FROM (SELECT * FROM (SELECT * FROM (SELECT * FROM (ate +X(payee) OVER (ORDER BY ÿsdate), MIN(pa

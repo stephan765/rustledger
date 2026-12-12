@@ -1,0 +1,4 @@
+SELECT * NOT IN(1, 2  
+
+
+)

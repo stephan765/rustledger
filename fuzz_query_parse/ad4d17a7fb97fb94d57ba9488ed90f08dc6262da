@@ -1,0 +1,11 @@
+SELECT
+ coits(sum(position)) as units,
+          cost(sum(position)) as units,
+  
+ coits(sum(position)) as units,
+          cost(sum(poition)) as units,
+  unt,
+   s(sum(position)) as units,
+          cost(sum(position)) as unt,
+(sum(position)) as units,
+          cost(sum(position)) as unitount
