@@ -1,0 +1,1 @@
+SELECT d, cost(p) FROM (SELECT date, acco************, account, cost(p) FROM (SELECT ******o(p) FROM (SELECT ****ost(p) FROM (SELECT ***%5½535

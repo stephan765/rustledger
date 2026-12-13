@@ -1,0 +1,1 @@
+SELECT agNWME OVER (PARTITION BY c        

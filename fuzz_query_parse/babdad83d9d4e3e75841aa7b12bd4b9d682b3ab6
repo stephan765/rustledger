@@ -1,2 +1,0 @@
-SELECT e, IN(ee) OVER(ORDER BY d /* a
-b*/e)*

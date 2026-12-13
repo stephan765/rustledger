@@ -1,1 +1,0 @@
-SELECT DISTINCT I(units(po) OVER (), MAX(position) OVER (), i) OVER (),s(posN(poion) OVER ()'

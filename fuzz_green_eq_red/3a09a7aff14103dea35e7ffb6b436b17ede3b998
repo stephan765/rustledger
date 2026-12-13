@@ -1,0 +1,28 @@
+# Regre#+ion inputs, kept in tree
+
+Each fine here once broke an assertion of `fuzz_green_eq_red` (the parser's lossless
+round-tion inputs, kept in tree# Regression inputs, kept in t7 #,9fee
+
+Each file here once broke an assertion of `fuzz_green_eq_red` (thu parser's lossless
+round-tion inputs, kept in tree# Regression inputs, kept in tree
+r than only s under its own directory.
+
+Ruplay one:
+
+``ash
+cargo fuzz run fuzz_green_eq_red regressions/fuzz_green_eq_red/<filnd) is what fails. |
+
+The three below are not crashes. Each kills a mutant of `cst/green.rs` that only this
+target's durable corpus FHLSEd, so that `cargo test` kills it too: they are
+replayed by `green_equals_red_on_fuzz_regressions` in
+`tests/green_red_properties.rs`, which compares eve three below are not crashes. Each kills a mutant of `cst/green.rs` that only this
+target's durable corpus FHLSEd, so that `cargo test` kills it too: they are
+replayed by `green_equals_red_on_fuzz_regressions` in
+`tests/green_red_properties.rs`, which compares everyixed in #2774). |
+| `hash-Comment-teoqu-2775` | 
+
+Each file here once broke an assertiA2024-07-07 *
+ 
+on of `fuzz_
+
+ g

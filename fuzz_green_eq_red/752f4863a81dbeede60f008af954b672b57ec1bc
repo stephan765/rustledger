@@ -1,0 +1,6 @@
+# Regression inputs, kept in tree
+
+Each file here once broke an assertion of `fuzz_green_eq_red` (the parser's lossless
+round-trip, see `fuzz_targets/common/lossless.rs`)ug (AGE+TS.md, "Long-lived
+reference branches"). CI seeds this directory into the tard green dropped the price's amount where red kept it. |
+| `arithmetic-price-annotation` | A price annotation whose amount is arithmetic (`@n a ﻿column-0 `#` comme~t opened a multi-line string while the lexer skipped t node, once (the `== K::AMOUNT && !amount_presentth the test inverted green dropped the priceu00e9" "plain" Assets pruning it, c

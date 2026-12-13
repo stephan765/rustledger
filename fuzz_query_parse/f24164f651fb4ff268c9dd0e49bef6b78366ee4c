@@ -1,2 +1,0 @@
-SELECT acc%o() OVER (ORDER BY nt,
-   n@r

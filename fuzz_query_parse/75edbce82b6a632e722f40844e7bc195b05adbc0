@@ -1,1 +1,0 @@
-SELECT account FROM (SELECT aaccount FROM (SELECT at FROM (SELECT a FROM (SELECT T a)))))))

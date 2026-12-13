@@ -1,1 +1,0 @@
-SELECT naumber() OVER (PARTITION BY aooc ORDER BY d  ,UUUUn

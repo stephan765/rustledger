@@ -1,0 +1,2 @@
+SELECT cC OVER (PARTITION BY i ,} (S„
+)

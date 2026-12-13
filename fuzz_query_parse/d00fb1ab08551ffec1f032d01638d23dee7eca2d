@@ -1,0 +1,1 @@
+SELECT aSc OVER (PARTITION BY  i , n  

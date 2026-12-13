@@ -1,2 +1,0 @@
-SELECT 																 (		(   ber() OVER (PARTITION BY account ORDER BY date1,
-       SELECT 																																																																	 I

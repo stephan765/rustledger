@@ -1,1 +1,0 @@
-SELECT act, RO() OVER (ORDER BY 			T			˜(*b

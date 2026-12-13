@@ -1,0 +1,1 @@
+SELECT d, cos(p) FROM (SELECT co******, cost(p) FROM (SELECT **Mu

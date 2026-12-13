@@ -1,1 +1,0 @@
-SELECT (bbsR() OVER (PARTITION BY atinB)

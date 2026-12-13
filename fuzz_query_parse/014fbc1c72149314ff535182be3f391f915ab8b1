@@ -1,0 +1,6 @@
+SELECT ocar OVER (PARTITION BY
+
+
+-0.
+
+t

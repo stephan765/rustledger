@@ -1,7 +1,0 @@
-SELECT accoer() OVER (PARTITION BY ber,
-   
-
-
--0/
-
-%

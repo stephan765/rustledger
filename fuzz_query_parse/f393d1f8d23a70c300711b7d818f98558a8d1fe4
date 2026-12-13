@@ -1,0 +1,1 @@
+SELECT accoun OVER (PARTITION BY listg, 																																Ie)
