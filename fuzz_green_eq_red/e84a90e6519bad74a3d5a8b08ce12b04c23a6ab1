@@ -1,0 +1,11 @@
+ USD
+  Assets:B
+2024-01-03 c$stos:A 10 US﻿%
+pushmetD
+2024-01-02 * "n\tx"
+  k: "v\nw"
+  Assets:A  1 USD
+a  Assets:B
+2024-01-03 custom "n" Assets:A 10 USD
+2024-01-02 * "n\tx"
+  k: "B2:A  1 U *"eRg nd\\"

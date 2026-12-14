@@ -1,0 +1,1 @@
+SELECT Bx OVER (ORDER BY  a																	r

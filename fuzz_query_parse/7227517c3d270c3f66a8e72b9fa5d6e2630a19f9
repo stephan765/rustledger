@@ -1,1 +1,0 @@
-SELECT aR OVER (PARTITION BY accot ORDER BY ds,y,

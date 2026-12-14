@@ -1,0 +1,1 @@
+SELECT (cjsb OVER (PARTITION BY c, sat,

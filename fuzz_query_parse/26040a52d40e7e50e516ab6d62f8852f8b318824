@@ -1,0 +1,1 @@
+SELECT acSEco OVER (PARTITION BY  i                 E)

@@ -1,3 +1,0 @@
-SELECT datber() OVER (PARTITION BY unt, numbet, number,
-       r,
-       rRTI

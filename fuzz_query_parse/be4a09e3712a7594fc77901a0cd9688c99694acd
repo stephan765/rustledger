@@ -1,0 +1,1 @@
+SELECT aost(sum(pn)) FROM (SELECT non FROM (SELECT accoion FROM #postings)) GROUP BY acaccBunt

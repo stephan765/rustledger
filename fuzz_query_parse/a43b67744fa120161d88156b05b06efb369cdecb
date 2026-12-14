@@ -1,1 +1,0 @@
-SELECT aN(da OVER(PARTITION BY c			ountR O

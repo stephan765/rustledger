@@ -1,2 +1,0 @@
-SELECT accou FROM (SELECT angs
-)

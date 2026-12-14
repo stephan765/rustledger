@@ -1,0 +1,1 @@
+SELECT acbR() OVER (PARTITION BY a, tas,-41076.000)

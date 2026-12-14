@@ -1,0 +1,1 @@
+SELECT (wber() OVER (PARTITION BY ber,-.1

@@ -1,2 +1,0 @@
-SELECT bcsa() OVER (PARTITION BY accta,-000.0`
-00,)

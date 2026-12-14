@@ -1,9 +1,0 @@
-SELECT date, N(payee) OVER (ORDER BY dSECT/* a
-b *BALAN
-
-
-(
-
-
-
-*/ a

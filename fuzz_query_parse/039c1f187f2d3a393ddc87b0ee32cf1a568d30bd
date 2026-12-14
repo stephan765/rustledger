@@ -1,0 +1,1 @@
+SELECT cco OVER (PARTITION bY ta,			 

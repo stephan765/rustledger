@@ -1,1 +1,0 @@
-SELECT dst(p) FROM (SELECT daeon AS p FROM (SELECT s AS)

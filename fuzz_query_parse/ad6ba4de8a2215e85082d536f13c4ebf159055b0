@@ -1,1 +1,0 @@
-SELECT (cbsb OVER (PARTITION BY c, satg,

@@ -1,1 +1,0 @@
-SELECT * FROM (SELECT * FROM (SELECT * FROM (SELECT * FROM (SELE ( nr() OVER (PARTITION BYÿtaneam.meta.meta.&meOM  

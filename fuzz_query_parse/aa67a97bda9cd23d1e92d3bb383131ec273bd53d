@@ -1,5 +1,0 @@
-SELeCT
- count,
-            (sum(poson)) as ts,
-          cost() as units,
-          ROUccount

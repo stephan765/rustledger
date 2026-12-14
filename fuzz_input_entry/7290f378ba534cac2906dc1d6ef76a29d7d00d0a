@@ -1,2 +1,0 @@
-{"type":"transaction","date":"@2025-01-uy","postings":[{"account":"Assets:Broker","units":{"number":"1","cu":"10","currency":"AEPL"},"cost":{"number":{"kind":"per_unit","value":{"typount":{"number":"","currency":"USD"}}
-,"value":"150.00"},"currncy":"USD"}}]}

@@ -1,1 +1,0 @@
-SELECT (pay OVER (ORDER BY a 

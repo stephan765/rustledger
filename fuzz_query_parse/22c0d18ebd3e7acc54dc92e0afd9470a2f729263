@@ -1,1 +1,0 @@
-SELECT accont FROM (SELECT aaunt FROM (SELECT at FROM (SELECT a FROM (SELECT T a)�)))
