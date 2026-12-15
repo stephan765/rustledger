@@ -1,72 +1,72 @@
-Measured 2026-12-12, 2026-12-14 on `ubuntu26 20261129.15.1` (AMD EPYC 9V45 96-Core Processor, 4 vCPUs, 15.6 GB). Seconds (the hyperfine mean; ¹ marks a single run) and peak RSS (GNU time). "(cached)" rows are warm runs, each a hit on the tool's own load cache.
+Measured 2026-12-12, 2026-12-15 on `ubuntu26 20261129.15.1` (AMD EPYC 9V45 96-Core Processor, 4 vCPUs, 15.6 GB). Seconds (the hyperfine mean; ¹ marks a single run) and peak RSS (GNU time). "(cached)" rows are warm runs, each a hit on the tool's own load cache.
 
 #### Flat balance report
 
 | tool | 10K txns | 100K txns | 1M txns |
 |---|---:|---:|---:|
-| rustledger (cached) | 0.01s, 30 MB | 0.05s, 117 MB | 0.41s¹, 883 MB |
-| rustledger | 0.02s, 54 MB | 0.09s, 150 MB | 0.77s¹, 853 MB |
-| Tackler | 0.03s, 44 MB | 0.14s, 154 MB | 1.2s¹, 1.1 GB |
-| Ledger | 0.30s, 47 MB | 30s¹, 352 MB | killed, over 5 min |
-| hledger | 0.31s, 94 MB | 2.3s, 485 MB | 25s¹, 5.2 GB |
-| Beancount 3 (cached) | 0.57s, 78 MB | 7.5s¹, 519 MB | 75s¹, 4.7 GB |
-| Beancount 3 | 1.1s, 69 MB | 11s¹, 368 MB | 117s¹, 3.2 GB |
+| rustledger (cached) | 0.01s, 30 MB | 0.07s, 119 MB | 0.41s¹, 883 MB |
+| rustledger | 0.02s, 58 MB | 0.13s, 151 MB | 0.77s¹, 853 MB |
+| Tackler | 0.03s, 44 MB | 0.18s, 154 MB | 1.2s¹, 1.1 GB |
+| hledger | 0.30s, 94 MB | 2.4s, 485 MB | 25s¹, 5.2 GB |
+| Ledger | 0.34s, 47 MB | 43s¹, 352 MB | killed, over 5 min |
+| Beancount 3 (cached) | 0.48s, 78 MB | 5.0s, 519 MB | 75s¹, 4.7 GB |
+| Beancount 3 | 0.88s, 69 MB | 8.7s¹, 368 MB | 117s¹, 3.2 GB |
 
 #### Print
 
 | tool | 10K txns | 100K txns | 1M txns |
 |---|---:|---:|---:|
-| rustledger (cached) | <0.01s, 28 MB | 0.04s, 119 MB | 0.41s¹, 879 MB |
-| rustledger | 0.01s, 56 MB | 0.09s, 152 MB | 0.78s¹, 863 MB |
-| Tackler | 0.02s, 38 MB | 0.19s, 154 MB | 1.7s¹, 1.1 GB |
-| hledger | 0.32s, 91 MB | 3.1s, 516 MB | 32s¹, 5.2 GB |
-| Beancount 3 (cached) | 0.67s, 78 MB | 10s¹, 518 MB | 100s¹, 4.7 GB |
-| Beancount 3 | 1.1s, 70 MB | 13s¹, 390 MB | 140s¹, 3.5 GB |
+| rustledger (cached) | 0.01s, 30 MB | 0.06s, 118 MB | 0.41s¹, 879 MB |
+| rustledger | 0.02s, 52 MB | 0.12s, 150 MB | 0.78s¹, 863 MB |
+| Tackler | 0.02s, 38 MB | 0.21s, 154 MB | 1.7s¹, 1.1 GB |
+| hledger | 0.33s, 90 MB | 3.4s, 516 MB | 32s¹, 5.2 GB |
+| Beancount 3 (cached) | 0.63s, 78 MB | 7.7s¹, 519 MB | 100s¹, 4.7 GB |
+| Beancount 3 | 1.0s, 70 MB | 11s¹, 390 MB | 140s¹, 3.5 GB |
 | Ledger | 3.5s, 3.8 GB | killed, over 10 GB | killed, over 10 GB |
 
 #### Register
 
 | tool | 10K txns | 100K txns | 1M txns |
 |---|---:|---:|---:|
-| rustledger (cached) | 0.01s, 28 MB | 0.06s, 117 MB | 0.59s¹, 875 MB |
-| rustledger | 0.02s, 56 MB | 0.10s, 152 MB | 0.92s¹, 851 MB |
-| Tackler | 0.03s, 40 MB | 0.27s, 154 MB | 2.6s¹, 1.1 GB |
-| hledger | 1.3s, 114 MB | 12s¹, 484 MB | 120s¹, 5.9 GB |
-| Beancount 3 (cached) | 3.1s, 99 MB | 35s¹, 700 MB | killed cold |
-| Beancount 3 | 3.2s, 100 MB | 34s¹, 709 MB | killed, over 5 min |
-| Ledger | 9.7s¹, 3.8 GB | killed, over 10 GB | killed, over 10 GB |
+| rustledger (cached) | 0.01s, 28 MB | 0.09s, 119 MB | 0.59s¹, 875 MB |
+| rustledger | 0.02s, 56 MB | 0.14s, 150 MB | 0.92s¹, 851 MB |
+| Tackler | 0.03s, 40 MB | 0.31s, 154 MB | 2.6s¹, 1.1 GB |
+| hledger | 1.5s, 114 MB | 14s¹, 484 MB | 120s¹, 5.9 GB |
+| Beancount 3 (cached) | 3.2s, 99 MB | 34s¹, 700 MB | killed cold |
+| Beancount 3 | 3.5s, 100 MB | 36s¹, 709 MB | killed, over 5 min |
+| Ledger | 12s¹, 3.8 GB | killed, over 10 GB | killed, over 10 GB |
 
 #### Check (validate, no report)
 
 | tool | 10K txns | 100K txns | 1M txns |
 |---|---:|---:|---:|
-| rustledger (cached) | <0.01s, 28 MB | 0.04s, 119 MB | 0.34s¹, 879 MB |
-| rustledger | 0.01s, 52 MB | 0.08s, 151 MB | 0.70s¹, 855 MB |
-| Tackler | 0.02s, 38 MB | 0.11s, 154 MB | 1.1s¹, 1.1 GB |
-| Ledger | 0.07s, 38 MB | 0.72s, 298 MB | 9.0s¹, 2.9 GB |
-| hledger | 0.19s, 74 MB | 1.9s, 481 MB | 21s¹, 5.2 GB |
-| Beancount 3 (cached) | 0.25s, 71 MB | 3.5s, 511 MB | 34s¹, 4.6 GB |
-| Beancount 3 | 0.63s, 60 MB | 8.5s¹, 359 MB | 95s¹, 3.2 GB |
+| rustledger (cached) | 0.01s, 30 MB | 0.06s, 117 MB | 0.34s¹, 879 MB |
+| rustledger | 0.02s, 56 MB | 0.11s, 150 MB | 0.70s¹, 855 MB |
+| Tackler | 0.02s, 37 MB | 0.14s, 154 MB | 1.1s¹, 1.1 GB |
+| Ledger | 0.07s, 38 MB | 0.87s, 298 MB | 9.0s¹, 2.9 GB |
+| hledger | 0.17s, 74 MB | 1.9s, 481 MB | 21s¹, 5.2 GB |
+| Beancount 3 (cached) | 0.18s, 71 MB | 2.3s, 511 MB | 34s¹, 4.6 GB |
+| Beancount 3 | 0.63s, 60 MB | 7.3s, 360 MB | 95s¹, 3.2 GB |
 
 #### Throughput, first run (transactions per second, flat balance, cold)
 
 | tool | 10K txns | 100K txns | 1M txns |
 |---|---:|---:|---:|
-| rustledger | 602k | 1.10M | 1.30M |
-| Tackler | 302k | 708k | 806k |
-| Ledger | 33k | 3k | killed |
-| hledger | 32k | 43k | 40k |
-| Beancount 3 | 9k | 9k | 9k |
+| rustledger | 483k | 779k | 1.30M |
+| Tackler | 305k | 556k | 806k |
+| Ledger | 30k | 2k | killed |
+| hledger | 34k | 42k | 40k |
+| Beancount 3 | 11k | 12k | 9k |
 
 #### Booking methods (10K transactions, `check`, cold)
 
 | method | rustledger | Beancount 3 | Beancount / rustledger | hledger | hledger / rustledger | balances agree |
 |---|---:|---:|---:|---:|---:|---|
-| STRICT | 0.03s, 55 MB | 1.5s, 66 MB | 49x | 1.4s, 139 MB | 48x | Beancount 3: pass, hledger: pass |
-| FIFO | 0.03s, 53 MB | 1.2s, 60 MB | 45x | 0.82s, 114 MB | 31x | Beancount 3: pass, hledger: pass |
-| LIFO | 0.03s, 54 MB | 1.3s, 60 MB | 49x | 0.83s, 114 MB | 32x | Beancount 3: pass, hledger: pass |
-| HIFO | 0.03s, 51 MB | 1.2s, 60 MB | 47x | 0.88s, 114 MB | 35x | Beancount 3: pass, hledger: pass |
-| AVERAGE | 0.03s, 47 MB | not supported |  | 1.6s, 361 MB | 49x | hledger: pass, gains to the cent |
+| STRICT | 0.03s, 55 MB | 1.5s, 66 MB | 45x | 1.6s, 139 MB | 48x | Beancount 3: pass, hledger: pass |
+| FIFO | 0.03s, 55 MB | 1.3s, 60 MB | 45x | 0.91s, 114 MB | 31x | Beancount 3: pass, hledger: pass |
+| LIFO | 0.03s, 55 MB | 1.4s, 60 MB | 46x | 0.92s, 114 MB | 30x | Beancount 3: pass, hledger: pass |
+| HIFO | 0.03s, 53 MB | 1.4s, 60 MB | 41x | 0.98s, 114 MB | 30x | Beancount 3: pass, hledger: pass |
+| AVERAGE | 0.04s, 49 MB | not supported |  | 1.8s, 361 MB | 46x | hledger: pass, gains to the cent |
 
 #### Beancount-native shape (rustledger and Beancount only)
 
@@ -74,19 +74,19 @@ Flat balance report:
 
 | tool | 10K txns | 100K txns |
 |---|---:|---:|
-| rustledger (cached) | 0.01s, 38 MB | 0.09s, 170 MB |
-| rustledger | 0.02s, 54 MB | 0.16s, 183 MB |
-| Beancount 3 (cached) | 0.54s, 87 MB | 7.7s¹, 574 MB |
-| Beancount 3 | 1.2s, 72 MB | 21s¹, 426 MB |
+| rustledger (cached) | 0.02s, 34 MB | 0.09s, 170 MB |
+| rustledger | 0.02s, 56 MB | 0.16s, 183 MB |
+| Beancount 3 (cached) | 0.45s, 87 MB | 7.7s¹, 574 MB |
+| Beancount 3 | 1.1s, 72 MB | 21s¹, 426 MB |
 
 Check (validate, no report):
 
 | tool | 10K txns | 100K txns |
 |---|---:|---:|
-| rustledger (cached) | 0.02s, 33 MB | 0.10s, 167 MB |
-| rustledger | 0.02s, 56 MB | 0.17s, 187 MB |
-| Beancount 3 (cached) | 0.24s, 80 MB | 3.9s, 566 MB |
-| Beancount 3 | 0.86s, 64 MB | 18s¹, 419 MB |
+| rustledger (cached) | 0.02s, 38 MB | 0.10s, 167 MB |
+| rustledger | 0.03s, 59 MB | 0.17s, 187 MB |
+| Beancount 3 (cached) | 0.21s, 80 MB | 3.9s, 566 MB |
+| Beancount 3 | 0.87s, 64 MB | 18s¹, 419 MB |
 
 #### Flat balance cross-check (each tool against hledger)
 
