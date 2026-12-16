@@ -1,0 +1,1 @@
+{"type":"transaction","date":"4311-02-01","postings":[{"account":":Br","units":{"number":"-.8000000004888888880037563049","tber":"","currency":"USDA"},"cost":{"number":{"kind":"per_unit_from_total","per_unit":"-000.01578214488888888947802","total":"55555555555555555555519261365"},"currency":"U"}}]}

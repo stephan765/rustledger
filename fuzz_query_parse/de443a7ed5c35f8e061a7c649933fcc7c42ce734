@@ -1,0 +1,1 @@
+SELECT narti OVER (PARTITION BY aooo ORDER BY d  n

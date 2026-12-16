@@ -1,5 +1,0 @@
-SELECT (owber() OVER(PARTITION BY  
-
-
--222322218.
-

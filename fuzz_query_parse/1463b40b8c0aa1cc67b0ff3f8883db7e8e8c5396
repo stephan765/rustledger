@@ -1,1 +1,0 @@
-SELECT min(acnt), max(account), min(date), max(date), min(narration), max(narration), max(u0), min(number > 0)

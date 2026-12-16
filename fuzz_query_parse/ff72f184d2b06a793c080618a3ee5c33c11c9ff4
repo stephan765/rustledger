@@ -1,3 +1,0 @@
-SELECT aECTco OVER (PARTITION BY eno, 
-pe, 
-nt 

@@ -1,1 +1,0 @@
-{"type":"transaction","da":"*","narration":"buy","postings":[{"account":"Asset[s:Broker","units":{"number":"10","currency":"AAL"},"cost":{"number":{"kind":"per_unit","value":"1500"},"currency":"D"}},{"accon":"bts:Bro)ker","units":{"number":"10","currency":"AAPL"},"cost":{"number":{"kind":"per_unit","value":".00"},"currency":"USD"}}]}

@@ -1,0 +1,17 @@
+SELECT 	(   be() OVER (PARTITION BY account ORDER BY de1,
+  
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+

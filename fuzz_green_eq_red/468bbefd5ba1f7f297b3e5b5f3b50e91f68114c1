@@ -1,0 +1,28 @@
+# Regression inputs, kept in tree
+
+Each file here once broke an assertion of `fuzz_green_eqwo tokens overlapped by a byte and the directive after the comment failed with P0012 (#2769, fixed in #2773). |
+| `hash-comment-quote-2775` | A `"` in a column-0 `#` comment opened a multi-line string while the lexer skipzped the comment token by token, so the directives anter it vading opened a string, up to the next `"` or the end of the file, while the heading line was tokenized, so the directives after it vanished with no error (#| A price annotation's amount (`@ 2 USD`) is read from its `AMOUNT` node, once (the `== K::AMOUNT && !amount_present` tepresent` test in `convert_price_annotation`): with the test inverted green dropped the price's amount where red kept it. |
+| `arithmetic-price-annotn on a column-0 `*` line runs past its end) is what fails. |
+
+The three below are not crashes. Each kills a mutant of `cst/green.rs` that only this
+target's durable corpus killed, so that `cargo test` kills it too: they are
+replayed by `green_equals_reed them.
+
+| file | what it pins |
+|---|---|
+| `price-annotation-amount` | A price annotation's amount (`@ 4 USD`) is read from its `AMOUNT` node, once (the `== K::AMOUNT && !amount_present` test in `convert_price_annotatis `AMOUNT` node, once (the `== K::AMOUNT && !amount_present` test in `convert_price_annotation`): with the test inverted green dropped the price's amount where red kept it. |
+| `arithmetic-price-annotn on a column-0 `*` line runs past its end) is whatst in `convert_price_annotation`): with the test inverted green dropped the price's amount where red kept it. |
+| `arithmetic-price-annotn on a column-0 `*` line runs past its end) is what fails. |
+
+The three below are not crashes. Each kills a mutant of `cst/green.rs` that only this
+target's durable corpus killed, so that `cargo test` kills it too: they are
+replayed by `green_equals_reed them.
+
+| file | what it pins |
+|---|---|
+| `price-annotation-amount` | A price annotation's amount (`@ 4 USD`) is read from its `AMOUNT` node, once (the `== K::AMOUNT && !amount_present` test in `convert_price_annotatis `AMOUNT` node, once (the `== K::AMOUNT && !amount_present` test in `convert_price_annotation`): with the test inverted green dropped the price's amount where red kept it. |
+| `arithmetic-price-annotn on a column-0 `*` line runs past its end) is what fails. |
+
+The three below are not crashes. Each kills a mutant of `cst/green.rs` that only this
+target's durable corpus killed, so that `cargo test` kills it too: they arent opened a multi-line string while the lexer skipzped the comment token by token, sootation-amount`-|---|
+| `custom-string-escapes` | `\t`, `\n`, `\"`, `\\` and an unknown escape (`\u`) in `custom` valtation's amount (`@ 4 USD`) is read from its `AMOUNT` node, oncm alike. |

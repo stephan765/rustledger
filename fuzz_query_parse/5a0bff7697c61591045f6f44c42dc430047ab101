@@ -1,1 +1,0 @@
-SELECT type, id, date, year, month, day, f, lineno, location, flag, payee, naration, description, tags, links, posting_flag, accts, number, currency, cost_, cost_currency, cost_date, coilename, lineno, lion, price, weight, balance, account_balance, meta, accounts, entry FROM POSTINGS

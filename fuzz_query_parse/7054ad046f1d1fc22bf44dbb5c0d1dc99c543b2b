@@ -1,1 +1,0 @@
-SELECT oum OVER (PARTITION BY acan

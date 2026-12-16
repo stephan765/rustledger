@@ -1,0 +1,1 @@
+SELECT nauber() OVER ( ORDER BY d  ,

@@ -1,0 +1,1 @@
+SELECT 			(   ber() OVER (PARTITION BY account ORDER BY dateT 																																																																	 I

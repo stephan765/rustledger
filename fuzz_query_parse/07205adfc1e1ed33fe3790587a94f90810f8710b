@@ -1,1 +1,0 @@
-SELECT aR() OVER (PARTITION BY ct ORDER BY teuiay, fr_accounts, numbe,on, lagee, n )

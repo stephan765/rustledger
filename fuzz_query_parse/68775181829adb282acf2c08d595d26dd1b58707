@@ -1,4 +1,0 @@
-SELECT acc OVER (PARTITION BY n ORDER BY ohc,
-
-
-ÿÿÿÿÿÿTEL

@@ -1,6 +1,0 @@
-SELECT anum OVER (PARTITION BY acmn ORDER BY ohco
-
-,
-	
-
-

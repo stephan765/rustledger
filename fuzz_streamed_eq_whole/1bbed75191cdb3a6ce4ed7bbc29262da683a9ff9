@@ -1,0 +1,13 @@
+2024nc" "q\"q" "c\\s" "\u00e9" "plain" Ass "\u00e9" "plain" Assets:A 10 USD
+2024-01-02 * "n\tx"
+  k: "-01-01 custom "budgetn" "a\tb\nc" "q\"q" "b\\s" "\u00e9" "pa" nilAssets:A 10 USD
+2024-01-02 * "n\tx"
+  k: "v\nw"
+  Assets:A  1 USD
+ m "budget" "a\tb\nc" "q\As\tbb\\s" "\u00e9" "plain" Assets:A 10 USD
+20%4-01-02 Assets:B
+4048-01-0q" "b\\s" "\u00e9" "plain" Assets:A 10 USD
+2024-01-02 * "n\tx"
+  wk: "v\nw"
+  Assets:A  1 USD
+ m "bud3 custom "e" "end\\"

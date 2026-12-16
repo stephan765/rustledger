@@ -1,1 +1,0 @@
-SELECT nauber() OVER (PARTITION BY c ORDER BY d  ,EUUUUn

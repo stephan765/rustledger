@@ -1,0 +1,1 @@
+SELECT absR() OVER (PARTITION BY ccta3gs,-2666&60

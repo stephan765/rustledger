@@ -1,0 +1,2 @@
+SELECT LN(e) OVER 
+

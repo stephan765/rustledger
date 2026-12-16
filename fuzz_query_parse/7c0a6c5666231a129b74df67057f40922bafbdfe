@@ -1,0 +1,1 @@
+SELECT (csi OVER (PARTITION BY cct,-00016 )

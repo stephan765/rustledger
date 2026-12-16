@@ -1,0 +1,1 @@
+SELECT NU() OVER(ORDER BY lae) AS rn ORDER BY d

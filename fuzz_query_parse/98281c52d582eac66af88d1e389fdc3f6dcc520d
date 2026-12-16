@@ -1,0 +1,1 @@
+SELECT its(sum(position)) as its,  cost(sum(pn)) as k_valueV,   number(cost(sum(pitIon))) as cos P BYnt

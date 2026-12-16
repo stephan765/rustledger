@@ -1,0 +1,2 @@
+SELECT * FROM
+(SELECT * FROM (SELECT * FROM (SELECT * FROM (absR() OVER (PARTITION BY acction, tags,-00000100223926428162514233337935359426533%QROECT02.372

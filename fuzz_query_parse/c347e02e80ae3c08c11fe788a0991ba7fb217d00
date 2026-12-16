@@ -1,1 +1,0 @@
-SELECT d(pe OVER (ORDER BY -dat

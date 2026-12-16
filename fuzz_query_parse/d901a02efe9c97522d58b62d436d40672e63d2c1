@@ -1,0 +1,2 @@
+SELECT ber() OVER (PARTITION BY u, numbet, number,
+       r,       rRTI
