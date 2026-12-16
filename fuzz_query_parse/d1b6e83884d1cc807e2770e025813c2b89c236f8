@@ -1,0 +1,8 @@
+SELECT MN(mr) OVER (PARTITION BY a
+,
+
+
+
+	
+
+Št

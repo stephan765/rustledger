@@ -1,1 +1,0 @@
-{"type":"transaction","date":"2024-01-1","fn":"buy","postings":[{"account":")","units":{"number":"10","currency":"L"},"cost":{"number":{"kind":"per_unit","value":""},"currency":"SD"}}]}

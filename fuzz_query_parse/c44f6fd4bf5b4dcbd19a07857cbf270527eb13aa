@@ -1,1 +1,0 @@
-SELECT DISTINCTN(s(p) OVER (), MAX(u(poon)) OVER (),n) OVER () WHERE'

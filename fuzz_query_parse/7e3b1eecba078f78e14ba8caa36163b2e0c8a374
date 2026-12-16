@@ -1,5 +1,0 @@
-SELECT acount, MIN(nmber) OVER(PARTITION BY a
-,
-
-
-ÿÿ

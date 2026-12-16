@@ -1,0 +1,1 @@
+SELECT datNK() OVER (ORDER BY position), MAX(date) OVER (ORDER BY posn) WHate

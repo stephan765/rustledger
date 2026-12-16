@@ -1,0 +1,1 @@
+SELECT acout OVER (PARTITION BY Foog, 																)						

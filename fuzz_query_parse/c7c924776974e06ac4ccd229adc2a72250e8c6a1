@@ -1,0 +1,1 @@
+SELECT type, id, date, year, month, day, f, lineno, location, f, payee, naration, descriptio, currency, cost_, cost_currency, cost_date, coilename, lineno, lion, price, weigalance,id, date, year, month, day, f, lineno, location, f,GS

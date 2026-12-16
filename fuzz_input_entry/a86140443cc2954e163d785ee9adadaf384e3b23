@@ -1,0 +1,1 @@
+{"type":"transaction","date":"2024-03-1","postings":[{"account":"AA","cost":{"number":{"kind":"compound","per_unit":"0.88888888888888888888888888800","total":"unt"},"currency":"USD"}}]}
