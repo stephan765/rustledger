@@ -1,1 +1,0 @@
-SELECT its(sum(position)) as its,  cost(sum(pn)) as lueV,   number(cost(sum(pitIon))) as cos P BYnt

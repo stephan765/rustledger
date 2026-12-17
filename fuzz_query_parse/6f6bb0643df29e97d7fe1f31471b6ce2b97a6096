@@ -1,0 +1,1 @@
+SELECT cuin(nr) OVER(PARTITION BY accouot ORDER BY dJNAL    m

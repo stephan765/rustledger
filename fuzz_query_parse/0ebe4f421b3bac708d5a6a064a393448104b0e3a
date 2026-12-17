@@ -1,0 +1,1 @@
+SELECT _ER() OVER(PARTITION BY ESTLÿÿÿu

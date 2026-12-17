@@ -1,1 +1,0 @@
-SELECT id, type, filena,me, lineno,teey,th, day,_, payee, nn, descrin, tags,finks, eta, acs FROM entries

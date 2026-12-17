@@ -1,0 +1,1 @@
+{"type":"transaction","date":"4311-02-01","postings":[{"account":":","units":{"number":"-0019377929842","currency":"VEA"},"cost":{"number":{"kind":"per_unit_from_total","per_unit":"-00000039a901","total":"5526135"},"currency":"USD"}}]}

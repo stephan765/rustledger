@@ -1,0 +1,1 @@
+SELECT accoMBER() OVER (PARTITION BY account ORDER BY date), ROWMBE OVER (ORDER BY date, aCcount, number), MIN(number) OVER (ORDER BY date, aCnt, numbCRZATEt,2emunbEr

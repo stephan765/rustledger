@@ -1,0 +1,1 @@
+SELECT DINN(uni) OVER (), MAX(units(iitoopsn)) OVER (), MIN(posion) OVER (), MA(position) OVER () WHERE accot = 'Expes:Food'

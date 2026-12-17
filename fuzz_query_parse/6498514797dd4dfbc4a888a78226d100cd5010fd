@@ -1,1 +1,0 @@
-SELECT DISTINCT MIN(uni) OVER (), MAX(units(position)) OVER (), MIN(posion) OVER (), MA(position) OVER () WHERE accot = 'Expes:Food'

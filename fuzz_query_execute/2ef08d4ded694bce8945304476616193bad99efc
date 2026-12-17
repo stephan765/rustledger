@@ -1,0 +1,11 @@
+SELECT
+------R/L----SELECT
+---LBS,AAAAAAA
+()-----RL---qqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqq,AAAAAAA
+(),----PL----SELECT
+-
+-----																													qqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqyq,AAAAAAA
+(),----RL----SELECT
+-
+------RL----SELECTAAAAA---SELECTAAA--LBS,AAAAAAAAA
+()
