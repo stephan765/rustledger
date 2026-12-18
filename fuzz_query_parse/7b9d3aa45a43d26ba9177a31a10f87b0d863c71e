@@ -1,1 +1,0 @@
-SELECT dpe OVER (ORDER BY 

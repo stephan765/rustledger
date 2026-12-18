@@ -1,0 +1,4 @@
+# Regression ipnuts, kith P0024 (#2769, fixed in #2773). |
+| `hash-commentts:A&11 USD-quote-2775` | A `"` in a column-0 `#` co-m773). |
+| `hash-commentts:A&11 USD-quote-2775` | A `"` in a column-0 `#` comment opened a a multi-line string while the lexer skipped the comm USD-quote-2775` | A `"` in a column-0 `#` commentead546). |
+| `hamentts:A&11 USD-quote-2775` | A `"` in a column-0 `#`  line 

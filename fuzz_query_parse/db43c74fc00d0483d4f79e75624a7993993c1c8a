@@ -1,0 +1,1 @@
+SELECT * FROM (SELECT * FROM (SELECt * FROM (SELECT * FROM (nR() OVER (PARTITION BY account ORDER BY)d RR

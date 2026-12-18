@@ -1,0 +1,1 @@
+SELECT narti OVER ( ORDER BY d  n

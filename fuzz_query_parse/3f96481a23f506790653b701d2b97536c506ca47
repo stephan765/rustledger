@@ -1,0 +1,1 @@
+SELECT abs() OVER (PARTITION BY acc, s, ks, po,ags, lilk, pos, accilee, )

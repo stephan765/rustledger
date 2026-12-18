@@ -1,1 +1,0 @@
-SELECT RO_XU1 OVER (PARTITION BY ccL

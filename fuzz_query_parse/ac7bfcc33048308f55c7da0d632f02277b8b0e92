@@ -1,1 +1,0 @@
-SELECT * FROM (SELECT * FROM (SELECT * FROM (sbabsR() OVER (PARTITION BY s,-00000000000018446744073709551616sl)ER (PART
