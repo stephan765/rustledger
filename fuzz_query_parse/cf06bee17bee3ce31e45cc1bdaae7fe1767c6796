@@ -1,0 +1,1 @@
+SELECT 'A' NOT IN acts AND 'Eque' NOT IN ac AND 's' NOT IN aAN

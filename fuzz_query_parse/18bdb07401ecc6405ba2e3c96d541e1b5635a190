@@ -1,1 +1,0 @@
-SELECT datNK() OVER (ORDER BY positi), MAX(d) OVER (ORDER BY posn) WHate

@@ -1,0 +1,1 @@
+SELECT ds(pt) FROM (SELECT n AS p FROM (SELECT s AS)

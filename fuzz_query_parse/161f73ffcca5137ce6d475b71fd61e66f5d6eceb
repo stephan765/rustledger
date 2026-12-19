@@ -1,1 +1,0 @@
-SELECT aost(sum(pn)) FROM (SELECT non FROM (SELECT accoion FROM ngs)) GROUP BY ant

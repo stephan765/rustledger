@@ -1,1 +1,0 @@
-SELECT (p OVER (ORDER BY -02'

@@ -1,0 +1,1 @@
+SELECT aost(sum(pn)) FROM (SELECT n FROM (SELECT accoion FROM n)) GROUP BY ant

@@ -1,0 +1,9 @@
+SELECT ( u() OVER (PARTITION BY unu
+
+
+
+
+
+
+
+ */'

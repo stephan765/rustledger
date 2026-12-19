@@ -1,1 +1,0 @@
-SELECT ds(pt) FROM (SELECT +eon AS p FROM (SELECT s AS)

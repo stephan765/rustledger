@@ -1,1 +1,0 @@
-SELECT e, MIN(pa) OVER (ORDER BY date), A(MpXayee) OVER (ORDER BY dat), MI WHERE accMIN(payee) OVER (ORDER BY date), MAX(r

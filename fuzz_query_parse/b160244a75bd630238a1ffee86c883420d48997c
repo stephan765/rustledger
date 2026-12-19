@@ -1,1 +1,0 @@
-SELECT account FROM (SELECT account FROM (SELECT account FROM (SELECT  narrainact FROM (ST IN WSELECT(1 NOT IN (1 IN (OT IN (1))))))))
