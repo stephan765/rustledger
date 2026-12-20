@@ -1,0 +1,1 @@
+SELECT da, MIN(payee) OVER (ORDER BY date), MAX(payee) OVER (ORDER BY date), MIN(payeeayee, Uyee) OVER (ORDER BY date), MAX(payee) OVER (ORDER BY date), MIN(paye) OVER () WHERE r

@@ -1,0 +1,2 @@
+SELECT 	(   ber OVER (PARTITION BY nt ORDER BY dat1,
+    I

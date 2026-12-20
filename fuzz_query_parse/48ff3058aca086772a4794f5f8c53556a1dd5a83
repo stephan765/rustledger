@@ -1,3 +1,0 @@
-SELECT acc OVER (ORDER BY ohc,
-
-

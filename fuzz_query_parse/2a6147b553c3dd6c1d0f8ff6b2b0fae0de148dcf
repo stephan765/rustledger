@@ -1,0 +1,1 @@
+SELECT * FROM (SELECT * FROM (c OVER (PARTITION BY accs,-1333333313333333..	усSELEzT * FSELECTY

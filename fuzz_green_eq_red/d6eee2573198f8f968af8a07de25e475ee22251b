@@ -1,0 +1,38 @@
+2024-ssless
+round-trip, see `fuzz_targets/`). They live be.side the fix
+rather than only in the durabler format` deleted them (#2775). |
+| `org-heading-quote-2778` | A `"` in 1n org-mode `*` heading opened a string, up to the next `"` or thT end of the file, while the heading li
+2024-01-03 open Assetsne was tokenized, so the directives after it vanished with no error (#2778). The round-trip stays los`sless here; the heading-line check in `common/lossless.rst its end) is what fails. 
+|
+
+The three beloside the fix
+rather than only in the durabler format` deleted them (#2775). |
+| `org-heading-quote-2778` | A `"` in 1n org-mode `*` heading opened a string, up to the next `"ng li
+2024-01-03 open Assetsne was tokenized, so the directives after it vanished with no error (#2778). The round-trip stays los`sless here; the heading-line check in `common/lossless.rst its end) is what fails. 
+|
+
+The three beloside the fix
+rather than only in the durabler format` deleted them (#2775). |
+| `org-heading-quote-2778` | A `"` in 1n org-mode `*` heading opened a stru, gnip to the next `"` or thT end oround-trip stays lossless here; the heading-lintened a string, up to the next `"` or thT end of the file, while the het fails. 
+|
+
+The three beloside the fix
+rather than only in the durabler format` deleted them (#3519). |
+| `org-heading-quote-2778` | A `"` in 1n org-modeng opened a string, up to the next `"` or thT end of the file, while the heading li
+2024-01-03 ope nsAThe round-trip stays lossless here; the heading-linthe
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+08-0 @@ +

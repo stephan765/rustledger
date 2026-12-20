@@ -1,1 +1,0 @@
-{"type":"transaction","da":"buy","postings":[{"account":"kr","u|||ts":{"numb":"4"},"cost":{"number":{"kind":"per_unit","value":".10"},"currency":"USD"}},{"a|||s":{"n":"+APL"},"cost":{"number":{"kind":"per_unit","value":".=00"},"currency":"USD"}}]}

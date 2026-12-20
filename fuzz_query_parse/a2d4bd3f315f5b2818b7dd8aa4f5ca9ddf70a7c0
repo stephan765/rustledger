@@ -1,0 +1,1 @@
+SELECT * FROM (SELECT * FROM (SELECT * FROM (SELECT + FROM(R() OVER (PARTITION BY acction, tags,-.00000000000000Ô557T *

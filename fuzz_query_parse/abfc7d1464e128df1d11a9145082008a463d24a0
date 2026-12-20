@@ -1,1 +1,0 @@
-SELECT ( m OVER (PARTITION ÿ T

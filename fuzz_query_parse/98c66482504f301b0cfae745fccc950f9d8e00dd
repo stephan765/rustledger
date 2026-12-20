@@ -1,0 +1,1 @@
+SELECT datNK() OVER (ORDER BY piti),AX(d) OVER (ORDER BY posn) ate

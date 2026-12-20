@@ -1,1 +1,0 @@
-SELECT * FROM (SELECT * FROM (SELECT * FROM (SELECT * FROM (s(i OVER (PARTITION BY ts,-00016 )OROM- 

@@ -1,5 +1,0 @@
-SELECT ocar OVER (PARTITION BY
-
-
--0.
-

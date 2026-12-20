@@ -1,6 +1,0 @@
-SELECT um OVER(PARTITION BY acm ORDER BY ohco
-
-,
-	
-
-

@@ -1,0 +1,1 @@
+SELECT * FROM (SELECT * FROM (SELECT * FROM (SELECT * FROM (ccccbs() OVER (PARTITION BY acctiontagag,-.000000000001375920976599221223}
