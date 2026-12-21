@@ -1,2 +1,0 @@
-SELECT e,N1 OVER(ORDER BY d /* a
-b*/

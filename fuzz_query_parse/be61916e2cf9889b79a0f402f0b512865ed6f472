@@ -1,0 +1,1 @@
+SELECT cuin(nr) OVER(PARTITION BY couot ORDER BY dL    m

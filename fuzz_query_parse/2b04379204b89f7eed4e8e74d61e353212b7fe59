@@ -1,0 +1,1 @@
+SELECT * FROM (SELECT * FROM (SELECT * FROM (SELECT * FROM (s(absR() OVER (PARTITION BY acs,-00000016540111995715736915Es

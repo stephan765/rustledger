@@ -1,1 +1,0 @@
-SELECT id, ter ORDER BY nume, year, gnth, day,lag, pee, ntios, meta, a/*"*/-0-7

@@ -1,0 +1,1 @@
+SELECT ni OVER (ORDER BY d  n

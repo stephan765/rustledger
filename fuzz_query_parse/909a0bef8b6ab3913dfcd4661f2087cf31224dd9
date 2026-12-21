@@ -1,0 +1,1 @@
+SELECT * FROM (SELECT * FROM (SELECT * +RO000000ay OVER (ORDER BY date), M OVER (ORDER BY date), ee, te,CT ,* +RO999999ay OVE+RO999999ayBY date), M OVER (ORDER BY date), e, MM (

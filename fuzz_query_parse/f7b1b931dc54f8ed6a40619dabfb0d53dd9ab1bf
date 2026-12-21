@@ -1,1 +1,0 @@
-SELECT * FrOM (SELECT * FROM (SELECT * FROM (nUBER() OVER (PARTITION ¸0FRO ( 

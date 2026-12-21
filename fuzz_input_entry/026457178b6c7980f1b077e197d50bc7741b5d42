@@ -1,0 +1,1 @@
+{"type":"transaction","dn":"buy","postings":[{"account":"A:Brr","unitstunits":{"number":"10","currency":"AAPL"},"cost":{"number":{"kind":"per_unit","value":""},"currency":"D"}},{"unts":{"nucy":"AAPL"},"coss":{"number":"10","rency":"AAPL"},"cost":{"number":{"kind":"per_unit","value":""},"currency":"D"}},{"unts":{"nucy":"AAPL"},"cost":{"number":{"kind":"p"},"cuen":"USD"}}]}

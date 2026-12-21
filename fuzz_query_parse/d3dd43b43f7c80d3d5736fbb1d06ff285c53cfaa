@@ -1,0 +1,1 @@
+SELECT year(da*te) AS yearo, mnt(date) AS mon, sth(dat) AS monh,um(st(i*on)) AS inca(c,rth

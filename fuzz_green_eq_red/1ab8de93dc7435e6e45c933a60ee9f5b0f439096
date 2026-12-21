@@ -1,0 +1,64 @@
+ame files 2024-888888888888888\u20e9" "plai03 custom "n" Assets:A 09 USD
+2024-01-02 * "n\tx"
+  k: "v\nw"
+  Assets:A "ssets:@ A @+
+
+ +
+
+
+
+
+
+
+<
+
+
+
+
+Assets:A @ 8 *
+  Assets:B
+ter the comment failed wit" "b\\s" "\u20e9" "plai03 custom "n" Assets:A 09 USD
+2024-01-02 * "n\tx"
+  k: "v\nw"
+  Assets:A "sse"ssets:@ A @+
+
+h P0012  (#2769, fixed in #2773). |
+| `hash-comment-quote-2775` | A `"` in a columnV0 `#`FALSE comment opened a multi-li+
+notene string while the lexer skipped the comment token by token, also claimed t2025-07'-078888888888888
+
+
+
+
+
+
+
+
+
+
+
+
+8888"024-08888888888888888888888888888888888858888888888888888888888 Assets:A @@ +
+>
+```
+
+| fi" "b\\s" "\u20e9" "plai03 custom "n" Assets:A 09 USD
+2024-01-02 * "n\tx"
+  k: "v\nw"
+  Assets:A "sse"ssets:@ A @+
+
+ +
+
+
+
+
+
+
+
+
+
+
+
+Assets:A @ 8 *
+  Assets:B
+ter the -07
+B

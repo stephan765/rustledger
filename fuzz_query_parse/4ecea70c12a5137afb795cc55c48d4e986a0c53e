@@ -1,9 +1,0 @@
-SELECT  N(payee) OVER (ORDER BY T/*ÁLA
-N
-(
-
-
-
-
-*/
-a

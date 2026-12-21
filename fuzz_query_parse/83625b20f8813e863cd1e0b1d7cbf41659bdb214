@@ -1,0 +1,2 @@
+SELECT eN1 OVER(ORDER BY d /* a
+b*/

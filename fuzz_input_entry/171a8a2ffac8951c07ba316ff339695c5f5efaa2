@@ -1,0 +1,1 @@
+{"type":"transaction","date":"2024-5-15","postings":[{"account":"Ass:Broker","cost":{"number":{"kind":"per_unit","value":"+50.00"},"currency":""}},{"account":"h","units":{"number":"+0t","currency":"USD"}}]}
