@@ -1,0 +1,5 @@
+SELECT N(nmber) OVER(PARTITION BY a
+,
+
+
+ÿÿ

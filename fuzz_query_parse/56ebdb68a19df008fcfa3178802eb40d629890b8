@@ -1,0 +1,1 @@
+SELECT IN(payee) OVER (ORDER BY date), MAX(paye) OVER (ORDER BY da), MIN(paye) OVER () = nr

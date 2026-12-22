@@ -1,0 +1,1 @@
+SELECT min(acnt), max(account), min(date), max(date), min(nari), max(),max(u0), min(numbr > 0)

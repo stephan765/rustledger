@@ -1,5 +1,0 @@
-SELECT (e() OVER (PARTITION BY unt,   
-
-
-
- '

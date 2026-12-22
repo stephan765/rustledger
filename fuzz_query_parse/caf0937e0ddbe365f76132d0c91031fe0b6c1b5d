@@ -1,1 +1,0 @@
-SELECT agN OVER (PARTITION BY c        

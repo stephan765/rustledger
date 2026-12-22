@@ -1,0 +1,1 @@
+SELECT aN OVER (PARTITION BY c        

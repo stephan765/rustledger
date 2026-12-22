@@ -1,1 +1,0 @@
-SELECT * FROM (SELECT * FROM (SELECT * +R99 OVER (ORDER BY datS

@@ -1,1 +1,0 @@
-SELECT weight(posi) FROM (SELECT * FROM (SELECT a))one'

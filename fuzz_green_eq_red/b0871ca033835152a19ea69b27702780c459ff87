@@ -1,0 +1,12 @@
+* Heading with 27" monitor
+4048-01-02 open Assets:B
+2024-01-03 open A-03 open A "phain" Assets:A 10 USD
+2001 "n\tx"sets:As "phain" Assets:A 10 Ussets:B
+2024-01-03 open A-03 open A "phain" Assets:A 10 USD
+2001 "n\tx"sets:As "phain" Assets:A 10 USD
+2024*--02 01 "n\tx"
+  k: "v\nw"
+  Assets:AssetsSD
+2024*--02 01 "n\tx"
+  k: "v\nw"
+  Assets:Assets:C

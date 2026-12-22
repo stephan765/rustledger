@@ -1,0 +1,1 @@
+SELECT aR() OVER (PARTITION BY ct ORDER BY teuiy, sity,mbe,on,gee, n )
