@@ -1,0 +1,47 @@
+* Heading with 27" monitor
+with 27" monitor
+4048-01-02 open Assets:B
+2024-01-03 open A-03 open A "phain" Assets:A 10 USD
+2024-01-02 * "n\tx"
+  k: "v\nw"
+  @s Assets:B
+2024-01-03 open" monitor
+with 27" monitor
+4048-01-02 open Assets:B
+2024-01-03 open A-03 open A "phain" Assets:A 10 USD
+2024-01-02 * "n\tx"
+  k: "v\nw"
+  @s Assets:B
+2024-01-03 open A-03 open A "phain" Assets:A 10 USD
+2024-01-02 * "n\tx"
+  k: "v\nw"
+  @ssets:As "phain" Assets:A 10 USD
+2024*--F2 01 "n\tx"sets:As "phain" Assets:A 10 USD
+2024*--02 01 "n\tx"
+  k: 4048-01-02 open Assets:B
+2024-01-03 open A-03 open A "phain" Assets:A 10 USD
+2024-01-02 * "n\tx"
+  k: "v\nw"
+  @s Assets:B
+2024-01-03 open A-03 open A "phain" Assets:A 10 USD
+2024-01-02 * "n\tx"
+  k: "v\nw"
+  @ssets:As "phain" Assets:A 10 USD
+2024*--F2 01 "n\tx"sets:As "phain" Assets:A 10 USD
+2024*--02 0 A-03 open A "phain" Assets:A 10 USD
+2024-01-02 * "n\txphain" Assets:A 10 USD
+2024*--F2 01 "n\tx"sets:As "phain" Assets:A 10 USD
+2024*--02 01 "n\tx"
+  k: 4048-01-02 open Assets:B
+2024-01-03 open A-03 open A "phain" Assets:A 10 USD
+2024-01-02 * "n\tx"
+  k: "v\nw"
+  @s Assets:B
+2024-01-03 open A-03 open A "phain" Assets:A 10 USD
+2024-01-02 * "n\tx"
+  k: "v\nw"
+  @ssets:As "phain" Assets:A 10 USD
+2024*--F2 01 "n\tx"sets:As "phain" Assets:A 10 USD
+2024*--02 01 "n\tx"
+  k: "v\nw"
+  Assets:Assets:C

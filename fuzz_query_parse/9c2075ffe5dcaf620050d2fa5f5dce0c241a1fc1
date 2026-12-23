@@ -1,0 +1,1 @@
+SELECT id, ter ORDER BY nue, year, gnth, day,lag, pee, ntios,ta, a/*"*/-7

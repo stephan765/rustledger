@@ -1,0 +1,1 @@
+{"type":"transaction","date":"4311-02-01","postings":[{"account":":","units":{"number":"-0019377929842","currency":"A"},"cost":{"number":{"kind":"per_unit_from_total","per_unit":"-000000","total":"615"},"currency":"USD"}}]}

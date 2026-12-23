@@ -1,1 +1,0 @@
-SELECT e, MIN(pa) OVER (ORDER BY date), A() OVER (ORDER BY dat), MI WHERE accMIN(pee) OVER (ORDER BY date), MAX(r

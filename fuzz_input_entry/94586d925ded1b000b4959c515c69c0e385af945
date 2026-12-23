@@ -1,1 +1,0 @@
-{"type":"transaction","dn":"buy","postings":[{"account":"A:Brrnn","unitstunits":{"number":"10","currency":"AAPL"},"cost":{"number":{"kind":"per_unit","value":""},"currency":"D"}},{"unts":{"nucy":"AA","rency":"AAPL"},"cost":{"number":{"kind":"per_unit","value":""},"currency":"D"}},{"unts":{"nucberen":"USD"}}]}

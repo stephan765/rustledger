@@ -1,0 +1,2 @@
+SELECT * FROM (SELECT * FrOM (SELECT * FROM (onber() OVER (PARTITION BY ber,
+ 

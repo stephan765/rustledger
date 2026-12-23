@@ -1,0 +1,1 @@
+SELECT * FrOM (SELECT * FROM (SELECT * FROM (nUR() OVER (PARTITION ¸0FRO ( 

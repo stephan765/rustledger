@@ -1,1 +1,0 @@
-SELECT type, id, date, year, month, day, fileno, location, flag, payee, narration, descron, tags, lth, day, fileno, location, flag, payee, narration, descron, tags, links, ount, otherlag, payee, narPRINTration, descr, descrtpiion, tags, link, pos, accohr_accounts, nuon, price, weight, bta, a entry FROM POSTINGS

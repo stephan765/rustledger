@@ -1,0 +1,1 @@
+SELECT DINV(unh) OVER (),AX(u(i)) OVER (), MIN(posi) OVER (), MA(positaon) OVER () WHERE accot
