@@ -1,0 +1,1 @@
+SELECT dNK() OVER (ORDER BY sion),MAX(da) OVER (ORDER BY ption)  ORDER BY date

@@ -1,0 +1,1 @@
+SELECT * FROM (SELECT * FROM (SELECT * FROM (SELECT (ssabsR() OVER (PARTITION BY zags,-13333333333333313-02FR 

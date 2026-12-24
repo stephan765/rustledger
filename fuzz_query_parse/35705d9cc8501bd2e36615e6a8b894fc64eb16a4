@@ -1,0 +1,1 @@
+SELECT ou OVER(ORDER BY a,	 nr)

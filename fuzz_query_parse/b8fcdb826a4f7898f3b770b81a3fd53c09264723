@@ -1,0 +1,1 @@
+SELECT cb() OVER (PARTITION BY -.42ÿÿ

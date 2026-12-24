@@ -1,0 +1,2 @@
+SELECT o() OVER (ORDER BY t,
+   n@r

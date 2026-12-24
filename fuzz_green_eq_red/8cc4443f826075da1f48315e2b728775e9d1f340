@@ -1,0 +1,54 @@
+2024-0sses:A 10 ses:A 10 USD
+2024-01-02 * "n\tx"
+ts:A 10 USD
+2024-01-02 * "n\txk" 
+ : "v\n.w"
+  Assets:A  1 ets:A
+# x
+2024-4-01024-01-02 * "n\tx"
+ts:A 11 USD
+2024-01-02 * "n\txk" 
+ : "v\nses:A 10 USD
+2024-01-02 * "n\tx"
+ts:A 10 USD
+2024-01-02 * "n\txk" 
+ : "v\n.w"
+  Assets:A  1 ets:A
+# x
+2024-4-01024-01-02 * "n\tx"
+ts:A 11 USD
+2024-01-02 * "n\txk" 
+ : "v\nw"
+  Assets:A  1 ets:A
+# x
+2024-4-01#02 op					10 USD
+2024-02-02 * "n\txk" 
+ : "v\nw"
+  Assets:A  1 ets:A
+# x
+2024-4-01024-01-02 * "n\tx"
+ts:A 10 USD
+2024-01-02 * "n\txk" 
+ : "v\-07 *
+ \t Assx""\024-01-02 * "n\tx"
+ts:A 10 USD
+2024-01-02 * "n\txk" 
+ : "v\-07 *
+ \t Assx""\u00e9"w"
+  Assets:A  1 ets:A
+# x
+2024-4-01#02 op					10 USD
+2024-02-02 * "n\txk" 
+ : "v\nw"
+  Assets:A  1 ets:A
+# x
+2024-4-01024-01-02 * "n\tx"
+ts:A 10 USD
+2024-01-02 * "n\txk" 
+ : "v\-07 *
+ \t Assx""\024-01-02 * "n\tx"
+ts:A 10 USD
+2024-01-02 * "n\txk" 
+ : "v\-07 *
+ \t Assx""\u00e9"
+7

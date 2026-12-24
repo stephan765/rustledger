@@ -1,2 +1,0 @@
-SELECT o() OVER (ORDER BY nt,
-   n@r

@@ -1,0 +1,5 @@
+SELECT (e() OVER(PARTITION BY t,   
+
+
+
+ '

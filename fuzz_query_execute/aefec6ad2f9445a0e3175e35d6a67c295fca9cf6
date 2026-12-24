@@ -1,0 +1,4 @@
+SELECT
+ not,(not(
+ nSELECT(not(
+ not((not( (not (not((not( t (not(

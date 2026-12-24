@@ -1,3 +1,0 @@
-SELECT acSETco OVER (PARTITION BY  i ,dtype, 
-b,ac(  coa
-)

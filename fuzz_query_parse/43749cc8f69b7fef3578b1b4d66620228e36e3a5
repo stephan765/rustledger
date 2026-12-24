@@ -1,1 +1,0 @@
-SELECT (P0 IN (P IN(P , T ), 2)i

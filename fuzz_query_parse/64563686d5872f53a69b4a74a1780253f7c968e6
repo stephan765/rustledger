@@ -1,0 +1,15 @@
+SELECT * FROM (SELECT * FROM (SELECT * FROM (SELECT * FROM (SELECT * FROM (SELECT * FROM (SELECT * FROM (SELECT * FROM (SELECT * FROM (SELECT  (SELEbe() OVER (PARTITION BY account ORDER BY de1,
+  
+
+
+
+
+
+
+
+
+
+
+
+
+C1("

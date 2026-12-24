@@ -1,0 +1,1 @@
+SELECT acc(date) OVER (PARTITION BY aarravion, dn, tgs, links, tinw_fl,g, narration, dn, tags, links,g, poting_flag, account, other, posting_flag, posting_flag,qqqrIe)

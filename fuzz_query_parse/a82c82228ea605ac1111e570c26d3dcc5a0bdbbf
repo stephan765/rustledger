@@ -1,0 +1,2 @@
+SELECT da OVER(PARTITION BY unr,
+   bm

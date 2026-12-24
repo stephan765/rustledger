@@ -1,1 +1,0 @@
-SELECT weigh FROM (SELECT * FROM (SELECT a))one'

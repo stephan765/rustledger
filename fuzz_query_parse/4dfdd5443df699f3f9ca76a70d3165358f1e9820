@@ -1,0 +1,6 @@
+SELECT * FROM (SELECT * FROM (SELECT * FROM (SELECT * FROM (SELECT * FROM (SELECT * FROM (SELECT * FROM (SELECT * FROM (r() OVER (PARTITION BY ber,
+   
+
+
+-0.
+OM  ( 

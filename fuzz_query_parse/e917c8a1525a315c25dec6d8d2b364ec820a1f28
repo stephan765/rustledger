@@ -1,0 +1,6 @@
+SELECT M OVER (PARTITION BY a
+,
+
+
+
+	Št

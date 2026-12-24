@@ -1,0 +1,1 @@
+{"type":"transaction","date":"4311-02-1","postings":[{"account":"r","units":{"number":"1","currency":"A"},"cost":{"number":{"kind":"per_unit_from_total","per_unit":"2","total":"-0000555555555.55519261365"}}}]}
