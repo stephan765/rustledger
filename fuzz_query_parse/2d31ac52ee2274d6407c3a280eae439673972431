@@ -1,0 +1,3 @@
+SELECT CTc OVER (PARTITION BY eno,
+
+nt

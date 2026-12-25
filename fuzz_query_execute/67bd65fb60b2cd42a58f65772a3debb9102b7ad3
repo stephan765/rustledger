@@ -1,0 +1,3 @@
+SELECT
+  -10	IN(f,ST
+  -10	IN(f,5))

@@ -1,0 +1,1 @@
+SELECT * FROM (SELECT * FROM (SELECT * FROM (SELECT * FROM (T *u OVER ( ORDER BY d  ,

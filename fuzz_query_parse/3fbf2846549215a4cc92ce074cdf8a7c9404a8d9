@@ -1,3 +1,0 @@
-SELECT CTco OVER (PARTITION BY eno,
-
-nt

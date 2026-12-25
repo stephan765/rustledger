@@ -1,3 +1,0 @@
-SELECT * FROM (SELECT * FROM (SELECT * FROM (ROM (*ELSELECT (o) OVER (PARTITION BY 
-
--0009951084489762988950OM  ( 

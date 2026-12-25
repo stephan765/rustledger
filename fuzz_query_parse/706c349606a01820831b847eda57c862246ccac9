@@ -1,5 +1,0 @@
-SELECT o OVER (PARTITION BY
-
-
--0.
-

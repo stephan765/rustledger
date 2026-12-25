@@ -1,1 +1,0 @@
-SELECT acSE OVER (PARTITION BY  i                E)

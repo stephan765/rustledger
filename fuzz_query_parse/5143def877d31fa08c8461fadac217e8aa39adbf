@@ -1,0 +1,1 @@
+SELECT N(date) OVER (PARTITION BY ant), MAX(date) oVER (PARTITION BY account), M(date) OVER (PARTITION BY acBELe)

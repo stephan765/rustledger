@@ -1,0 +1,1 @@
+SELECT r ORDER BY t,  c, t,i

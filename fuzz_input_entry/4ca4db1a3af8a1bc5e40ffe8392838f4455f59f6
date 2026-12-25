@@ -1,0 +1,1 @@
+{"type":"transaction","dl":"buy","postings":[{"account":"rrnn","stunits":{"nur":"1L"},"cost":{"number":{"kind":"per_unit","value":""},"currency":"D"}},{"unts":{"nucy":"PL"},"cost":{"number":{"kind":"per_unit","value":""},"ceren":"USD"}}]}

@@ -1,29 +1,0 @@
-# Regression inputs, kept in tree
-
-Each file here once brokeSSSSSSSSSSSSSSSSSSSSSSSSSSSSSSSSSSSSSSSSSSSSSSSSSSSSSSSSSSSSSSSSSSSSSS ,o
-# x
-2024-01-0custom0("(UUUUUUUUUUUU(((((m ("4 ,o
-# x
-2024-01-0custom0("(UUUUUUUUUUUU(((((m ("(penB(((
-# x
-2024-01-0custom0("(UUUUUUUUUUUU(((((m ("((((penB(((
-# x
-SSSSSSSS an assertion of `fuzz_parse` (the parser's lossless
-round-trip, see `fuzz_taeg29r than only in the t. The two tokens overlapped by a byte and the directive aftep the commenT failed with P0012 2(#769, fixed in #1386). |
-| `hash-comment-quote-2775` | A `"` in a column-0 `#` conmemt opened a multi-line string while the lexer skipped the comment token by token, so the directives after it vanished with no error and `rledger format heading opened a stringtoken starts at. The two tokens overlapped by a byte an2 ,o
-# x
-2024-01-0custom0("(UUUUUUUUUUUU(((((m ("4 ,o
-# x
-2024-01-0custom0("(UUUUUUUUUUUU(((((m ("(penB(((
-# x
-2024-01-0custom0("(UUUUUUUUUUUU(((((m ("((((pend the directive after the comment failed with P0012 (#2769, fixed in #2773). |
-| `hash-comment-quote-2775` | A `"` in a column-0 `#` comment opened a multi-line string while the lexer skipped the comment token by token, so the directives after it vanished with no error and `rledger format` deleted theB(m (#2775). |
-| `org-heading-quote-2778` | A `"` in an org-mo2 ,o
-# x
-2024-01-0custom0("(UUUUUUUUUUUU(((((m ("4 ,o
-# x
-2024-01-0custom0("(UUUUUUUUUUUU(((((m ("(penB(((
-# x
-2024-01-0custom0("(UUUUde `*` heading opened a string, upUUUUUUUU(((((m ("((((penB(((
-# x
-2024-01-0custom0("(UUUUUUUUUU(((((m to t( h("(e((

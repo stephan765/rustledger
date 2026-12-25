@@ -1,0 +1,1 @@
+SELECT ac, M() OVER (PARTITION BY acc), MAX(nu) OVER (PARTITION BY accot) ORDER BY acco
