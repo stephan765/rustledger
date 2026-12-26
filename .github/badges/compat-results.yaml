@@ -1,5 +1,5 @@
 # Rustledger Compatibility Results
-# Generated: 2026-12-25T10:26:51Z
+# Generated: 2026-12-26T10:11:05Z
 
 summary:
   total_files: 1283
@@ -29,8 +29,8 @@ ast_compatibility:
   full_match_pct: 100
 
 bql_compatibility:
-  queries_tested: 13034
-  queries_matching: 12325
+  queries_tested: 13091
+  queries_matching: 12382
   match_pct: 100
   # Raw = nothing masked. Reported next to match_pct so the size of
   # KNOWN_*_DIVERGENCES is visible rather than inferable; the gap
