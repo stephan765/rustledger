@@ -1,1 +1,0 @@
-SELECT ( gri OVER (PARTITION BY br,-2.'

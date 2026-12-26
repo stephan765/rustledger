@@ -1,0 +1,1 @@
+SELECT * FROM (SELECT * FROM (SELECT -(ccccccbs() OVER (PARTITION BY avg,-.00000000000000000000000000000

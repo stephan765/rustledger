@@ -1,1 +1,0 @@
-SELECT (cjs OVER (PARTITION BY c, st,

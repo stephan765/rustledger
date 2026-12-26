@@ -1,1 +1,0 @@
-SELECT DISCI(ts(po) OVER (), MA(position) OVER (), i) OVER (),s(ion) OVER ()'

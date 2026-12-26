@@ -1,11 +1,0 @@
-# Regression-next-item`, `open-line-in-next-itemsUSD
-2sA
-it caught |
-|---|---|
-| `date-gap-previous-items`).
-Replay one:
-﻿
-```sh
-cargo fuzz run fuzz_streamopt/on "title" "t"
-  #2025-02-30 5
-p

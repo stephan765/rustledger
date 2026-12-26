@@ -1,1 +1,0 @@
-	SELECT * FROM (SELECT * FROM (SELECT * FROM (SELECT * FROM (SELECT * FROM (SELECT * FROM (SELECT * FROM (SELECT * FROM (s- R() OVER (PARTITION BY acction, -000001

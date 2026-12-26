@@ -1,0 +1,6 @@
+SELECT u OVER(PARTITION BY m ORDER BY ohco
+
+,
+	
+
+

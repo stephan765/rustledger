@@ -1,2 +1,0 @@
-SELECT 	(  r OVER (PARTITION BY nt ORDER BY dat1,
-    I

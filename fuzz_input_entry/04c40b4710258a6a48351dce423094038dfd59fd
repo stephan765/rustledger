@@ -1,0 +1,1 @@
+{"type":"transaction","date":"4311-02-1","postings":[{"account":"r","units":{"number":"004877069505","currency":"VE"},"cost":{"number":{"kind":"per_unit_from_total","per_unit":".202","total":"55551926135"},"currency":"USD"}}]}

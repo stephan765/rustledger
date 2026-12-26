@@ -1,1 +1,0 @@
-SELECT akcut FROM (SELECT nt FROM (SELECT cc FROM (SELECT acounc)))))

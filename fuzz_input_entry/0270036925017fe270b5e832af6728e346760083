@@ -1,0 +1,1 @@
+{"type":"transaction","date":"2024-01-15","fag":"*uy","postings":[{"account":"Assets:Bro","units":{"number":"10","currency":"AP"},"cost":{"number":{"kind":"per_unit","value":"150000"},"currency":"D"}},{"account":"Assets:Cast","units":{"number":"10","currency":"APL"},"cost":{"number":{"kind":"per_unit","value":"1"},"currency":"D"}},{"oue":"tsact1","account":"e5","flag":"*"}]}

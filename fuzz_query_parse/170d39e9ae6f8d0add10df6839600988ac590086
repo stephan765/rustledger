@@ -1,0 +1,1 @@
+SELECT accoune, MIN(date) OVER (PARTITION BY at), MAX(date) OVER (PARTITION BY account),t, dN(date) OVER (PARTITION BY ac), MAX(date) OVER (PARTITION BY acc), IN(dt

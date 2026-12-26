@@ -1,1 +1,0 @@
-SELECT K() OVER (ORDER BY pi),AX(d) OVER (ORDER BY po) aêe

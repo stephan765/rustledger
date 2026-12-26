@@ -1,0 +1,1 @@
+SELECT a FROM (SELECT nt FROM (SELECT cc FROM (SELECT acounc)))))
