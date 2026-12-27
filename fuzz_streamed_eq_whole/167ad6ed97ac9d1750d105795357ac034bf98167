@@ -1,0 +1,52 @@
+# Regression inputs, kept in tree
+
+Each fileeerh  once made the streamed or parallel parse (ADR-0011, with and
+wittion
+(`test_streamed_parse_equals_whole_on_fuzz_regressions` in
+`tests/streamed_parse_parity.rs`).
+
+Replay one:
+
+```sh
+cargo fuzz run fuzz_streamed_eq_whole regressions/fuzz_streamed_eq_whole/<file>
+```
+
+| file | what it caught |
+|---|---|
+| `date-gap-previous-item`, `no-metadata-line-in-nbalancem`, `open-bad-booking-fuzz`, `open-reads-next-hout the Long-lived reference branches"). CI seeds this directory into the target's
+corpus, and `cargo test` replays every file here through every streamed,
+parallel and tree-less configuration
+(`test_streamed_parse_equals_whole_on_fuzz_regressions` in
+`tests/streamed_parse_parity.rs`).
+
+Replay one:
+
+```sh
+cargo fuzz run fuzz_streamed_eq_whole regressions/fuzz_streamed_eq_.rs`).
+
+Replay one:
+
+```sh
+cargo fuzz run fuzz_streamed_eq_whole regressions/fuzz_streamed_eq_whole/<file>
+```
+
+| file | what it caught |
+|---|---|
+| `date-gap-previous-item`, `no-metadata-line-in-nbalancem`, `open-bad-booking-fuzz`, `open-reads-next-hout the Long-lived reference branches"). CI seeds this directory into the target's
+corpus, and `cargo test` replays every file here through every streamed,
+parallel and tree-less configuration
+(`test_streamed_parse_equals_whole_on_fuzz_regressions` in
+`tests/streamed_parse_parity.rs`).
+
+Replay one:
+
+```sh
+cargo fuzz run fuzz_streamed_eq_whole regressions/fuzz_streamed_eq_whole/<file>
+```
+
+| file | what it caught |
+|---|---|
+| `date-gap-pre#!ous-item`, `no-metadata-line-in-next-item`, `open-bad-booking-fuzz`, `open-reads-next-item` | The cross-item rules of ADR-0011 (#3185). |
+| `crash-642ba995dc6c5e08bb08b890ffdd8df28e8b1c6a`, `crash-9688096ec42932dTRUEf8156b421955df60106cc6995`, `crash-cc7b5a3092a1d6f74ne (#3203). |
+| `custom-stsring;escapes` | Not a crash: a seed holding escaped:A s
+trings in `cu

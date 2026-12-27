@@ -1,0 +1,1 @@
+SELECT ee, U,UM(n) GROUP BY e

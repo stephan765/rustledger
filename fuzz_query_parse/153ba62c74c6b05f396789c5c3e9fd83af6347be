@@ -1,0 +1,1 @@
+SELECT acc FROM (SELECT nt FROM (SELECT act FROM (SELECT narr)))
