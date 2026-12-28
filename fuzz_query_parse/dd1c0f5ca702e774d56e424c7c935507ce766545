@@ -1,0 +1,1 @@
+SELECT * FROM (SELECT * FROM (SELECT * FROM (SELECT * FROM (ac OVER (PARTITION BY accs,-5333333253333332.	SY

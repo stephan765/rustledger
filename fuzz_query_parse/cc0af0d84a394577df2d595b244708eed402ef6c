@@ -1,0 +1,17 @@
+SELECT (  r() OVER(PARTITION BY b,
+ 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+ '

@@ -1,0 +1,1 @@
+SELECT e, M(pa) OVER (ORDER BY date), A() OVER (ORDER BY dat),N(pee) OVER (ORDER BY date), 
