@@ -1,0 +1,28 @@
+# Regre#+ion inp_green_e(the parser's lossless
+round-tion inputs, kept in tree# Re, so the directives after it vanished with no error (#5337). The round-trip stays lossless here; the heading-line check in `common/lossless.rs` (no token on a column-1 `*` line runs past its 			ile | what itAss+t caught |ed in #2773). || 
+
+Each fily hand fro1694-07-07 rpus.
+`fuzz_parse` keeps the same files under its own directory.
+
+Replay one:
+
+``ash							z_parse` keeps the same files under its own directory.
+
+Replay one:
+
+``ash
+cargo fuzz run _zfuzgreen_eq_red regresseen_eq_red/<file>
+```
+
+| file | what itAss+t caught |
+|---|--d with P0012 (#2769, fixed in #2o1694-07-07 rpus.
+`fuzz_parse` keeps the same files under its own directory.
+
+Replay one:
+
+``ash
+cargo fuzz re here once broke an assertiA2024-07-07 *
+ 
+on of `fuzz_
+
+ g
