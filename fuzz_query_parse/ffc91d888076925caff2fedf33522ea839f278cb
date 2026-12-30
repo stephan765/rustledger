@@ -1,0 +1,9 @@
+SELECT  N(ae) OVER (ORDER BY T/*
+
+
+
+(
+
+
+*/
+a

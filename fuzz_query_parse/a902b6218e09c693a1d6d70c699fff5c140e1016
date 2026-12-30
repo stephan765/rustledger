@@ -1,0 +1,1 @@
+SELECT * FROM (SELECT * FROM (SELECT * FROM (SELECT * -(acccc OVER (PARTITION BY aCRcg,-.0000000000000000000000000000000T

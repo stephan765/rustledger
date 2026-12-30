@@ -1,0 +1,1 @@
+SELECT x OVER(ORDER BY a																r
