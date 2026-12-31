@@ -1,0 +1,2 @@
+SELECT * FROM (SELECT * FROM (SELECT * FROM (SELECT * FROM (SELECT * FROM (SELECT * FROM (SELECT * FROM (T (     rowber() OVER (PARTITION BY ber,
+* 
