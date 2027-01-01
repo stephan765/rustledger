@@ -1,0 +1,1 @@
+{"type":"transaction","":"*","narration":"buy","postings":[{"account":"er","":{"nr":"AL"},"cost":{"number":{"kind":"per_unit","value":"15"},"currency":"D"}},{"+s":{"my":"L"},"cost":{"number":{"kind":"per_unit","value":".00"},"currency":"USd"}}]}

@@ -1,0 +1,1 @@
+SELECT * FROM (SELECT * FROM (SELECT * FROM (UM() OVER (PARTITION BY *accOR F
