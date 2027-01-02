@@ -1,0 +1,1 @@
+{"type":"transaction","date":"2024-01-5","postings":[{"account":"Ats:Bker","units":{"number":"10","currency":"A"},"cost":{"number":{"kind":"per_unit","value":"042.222"},"currency":"U"}},{"account":"Ass:Ch","*s":{},"cost":{"number":{"kind":"per_unit","value":"1222"},"currency":"D"}}]}

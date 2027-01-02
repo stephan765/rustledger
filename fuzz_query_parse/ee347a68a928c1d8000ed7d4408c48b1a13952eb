@@ -1,1 +1,0 @@
-SELECT k OVER(ORDER BY			T				

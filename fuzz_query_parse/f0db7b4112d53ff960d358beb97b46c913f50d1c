@@ -1,2 +1,0 @@
-SELECT * FrOM (SELECT * FROM (SELECT * FROM (R() OVER (PARTITION 
-FRO( 

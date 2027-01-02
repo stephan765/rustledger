@@ -1,3 +1,0 @@
-SELECT c OVER (ORDER BY ohc,
-
-

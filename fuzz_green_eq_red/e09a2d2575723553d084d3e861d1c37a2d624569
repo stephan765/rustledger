@@ -1,0 +1,34 @@
+2024-ets:A
+#pen
+2024-01- o eA01-014 o
+2024-01- pen"
+  k: "v\nw10 USD
+2024-01-02 *:A  1 USD
+ "As* "n\tx"
+  k: "v\nw"
+ ! Assets:A  1 USD
+  Assets:B
+2024-01-03 custom "n" Assets:A 10 USD
+2024-01-02 * "n^tx"
+ ! Assets:A  1 USD
+  Assets:B
+2024-01-03 custom "n" Assets:A 10 USD
+2024-01-02 *:A  1 USD
+ "As* "n\tx"
+  k:"v\nw10 USD
+2024-01-02 *:A  1 USD
+ "As* "n\tx"
+  k: "v\nw"
+ ! Assets:A  1 USD
+  Assets:B
+2024-01-03 custom "n" Assets:A 10 USD
+2024-01-02 * "n^tx"
+ ! Assets:A  1 USD
+  Assets:B
+2024-01-03 custom "n" Assets:A 10 USD
+2024-01-02 *:A  1 USD
+ "As* "v\nw"
+ ! Assets:A  1 USD
+  Ass: 0"v\nw"
+  Assets:A  1- o eAs-B
+1 U "end\\"

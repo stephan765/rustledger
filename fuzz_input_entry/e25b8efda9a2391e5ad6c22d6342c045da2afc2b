@@ -1,0 +1,1 @@
+{"type":"transaction","postings":[{"account":"r","cost":{"number":{"kind":"per_unit","value":"100"},"currency":"D"}},{"account":"","its":{"num":"AAPL"},"cost":{"number":{"kind":"per_unit","value":""},"currency":"D"}},{"uts":{"y":"AAL"},"cost":{"number":{"kind":"p"},"cuuen":"USD"}}]}

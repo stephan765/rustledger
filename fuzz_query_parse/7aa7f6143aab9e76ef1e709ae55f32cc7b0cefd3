@@ -1,1 +1,0 @@
-SELECT * FROM (SELECT * FROM (SELECT * FROM (C BETWEEN C AND (D(F AND Fr BETE

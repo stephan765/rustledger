@@ -1,0 +1,1 @@
+SELECT nai OVER( ORDER BY D,
